@@ -1465,6 +1465,16 @@
   "source_type": "news_search",
   "title": "Roche receives FDA Emergency Use Authorization for novel four-pathogen lesion panel, including the first molecular test to support the diagnosis of syphilis"
  },
+ "287b88bc396aea82": {
+  "collected_at": "2026-12-04T06:20:33.050448+00:00",
+  "description": "Studies examining the gut microbiome in multiple sclerosis (MS) must account for disease-specific differences in total bacterial counts and stool moisture content to produce reliable results, new research suggests. When researchers factored in those variables, they found that people with MS consistently have lower levels of gut bacteria that produce butyrate, a fatty molecule that […] The post People with MS lack key beneficial gut bacteria, new analysis confirms appeared first on Multiple Sclerosis News Today .",
+  "id": "287b88bc396aea82",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/people-ms-lack-key-beneficial-gut-bacteria-new-analysis/",
+  "published_at": "2026-12-03T15:30:37+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "People with MS lack key beneficial gut bacteria, new analysis confirms"
+ },
  "2893f857c597661c": {
   "collected_at": "2026-11-27T15:34:32.370390+00:00",
   "description": "Montenegro Oral Surgery Study Analyzes Patterns in Outpatient Antibiotic Prescribing Bioengineer.org",
@@ -1757,6 +1767,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "CAR T cells show early promise in progressive multiple sclerosis"
  },
+ "2f48886a2307e8c7": {
+  "collected_at": "2026-12-04T06:20:33.050984+00:00",
+  "description": "Multiple sclerosis disability can progress despite modern anti-inflammatory treatments News-Medical",
+  "id": "2f48886a2307e8c7",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeGxwM0FPSDlSQjRNRml4YnVxVkZwM1RVTXNZRmFwTTB2MFptSFQxMjNaN2g4Qm9kODRsN3JoVWlVMlJTY3lYeVlpVlo2VFc2R1pLTlJYNnFfaHN5enY5aWlWaEVsZ1BqbUx1RC1MYUVSdWFGSE1xV1RJRDBraHRWa0U5SFl0a3hnTXNtdl9zbHBXdHV3MGhITnktS3lrVG44dUZTREVVckxsQmlnSXdSMUNvRG5yMnBzeWRJNnRvTnV2cHUwNm1HU1MzaHphd2c?oc=5",
+  "published_at": "2026-12-03T16:55:00+00:00",
+  "source": "News-Medical",
+  "source_type": "news_search",
+  "title": "Multiple sclerosis disability can progress despite modern anti-inflammatory treatments"
+ },
  "302e08526678bfad": {
   "about_ms": true,
   "category": "research",
@@ -1772,6 +1792,16 @@
   "summary": "The Lancet published the 5-year active treatment extension of the phase 3 BENEFIT trial, which examined long-term effects of early interferon beta-1b treatment after a first clinical event suggestive of multiple sclerosis. No results are given in the provided text.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Long-term effect of early treatment with interferon beta-1b after a first clinical event suggestive of multiple sclerosis: 5-year active treatment extension of the phase 3 BENEFIT trial"
+ },
+ "303bc92c5e4d852d": {
+  "collected_at": "2026-12-04T06:20:33.050784+00:00",
+  "description": "Novartis' Rhapsido delivers mixed bag in pair of Phase III hidradenitis suppurativa trials FirstWord Pharma",
+  "id": "303bc92c5e4d852d",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAydE96Mlo5NUl2Q1kxNE13eDlVckp5Tm1zMEI3TnBUbHh0dVNqemF3Sm5zTEhQX1U2bmdaZTBpM2h4eFE3MXRPXzBuTHN4YjV5aE13?oc=5",
+  "published_at": "2026-11-30T14:08:05+00:00",
+  "source": "FirstWord Pharma",
+  "source_type": "news_search",
+  "title": "Novartis' Rhapsido delivers mixed bag in pair of Phase III hidradenitis suppurativa trials"
  },
  "3062a5402fb63dc3": {
   "collected_at": "2026-12-02T00:18:46.372775+00:00",
@@ -2094,6 +2124,16 @@
   "source": "FinancialContent",
   "source_type": "news_search",
   "title": "The Cannabis Industry Had The Money. MMJ Had The Science. Would The FDA Trial Have Been The Way To Go?"
+ },
+ "3722d7c0840c2b57": {
+  "collected_at": "2026-12-04T06:20:33.050962+00:00",
+  "description": "Kennedy's Own Words Raise Questions About DOJ's Marijuana Rescheduling Order Newswire",
+  "id": "3722d7c0840c2b57",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2k0T28tbXBibWdTS3N3LXZmOEVpLS1hOEtUemI2U2FNdEFTNXBkRm53QjVfRm9Ga0paRGdPcEkzcGx3UXhHRGNvZ3MzSkNvakx0X25hVlJ1Njl6MlhRRnV4d2x6V2tyRlVzVE00akRrdWp1WHRDc3U1bjM5cTFqMWUxckFSSGlmU2c5dThDNGRqR2tNT1h1cDA4ME13M1ZLREdwaXNqaHJhMTA?oc=5",
+  "published_at": "2026-11-27T20:50:00+00:00",
+  "source": "Newswire",
+  "source_type": "news_search",
+  "title": "Kennedy's Own Words Raise Questions About DOJ's Marijuana Rescheduling Order"
  },
  "37fefd83fa82512b": {
   "about_ms": false,
@@ -3544,6 +3584,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA Approves Capivasertib Plus Abiraterone With ADT/Prednisone in Patients With mHSPC"
  },
+ "5409e3ae038399e9": {
+  "collected_at": "2026-12-04T06:20:33.050941+00:00",
+  "description": "November FDA Round Up: Neurology Treatment Updates NeurologyLive",
+  "id": "5409e3ae038399e9",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkhFU2JrMzRmRWRxOHVfa1ZIS3V4dU9JbHE5aV9kZGYxam5sOWhtRlp6MS1GRXNsUlUwZ1BzZzl4bGtxdVlxeTBwdnVxaFBKUGN0ME1kUlJMMmpQbmVxeHhtdG9sejlISnNQQXkwdTgxOGV4cndMeTB2RUxHMHdhUGIxd0M1TGFoaWpTMnB4Yw?oc=5",
+  "published_at": "2026-12-03T18:06:52+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "November FDA Round Up: Neurology Treatment Updates"
+ },
  "54251734c2262d82": {
   "about_ms": true,
   "category": "treatment",
@@ -3623,6 +3673,16 @@
   "summary": "Novartis announced that the New England Journal of Medicine has published results of the Phase III ASCLEPIOS trials of ofatumumab in relapsing multiple sclerosis. The company describes the findings as showing superior efficacy of ofatumumab.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Novartis announces NEJM publication of Phase III ASCLEPIOS trials demonstrating superior efficacy of ofatumumab in patients with relapsing multiple sclerosis"
+ },
+ "57441bc58d288822": {
+  "collected_at": "2026-12-04T06:20:33.051394+00:00",
+  "description": "Lucid raised Tiziana Life Sciences’ 12-month pr... Pluang",
+  "id": "57441bc58d288822",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcF9ZdFlDQnhfUUUyeWdKa3ZCSVo0bDBvZmZZVXUtNE5IMS1NT3NCMHoyT0hJVjZpZlpuOEFoZHd2RUlqTXJKQVJ0NmMwRWVuaEZMd0lxTVVrQ3hIbVdyZGVxT2o1bThNQlNrQnJGMUllemEwS0ZfTUREakx5V0NoRmlyckdMSTgydFdEcy1DcVl0TzFscTNJ?oc=5",
+  "published_at": "2026-12-02T20:35:32+00:00",
+  "source": "Pluang",
+  "source_type": "news_search",
+  "title": "Lucid raised Tiziana Life Sciences’ 12-month pr..."
  },
  "577f004b87752131": {
   "about_ms": false,
@@ -5796,6 +5856,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA clears IND for Oculis' privosegtor program expansion"
  },
+ "851f2f60358d278f": {
+  "collected_at": "2026-12-04T06:20:33.050844+00:00",
+  "description": "Biogen CLE trial meets goal as litifilimab SLE trials miss Mugglehead Investment Magazine",
+  "id": "851f2f60358d278f",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVThORFVpWGVvbm5JODlia2tZTG8zMWpXTE1nejdpRnZ0ZDlocURkYlNDVXJJdjIySUgwNTZBVHJvYzZfemVibDlGSTBfdjl1RXdwRG5iOXV5NVJQMDU1c1pFbVZVS1RGSy1XendjWFU0TmtxQmVuNmxEV2RUNk1ady02dEh2MEVh?oc=5",
+  "published_at": "2026-12-03T14:53:11+00:00",
+  "source": "Mugglehead Investment Magazine",
+  "source_type": "news_search",
+  "title": "Biogen CLE trial meets goal as litifilimab SLE trials miss"
+ },
  "85caeab92ffd9a47": {
   "about_ms": false,
   "category": "other",
@@ -6301,6 +6371,16 @@
   "summary": "The item is titled 'Can Amoxicillin Cure Toenail Fungus: Does It Work' and is attributed to Universitat de Barcelona. No article content is provided beyond the title, and it appears to be spam or promotional. It has no stated link to MS.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Can Amoxicillin Cure Toenail Fungus: Does It Work - View YTq3qJJrK"
+ },
+ "8e4af593fb6fa81d": {
+  "collected_at": "2026-12-04T06:20:33.050867+00:00",
+  "description": "Oculis (OCS) earnings date, results and history Quantisnow",
+  "id": "8e4af593fb6fa81d",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkdzFNbkRLbl9nSXNwU2duaVl0UkZ0eHpQc2RoOUNDY195cU40ME5vTDZQX3gzczlMMG52S2R1M0NJalljTlZsSmRlRklCNkhf?oc=5",
+  "published_at": "2026-11-30T20:19:31+00:00",
+  "source": "Quantisnow",
+  "source_type": "news_search",
+  "title": "Oculis (OCS) earnings date, results and history"
  },
  "8f3cb71a77158923": {
   "about_ms": true,
@@ -7038,6 +7118,16 @@
   "source_type": "news_search",
   "title": "Filamentous freshwater cyanobacteria show higher beta-lactam resistance in laboratory study"
  },
+ "9e4a09ec5f0a1251": {
+  "collected_at": "2026-12-04T06:20:33.050826+00:00",
+  "description": "Biogen Lupus Drug Fails 2 Pivotal Trials, But Could Still Become a Blockbuster Seller MedCity News",
+  "id": "9e4a09ec5f0a1251",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUcyU3dlR3lhN21wNTZxSzJvUURjbG51SWFlM05HdDlKZUtvd1dfdnJtb2lNX2FzdUtzY2V5bUhGZnpQWDBtcUNUdGNrN0JuaGxXWVAzNzI0SVNwYzJNNUJLQWpxa1dRd1JHRE5Sc2N5YTl1TE1rTERJbG4yakZua1hTR25EUTNESDNGZ3Q1OXBuVGVoNWp4cjZzZHFUc1dVeGc?oc=5",
+  "published_at": "2026-12-03T20:33:46+00:00",
+  "source": "MedCity News",
+  "source_type": "news_search",
+  "title": "Biogen Lupus Drug Fails 2 Pivotal Trials, But Could Still Become a Blockbuster Seller"
+ },
  "9ea23018630c9c8d": {
   "about_ms": false,
   "category": "other",
@@ -7237,6 +7327,16 @@
   "summary": "A Medscape report indicates that greater disability and anti-CD20 therapy are linked to a higher risk of serious infection in people with multiple sclerosis. No further details, such as study design or figures, were provided in the text.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Disability, Anti-CD20 Therapy Drive Serious Infection Risk in MS"
+ },
+ "a667b167125f88e7": {
+  "collected_at": "2026-12-04T06:20:33.051324+00:00",
+  "description": "Sore Throat? Think Twice Before Buying Amoxicillin JurnalPost",
+  "id": "a667b167125f88e7",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWVFZTBDMUMyWXVEdmcwaDNOMHp2VlU0bGtOX2JBZVZTQ0gzS3k4RW5sOVhXcXBVeEtuLWVIVFRGTEE0SmJVQjNRZXZvcnJreF9mQ1cyUFFXRm9YRTRqZU02QU9SZUhWLUotWlpWU05RN3oxQVJoUGxMVE9FZWlqS19JOERlOGZ0bFE?oc=5",
+  "published_at": "2026-12-03T09:49:09+00:00",
+  "source": "JurnalPost",
+  "source_type": "news_search",
+  "title": "Sore Throat? Think Twice Before Buying Amoxicillin"
  },
  "a6d753815fc9b68d": {
   "about_ms": true,
@@ -7964,6 +8064,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Interferon beta-1b for relapsing-remitting multiple sclerosis [Classics Series]"
  },
+ "b74bbb64e197733e": {
+  "collected_at": "2026-12-04T06:20:33.050916+00:00",
+  "description": "Approval Is Just One Piece of the Specialty Drug Pie The American Journal of Managed Care",
+  "id": "b74bbb64e197733e",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUZiX2MtMVlvbjFhOTF6aTNmeG9RN1N0bGdkRmZkajVsVk00RkhxUVhqdnJ2anlpbExxVTBjRXdGT0t3YnlVS1E0andNUk55QzI1a2ZYS1pFUHUwVWJKcEtmVnM5X2JRQk1sNmdmTmJvQlF4TXRGT2FnNjMyZE1wQzMwVzg?oc=5",
+  "published_at": "2026-12-01T21:48:55+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "Approval Is Just One Piece of the Specialty Drug Pie"
+ },
  "b7dcc8231484f222": {
   "collected_at": "2026-12-02T00:18:46.372381+00:00",
   "description": "FDA Accepts MoonLake's BLA for Sonelokimab, a Tri-Specific Nanobody Hidradenitis Suppurativa Treatment BioPharm International",
@@ -8298,6 +8408,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Novartis halts CAR-T trials after patient deaths"
  },
+ "c1293f2aad9dcabc": {
+  "collected_at": "2026-12-04T06:20:33.051005+00:00",
+  "description": "Home Multiple Sclerosis Injections Incur Lower Administration Costs in Dutch Study Bioengineer.org",
+  "id": "c1293f2aad9dcabc",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1lNUUk3TGtvRTdKUUMya25KX184blZPVW5oQWhRSzlPaE9MVmhSc2NCa0hVWEg5V2c2VV9UajNoQ3JPcmR6OWI4QWJrUkxXaEVfYUVWVnlzX09jZmFWdDJrYWlCeHlOTy00d2FQaGZiaFRzVnJEVk1kZWN2Vlk5R3VHWmZvWnpvY2Z4WHEtM19RZk91d2Vod1FSLXU5R05waEpIWlk5clR3Q2M?oc=5",
+  "published_at": "2026-12-03T19:32:37+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "Home Multiple Sclerosis Injections Incur Lower Administration Costs in Dutch Study"
+ },
  "c14eb6f7fbd3f5cc": {
   "about_ms": false,
   "category": "other",
@@ -8372,6 +8492,16 @@
   "source_type": "news_search",
   "title": "Multiple Sclerosis Therapeutics Market to Reach US$46.22"
  },
+ "c1b1959076c3faae": {
+  "collected_at": "2026-12-04T06:20:33.051330+00:00",
+  "description": "Antioxidants shift KRAS-mutant mouse myeloid disease toward T-cell leukemia Bioengineer.org",
+  "id": "c1b1959076c3faae",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDdIOEJSamFnUnU2UFpOMGt3SDNBUmJhSUtPVWJrMktTRWVpQWtjaG03WHRZSVkwZ1loZnh6TGRCTkRWM2tMdGoyZUp6bzNQa0tnNDdXc1BOcWpZdW9QS18zMUFmNTRQcWhlX3BiNVhCa25TOVczQW1sM3ppdlk3QnRqVERQZ0pyRlpyWmhiQjZHRnRiVDdVMUF2SmVaelVSdGc?oc=5",
+  "published_at": "2026-12-03T19:37:13+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "Antioxidants shift KRAS-mutant mouse myeloid disease toward T-cell leukemia"
+ },
  "c21ce822b207739f": {
   "about_ms": true,
   "category": "research",
@@ -8403,6 +8533,16 @@
   "summary": "Teva is discontinuing a mid-stage study of a neurodegenerative disorder, according to the headline. The provided text gives no details on the condition, the drug, or the reason, and does not mention multiple sclerosis.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Teva to discontinue mid-stage neurodegenerative disorder study"
+ },
+ "c3b506233d3969c7": {
+  "collected_at": "2026-12-04T06:20:33.050467+00:00",
+  "description": "Cognitive function remained generally stable over one year of observation in a small group of adults with multiple sclerosis (MS) receiving the approved oral therapy cladribine (sold as Mavenclad, with generics available), according to a real-world study in the U.S. Some participants also scored higher on tests of memory and information processing speed, although the […] The post Cognitive function remains stable in MS patients on oral treatment appeared first on Multiple Sclerosis News Today .",
+  "id": "c3b506233d3969c7",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/",
+  "published_at": "2026-12-03T13:00:40+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "Cognitive function remains stable in MS patients on oral treatment"
  },
  "c3bf9271fed75bae": {
   "about_ms": true,
@@ -8551,6 +8691,16 @@
   "summary": "An openPR.com press-release-style item titled 'Multiple Sclerosis Therapeutics Market (2033): FDA Priority'. The text provided contains only the title, with no details on data, products, or regulatory decisions.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Multiple Sclerosis Therapeutics Market (2033): FDA Priority"
+ },
+ "c7103c5e21f16e37": {
+  "collected_at": "2026-12-04T06:20:33.050772+00:00",
+  "description": "Biogen hopes to file lupus drug on mixed phase 3 data pharmaphorum",
+  "id": "c7103c5e21f16e37",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGtLVjZOMzluT183Ti1WaTdxMUtsQTBfY3VCWW8zeVA0aHNNNkdIeWZOTU1TTXlYekZKSW1FLWdhRFl0Vk1vanFiM2xYY09pTDZYTDNMd2JxdnFPb21HVjhYMFBDcmlJcmlNN0ZaV3hKcGw0N0lFN2pEOVQxVENFUGZhNA?oc=5",
+  "published_at": "2026-12-03T13:24:59+00:00",
+  "source": "pharmaphorum",
+  "source_type": "news_search",
+  "title": "Biogen hopes to file lupus drug on mixed phase 3 data"
  },
  "c71645f236764e39": {
   "about_ms": false,
@@ -8960,6 +9110,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA authorizes blood test to help assess multiple sclerosis disease activity"
  },
+ "d05b1f947446330e": {
+  "collected_at": "2026-12-04T06:20:33.051319+00:00",
+  "description": "Doctor issues alert over medication which can 'change how you look' Cambridge News",
+  "id": "d05b1f947446330e",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUE1NDNuWXgxWHlZNzBMWjZJY2dJNm4wOXZMU2NMcU1Fcl9WbnRlVVJWRjNBLXY4WGVQM0h3aE1qVERYT3ZXZjV5dFZadEkxZmdUa2hON3dOYlBXbUxJYVcyR2RZdDhrODg1NWIwNHRoRTdMY2hHWDNiOGt1RE01R2JFN2ZmcGlHMS1xdXFaanhnTkk?oc=5",
+  "published_at": "2026-12-03T13:23:00+00:00",
+  "source": "Cambridge News",
+  "source_type": "news_search",
+  "title": "Doctor issues alert over medication which can 'change how you look'"
+ },
  "d0a2e7b9887ffa11": {
   "collected_at": "2026-11-30T17:24:39.414043+00:00",
   "description": "Influenza Vaccine Triggers Immune Response in Patients With RMS on Ofatumumab Neurology Advisor",
@@ -9327,6 +9487,16 @@
   "summary": "A Nature article describes the discovery and development of fingolimod (FTY720), an oral drug used to treat multiple sclerosis. Only the title was provided, so no new findings or trial data are stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Fingolimod (FTY720): discovery and development of an oral drug to treat multiple sclerosis"
+ },
+ "db313c9d3482012f": {
+  "collected_at": "2026-12-04T06:20:33.051367+00:00",
+  "description": "Netherlands Updates Orphan Drug Arrangement for AQP4-IgG-positive NMOSD Drugs NAVLIN DAILY",
+  "id": "db313c9d3482012f",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVUVDVjF4cEstOTdybVZobWhWa0Zoa2J5djl3SERkUGVPZDdiejVJbkoyQUdEQm8tRXBuYmZyTWZmUU1mbXVnVFRvdDlVZWctVldxMHJwSTFKbFdnYmFISy1nQlZXTWlhVnBoV256Q3ZEZ0UtMWVJRHllVXhYNExrdVpHUks3RlVmRC1xOTZNWEZDZ2JSRURubjdrV0o4WEptRGhidVp3eTBXS2JRZGdKMFlENC04eDlJMGs0?oc=5",
+  "published_at": "2026-12-03T13:46:15+00:00",
+  "source": "NAVLIN DAILY",
+  "source_type": "news_search",
+  "title": "Netherlands Updates Orphan Drug Arrangement for AQP4-IgG-positive NMOSD Drugs"
  },
  "db74249b9e6e4aa3": {
   "about_ms": false,
@@ -10204,6 +10374,16 @@
   "source_type": "news_search",
   "title": "Century Therapeutics advances CNTY-308 into Phase 1 autoimmune disease trial"
  },
+ "e9d2f67c4b4266e4": {
+  "collected_at": "2026-12-04T06:20:33.050506+00:00",
+  "description": "",
+  "id": "e9d2f67c4b4266e4",
+  "link": "https://www.nature.com/articles/s41467-026-79741-w",
+  "published_at": "2026-12-03T00:00:00+00:00",
+  "source": "Nature",
+  "source_type": "research_news",
+  "title": "Detailed characterization of the immune response to Epstein-Barr virus in multiple sclerosis and following B-cell-depleting treatment"
+ },
  "ea4b4f66f7ea8a96": {
   "about_ms": false,
   "category": "trial_news",
@@ -10235,6 +10415,16 @@
   "summary": "A randomized controlled pilot trial, called NACTLYS, examined the safety and efficacy of N-acetylcysteine (NAC) added to standard treatment in patients with acute ischemic stroke. The text gives no results and does not mention multiple sclerosis.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Safety and efficacy of N -acetylcysteine (NAC) as an adjunct to standard treatment in patients with acute ischemic stroke: a randomized controlled pilot trial (NACTLYS)"
+ },
+ "eae229d042e1bfbe": {
+  "collected_at": "2026-12-04T06:20:33.050955+00:00",
+  "description": "Sanofi India CFO Rachid Ayari Resigns Effective September 30, 2026 scanx.trade",
+  "id": "eae229d042e1bfbe",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDZST0R2cUZ5dEJ0VjVBVDlKZnc2WUVybWVMMmtqLS0yRWxra29ES3BxZEZRT0U5cUkzMDJMOF9aZkVVaFlFNWg5N19TNnNmOW1OMEQ0NmNJODRHdko2UDNHUGVCNlY0UUtzRlpQSEFJRlhyUFY3bGlNOS1nWXdfM19zVE1rSEk4bDZuMGN4NmhFODRoQ1BaV1hobHlpamZGQnJKQWRCVzlMWXEtV0ZLUGdlUmxsQQ?oc=5",
+  "published_at": "2026-11-29T13:53:38+00:00",
+  "source": "scanx.trade",
+  "source_type": "news_search",
+  "title": "Sanofi India CFO Rachid Ayari Resigns Effective September 30, 2026"
  },
  "eaef2280653dee44": {
   "about_ms": false,
@@ -11039,6 +11229,16 @@
   "source": "Medscape",
   "source_type": "news_search",
   "title": "Updates in Relapsing Multiple Sclerosis From MS Toronto 2026"
+ },
+ "f903d11e387a98d3": {
+  "collected_at": "2026-12-04T06:20:33.051240+00:00",
+  "description": "EMA, FDA both accept filing of Novartis’ ofatumumab PharmaTimes",
+  "id": "f903d11e387a98d3",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGpIb1ZlaWtQdnJQamtQanRrRndoeURyeUUxNnQ3WGpTTnBRWU1sRDg3SE5zZ1UxdWNVbkF4WWcyMkJWazJabjNITGlIR2w3RDhRR1NlZGZKaHVETWhCT1BPZ091dm9Hd2U4ZFY4WU5ZTEwzR0RTVGEyS0t6UnljYUVObEljUk1qMUtnYk1lMms?oc=5",
+  "published_at": "2020-02-25T08:00:00+00:00",
+  "source": "PharmaTimes",
+  "source_type": "news_search",
+  "title": "EMA, FDA both accept filing of Novartis’ ofatumumab"
  },
  "fa15cda33e6a7575": {
   "about_ms": false,
