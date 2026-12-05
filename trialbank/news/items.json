@@ -377,6 +377,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "UniQure gets review date and adcomm; Inovio’s stock surges after approval"
  },
+ "0a246d3d03e29e56": {
+  "collected_at": "2026-12-05T14:41:46.370505+00:00",
+  "description": "Tolebrutinib Approved in EU for Nonrelapsing Secondary Progressive MS, Marking First Disability-Targeting Therapy in the Indication NeurologyLive",
+  "id": "0a246d3d03e29e56",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYXk2VlBrWDBTdV9nRTg1anU0SkdDRlJuUmxHclpKUEF1T0k1bS1nVXZkSUhqNV9OLTRSRlE3VF96Mk5NV1d3bWNvRmlIUHk0VXBOTWJLVFUyeXFwMnctNWFxSU5RZFM0OEpXVkg2U2IyejVSX0RBb21UbHNMMFpsdWlGMmZwei1uaXZYMnVTOTJlMEVkbFhfaklrRHhaREU2bnR3VFZ2Z25XS3NjbndMSWtBNXpPWEJoNzB6aXFDNGFnQTdpazNweVlOcDE5VVR5Z1FKdzJ0SVVZdmNBb21jM2ZYYkpvZw?oc=5",
+  "published_at": "2026-06-25T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Tolebrutinib Approved in EU for Nonrelapsing Secondary Progressive MS, Marking First Disability-Targeting Therapy in the Indication"
+ },
  "0ac46f5188c6c4b6": {
   "about_ms": false,
   "category": "other",
@@ -1031,6 +1041,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Subcutaneous Ofatumumab Shows Reduced Injection Reactions in Multiple Sclerosis"
  },
+ "1c494e87513a0581": {
+  "collected_at": "2026-12-05T14:41:46.369970+00:00",
+  "description": "Off-label treatment with rituximab once-yearly maintains disease control as effectively as every-six-month dosing in people with relapsing-remitting multiple sclerosis (RRMS), with most patients remaining free of flare-ups, new data from a large, late-stage clinical trial show. The findings come from RIDOSE-MS (NCT03979456), a randomized Phase 3 trial that compared the two dosing schedules in 205 […] The post Off-label drug equally effective in MS with 6-month and 1-year dosing appeared first on Multiple Sclerosis News Today .",
+  "id": "1c494e87513a0581",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/",
+  "published_at": "2026-12-04T18:45:54+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "Off-label drug equally effective in MS with 6-month and 1-year dosing"
+ },
  "1cac9dc6c59a66bf": {
   "about_ms": true,
   "category": "research",
@@ -1455,6 +1475,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Molecular signatures of amoxicillin phytotoxicity revealed by integrated cytogenetic, biochemical, and molecular docking analyses | Scientific Reports"
  },
+ "27a63369221722eb": {
+  "collected_at": "2026-12-05T14:41:46.370602+00:00",
+  "description": "Fingolimod capsules - Gilenya for multiple sclerosis Patient.info",
+  "id": "27a63369221722eb",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lNlRjZ2hRU1hmamJMcnlXc1dYc1k1aHUtMXdoTXVzR3A4a1p2NWk5Q0EzNDdwUlZIU0R4dVFKRUVFa3JhWE9vb2FJb2huazBtUnZwWmFmRGQ3U1hadG9aWDdKMmVFWFJP?oc=5",
+  "published_at": "2023-11-09T08:00:00+00:00",
+  "source": "Patient.info",
+  "source_type": "news_search",
+  "title": "Fingolimod capsules - Gilenya for multiple sclerosis"
+ },
  "27a72a6ca0bc4678": {
   "collected_at": "2026-11-30T17:24:39.413627+00:00",
   "description": "Roche receives FDA Emergency Use Authorization for novel four-pathogen lesion panel, including the first molecular test to support the diagnosis of syphilis Yahoo Finance UK",
@@ -1464,6 +1494,16 @@
   "source": "Yahoo Finance UK",
   "source_type": "news_search",
   "title": "Roche receives FDA Emergency Use Authorization for novel four-pathogen lesion panel, including the first molecular test to support the diagnosis of syphilis"
+ },
+ "27f42d214549a1bb": {
+  "collected_at": "2026-12-05T14:41:46.370341+00:00",
+  "description": "Friday Five — Ivonescimab bests Keytruda, key Lundbeck drug delivers in Phase III, Icotyde shows promise in Crohn's disease…and more FirstWord Pharma",
+  "id": "27f42d214549a1bb",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaF9zWTNiVk5LYjBSWFdyZG1DcnNKVHJTTFZRb09fVEpEenRqTk9wV21aWXE4SUlJVTZ3U0dkWk1yMUNvb1FDOUdHQXh2d0NDdzNN?oc=5",
+  "published_at": "2026-12-03T17:58:09+00:00",
+  "source": "FirstWord Pharma",
+  "source_type": "news_search",
+  "title": "Friday Five — Ivonescimab bests Keytruda, key Lundbeck drug delivers in Phase III, Icotyde shows promise in Crohn's disease…and more"
  },
  "287b88bc396aea82": {
   "collected_at": "2026-12-04T06:20:33.050448+00:00",
@@ -2452,6 +2492,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Zenas BioPharma and InnoCare Pharma Announce License"
  },
+ "3ca8b4c76deb3664": {
+  "collected_at": "2026-12-05T14:41:46.371568+00:00",
+  "description": "Russian Ministry of Health publishes clinical guidelines on neuromyelitis optica spectrum disorders Новости GxP",
+  "id": "3ca8b4c76deb3664",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaERtRW0tY0JXR0N0WVVMVUdHSHByWXdqbHBCX09Tb0lJZGxXNUlReE9YX2FFR2ZCcUJVMXVlakRrUXhMczZGSDltT084bFcxYnp3cmZRSUx3MDB5cTJSV2gwSzJFUFQtUVVRTlAyc3NSdkdKM2hsVXpjQk1FS1Nxa01kcTJjZGRGa0NLbEk5RllNWVg5VGx6b2JGX0xiM0xwcDVzMUtmbTJ4UWl0djFSRnVQRTM5WU5CNVdIbEpnWFMyX3pTMUtJM2xOUdIBywFBVV95cUxPaERtRW0tY0JXR0N0WVVMVUdHSHByWXdqbHBCX09Tb0lJZGxXNUlReE9YX2FFR2ZCcUJVMXVlakRrUXhMczZGSDltT084bFcxYnp3cmZRSUx3MDB5cTJSV2gwSzJFUFQtUVVRTlAyc3NSdkdKM2hsVXpjQk1FS1Nxa01kcTJjZGRGa0NLbEk5RllNWVg5VGx6b2JGX0xiM0xwcDVzMUtmbTJ4UWl0djFSRnVQRTM5WU5CNVdIbEpnWFMyX3pTMUtJM2xOUQ?oc=5",
+  "published_at": "2026-12-04T12:47:51+00:00",
+  "source": "Новости GxP",
+  "source_type": "news_search",
+  "title": "Russian Ministry of Health publishes clinical guidelines on neuromyelitis optica spectrum disorders"
+ },
  "3dd9b59e146b763c": {
   "about_ms": false,
   "category": "regulatory",
@@ -2577,6 +2627,16 @@
   "summary": "An MS Trust podcast episode from 2 August 2022 discusses how MS can affect relationships with family, friends, partners and colleagues. Billy from Shift.ms, who has MS, and Flora from the MS Trust helpline are the guests.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Relationships and MS"
+ },
+ "40e6b2bbdad44b65": {
+  "collected_at": "2026-12-05T14:41:46.370553+00:00",
+  "description": "Cladribine Reduced Relapses but Not Disability Progression in Secondary Progressive MS Bioengineer.org",
+  "id": "40e6b2bbdad44b65",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTlEZVozaHVXbzBKOXdjMi1mcm9FeXQ4Ujl1Z3NPdHZCN19UaXFkTWJXLUhNbWI5MFR5cFJQemtKNWxTcUJLVDF6bmdZZ2U4MFd0bjN3RkpiV2dZWmFUaDl6R196VTNvRVc4X2RiOGl4OTdQcHgxeHpOeEZVenZTY1hLa1JwcXdqNjB3SHlFd1FPX3lpVHEtblBDZXlFSHFtUlAxSmltakxRT1VwRVZZTw?oc=5",
+  "published_at": "2026-11-21T08:00:00+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "Cladribine Reduced Relapses but Not Disability Progression in Secondary Progressive MS"
  },
  "4116f68e37324ecc": {
   "about_ms": false,
@@ -3552,6 +3612,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Eco-friendly activated carbon derived from pomegranate peel for amoxicillin removal: batch adsorption, kinetic modeling, and thermodynamics"
  },
+ "534e6ffb35af763c": {
+  "collected_at": "2026-12-05T14:41:46.370314+00:00",
+  "description": "Biogen shares jump as lupus drug litifilimab wins in skin disease but fails in systemic lupus The Pharma Letter",
+  "id": "534e6ffb35af763c",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlZxR2F5UmxFdW42b21fVWJvQkNtTFlET0NxMEx6S1ZBV0VyM2YyX01tYUxPeTZSTjJqM2hjWTROQVItTVNHOEwxU1dzQXBkQVdjWlpLX0pORy14MmVESkdSRWdkV0QxTVFVRW5KTWk0VTNhVjJYVlNidi1XbXNmSkRYTkxzZ2k0MzJPbFFudnBvZW5PbTFBMld4TmRJQ2dkcGZiTHlERXNNQ2NzYkJRNEdoZGx4Uk5tUXJvanFQcm5kZVRJYjIyTkpPM2I4VVhZdFJNVw?oc=5",
+  "published_at": "2026-12-03T15:29:58+00:00",
+  "source": "The Pharma Letter",
+  "source_type": "news_search",
+  "title": "Biogen shares jump as lupus drug litifilimab wins in skin disease but fails in systemic lupus"
+ },
  "53eb3b23e003df1f": {
   "about_ms": false,
   "category": "other",
@@ -3985,6 +4055,16 @@
   "summary": "Novartis reported positive Phase III results for Leqvio and raised its 2026 profit guidance, according to the headline. The source text gives no further detail, and nothing in it mentions multiple sclerosis or related demyelinating diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Novartis Secures Dual Catalysts: Leqvio Phase III Success, 2026 Profit Guidance Upgrade"
+ },
+ "5ea2aed246e092dd": {
+  "collected_at": "2026-12-05T14:41:46.370816+00:00",
+  "description": "GLP-1s Improve MS Physical Activity, BLA Submitted for Z-Rostudirsen, Ofatumumab Outperforms Rituximab in NMOSD Study NeurologyLive",
+  "id": "5ea2aed246e092dd",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR19CWXY2ckZZUldLc1I3ZVhZT2IwWG5qRWh4aUhJSThnMkVtSkxudU9pMUZlc2o0azFwZ1ZoRXZ5VGM1c1UwVXd3MUhMWDR6eDZBa2d1aUpybTVnRWRSdno4SERJNkx1WUQzQ28yQWdRSUF6QkN1ZW1sMHFJSmE1blV6aGJjOTBfZTZnY3BlWjhJWHNLbXBHeXZLN29WX0E0MDJRbmtDcS10LUl0Zmp4NGVwUkNrRnh2ZGpWUVd6X1JSby14cldyZGxJMEdLSDBJQjlISTNLVkdBOU0?oc=5",
+  "published_at": "2026-05-30T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "GLP-1s Improve MS Physical Activity, BLA Submitted for Z-Rostudirsen, Ofatumumab Outperforms Rituximab in NMOSD Study"
  },
  "5f4616494b58951f": {
   "about_ms": true,
@@ -4690,6 +4770,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Clemastine Arm of TRAP-MS Trial Halted Following Increased Disability Accumulation in Progressive Multiple Sclerosis"
  },
+ "6c3ba9a34ffef102": {
+  "collected_at": "2026-12-05T14:41:46.371187+00:00",
+  "description": "S962 Comparing Cortiment® and Prednisone in... : American Journal of Gastroenterology Ovid",
+  "id": "6c3ba9a34ffef102",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWkE1M1BSNGVVdl9ONloxZ3JzRHFDQjl1ZFN1TmhVX0haY2QwLXV3Zm5CM3hjNjNWWGplMjl0b2VjVDZ6RU5pdENGYjJudE1fNzc4cTF2TTBZOWVybkM5YkU1eXhoV0pGdGR3MTNBTHVoeFk3WndSYTJjQlYzb0JzUFlVckJ0YUdjQnlpWl8yTVUwX3B4TnRDR01HZng2MXFlQk91SU4wOGRqM0IxMEc2bFJaUGdlVzJuWHRuS25haW5iY0tHTFlBdV9YTDljQ1k?oc=5",
+  "published_at": "2026-07-18T21:33:17+00:00",
+  "source": "Ovid",
+  "source_type": "news_search",
+  "title": "S962 Comparing Cortiment® and Prednisone in... : American Journal of Gastroenterology"
+ },
  "6c90e05dce9e683c": {
   "about_ms": true,
   "category": "research",
@@ -4713,6 +4803,16 @@
   "summary": "A meta-analysis of four controlled studies (126 people with MS) found resistance training alone was linked to higher blood levels of BDNF, a neuroplasticity marker (SMD 0.49). The authors say the evidence is limited and low-certainty.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Is resistance training effective to increase BDNF in multiple sclerosis? An updated systematic review and meta-analysis of isolated interventions."
+ },
+ "6ca1c5f4bfdb7bf6": {
+  "collected_at": "2026-12-05T14:41:46.370261+00:00",
+  "description": "Tiziana Life Sciences Announces Positive Results from Phase 2 Study of Nasal Foralumab in Multiple System Atrophy (MSA) Yahoo Finance UK",
+  "id": "6ca1c5f4bfdb7bf6",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUJXQk5KdXowa3Z6eUZQX0t3QUgyWl9TSHUwQ3F6eXI2dnU2dElidHNRdURPQkJ0eDdiWnIwUWllZG5YS3JkVUZGdGpWZmZERVlYalFVQlYyY0xoY29Sa3kwMEpoOTVuaW1qekR6cXBIY0dPbWtuUVgxbk9UcllMbmw2bjROdGFTbU9SQUdMcDVoV0U?oc=5",
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "source": "Yahoo Finance UK",
+  "source_type": "news_search",
+  "title": "Tiziana Life Sciences Announces Positive Results from Phase 2 Study of Nasal Foralumab in Multiple System Atrophy (MSA)"
  },
  "6cfd7fe674a79b11": {
   "collected_at": "2026-11-27T15:34:32.370380+00:00",
@@ -4845,6 +4945,16 @@
   "summary": "The Washington Post published an article titled \"5 medications that can cause bone thinning — and what to do if you're on one.\" Only the headline was provided, so the specific medications and recommendations are not stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "5 medications that can cause bone thinning — and what to do if you’re on one"
+ },
+ "6f9f3cb0b2325586": {
+  "collected_at": "2026-12-05T14:41:46.370464+00:00",
+  "description": "FDA approves first at-home TED treatment NZ Optics",
+  "id": "6f9f3cb0b2325586",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeko4VG40V2hSR09ZQ0pQZmRicHFYWG1oX29lcXBkTFRiRHNIaEJHcnBPTHdSSE91anR1YXc5NnlnUEVLdk91cDVLeEVMWGxrV1EzZTFCemV2X1RBWV9FNzBqZ0ZQZjhJTldUZTFNMzJnVWpJai03aXJqRHBjQkRlYVN1djQ?oc=5",
+  "published_at": "2026-12-05T11:05:10+00:00",
+  "source": "NZ Optics",
+  "source_type": "news_search",
+  "title": "FDA approves first at-home TED treatment"
  },
  "6fa63a312c602c36": {
   "about_ms": true,
@@ -5782,6 +5892,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Progressive Multifocal Leukoencephalopathy Complicating Treatment with Natalizumab and Interferon Beta-1a for Multiple Sclerosis"
  },
+ "82e736be262f1a90": {
+  "collected_at": "2026-12-05T14:41:46.370422+00:00",
+  "description": "Roche Holding (SWX:ROP) Wins FDA Approval For Gazyva In Lupus Yahoo Finance Singapore",
+  "id": "82e736be262f1a90",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnJOUldSX2xyUmVrem1BMnF0Wjh5UjBnNFlhanRKallVR09tSkRlbzJsb1ZIOGxFNDJ0empKSFhMdGRnSkM1dmtObWhDXzVKWXZ3NlpmSFRaR3lVWmVVbm03aTR3bVJ3ZmI3cWZKY2FXbDA4TFpGajRCSnZuaWhlWQ?oc=5",
+  "published_at": "2026-12-05T13:17:02+00:00",
+  "source": "Yahoo Finance Singapore",
+  "source_type": "news_search",
+  "title": "Roche Holding (SWX:ROP) Wins FDA Approval For Gazyva In Lupus"
+ },
  "83083a456a945f65": {
   "about_ms": true,
   "category": "trial_news",
@@ -6658,6 +6778,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Tiziana Life Sciences to present Phase 2a multiple sclerosis results at Jefferies conference"
  },
+ "95fe113ce79f660a": {
+  "collected_at": "2026-12-05T14:41:46.371260+00:00",
+  "description": "Amoxicillin and Clarithromycin Use and Delirious Mania in an Adolescent With Recurrent Catatonia and Psychosis Cureus",
+  "id": "95fe113ce79f660a",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdno4bUktLUZsMDNnd0NqZkJTR3d2elVoaVlrN1NKSG1aVFhGQkRyeGpUR1RkLXBfeWI0QnlieEo4akNVLXNDZ3FjcGRYOUcxU21MUUFoRGRwQ3VmVEg3WmdtOVZwRUpKQVN6eGVvQTl6MFJKU3ZuVkxmdFUydkNrQ25ob2hUMEowMmp2RmRvTmR3am9hVl9Eck8xSzdXVkF0SFZNOGtLWjdLV3BGenhnUzVNYjBGTmVHT3dwd2ZhM0duZWU5T2JSTHNLel9Ua1RSMTFNN204NXljM3dTTXNTTmgtMA?oc=5",
+  "published_at": "2026-07-09T07:00:00+00:00",
+  "source": "Cureus",
+  "source_type": "news_search",
+  "title": "Amoxicillin and Clarithromycin Use and Delirious Mania in an Adolescent With Recurrent Catatonia and Psychosis"
+ },
  "9600d37f79bf1066": {
   "about_ms": false,
   "category": "other",
@@ -6757,6 +6887,16 @@
   "summary": "NR Times reports that Neuralink has received FDA approval for a study in ALS. The source text gives no further details, and the item does not mention multiple sclerosis or related demyelinating diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Neuralink receives FDA approval for ALS study"
+ },
+ "985711dfaf31fe20": {
+  "collected_at": "2026-12-05T14:41:46.370574+00:00",
+  "description": "Multiple Sclerosis Disease Activity and Disability Following Cessation of Fingolimod for Pregnancy Neurology® Journals",
+  "id": "985711dfaf31fe20",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPakdRQ0dSdDUzUHdmTVlxaDNOSUNHYi16MFBSNkxXYmdRRHVpSWpKRkgwYUNPa280a3ViVGV3OUZGLXotZ1pQNThZMUxRNFNnc0JuRFBTaUNZLU9yLWpkQm40Slo4d2s3Rmc?oc=5",
+  "published_at": "2023-05-22T07:00:00+00:00",
+  "source": "Neurology® Journals",
+  "source_type": "news_search",
+  "title": "Multiple Sclerosis Disease Activity and Disability Following Cessation of Fingolimod for Pregnancy"
  },
  "988ac15d3e4288ed": {
   "collected_at": "2026-11-30T17:24:39.413647+00:00",
@@ -7312,6 +7452,16 @@
   "source_type": "news_search",
   "title": "Evolving Role of Ofatumumab Since Approval"
  },
+ "a5d3db6eb8403cef": {
+  "collected_at": "2026-12-05T14:41:46.371091+00:00",
+  "description": "Successful N-Acetylcysteine Treatment of Trimethoprim/Sulfamethoxazole-Induced Acute Liver Injury Ovid",
+  "id": "a5d3db6eb8403cef",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVNWNTVrd1VnNkhsNzVFN2h2cEFvd1BhZVBYbTBIbFc0RUt6bDRrZ2FkM3pjX3E1cGNHZlBjWldfNlZOTnRUMXp3NVcwWWlXMU5XQ1NSeVZ3RGJUT3QxOUxiSVdOZU5vd1dWQ2hJMlU0bGstNnV4YndfTV9fRWVVeWcwTDljWWFXcTkyVFJ4dUZCV3dONk91S2VGYm8ya3M5bEhBcVZR?oc=5",
+  "published_at": "2026-07-29T15:48:34+00:00",
+  "source": "Ovid",
+  "source_type": "news_search",
+  "title": "Successful N-Acetylcysteine Treatment of Trimethoprim/Sulfamethoxazole-Induced Acute Liver Injury"
+ },
  "a60dca0d260797b3": {
   "about_ms": true,
   "category": "research",
@@ -7465,6 +7615,26 @@
   "summary": "NEJM has published a study comparing tolebrutinib with teriflunomide in relapsing multiple sclerosis. The text provided gives only the title, with no results, so outcomes and safety findings are not stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Tolebrutinib versus Teriflunomide in Relapsing Multiple Sclerosis"
+ },
+ "a8d4ee3ea7c1093b": {
+  "collected_at": "2026-12-05T14:41:46.370610+00:00",
+  "description": "The Use of Glatiramer Acetate in Multiple Sclerosis NeurologyLive",
+  "id": "a8d4ee3ea7c1093b",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTJSeFJYV1NqYXRXZFZnX2dWLXIxZkVhV0k4ZEdKMkpBUnhpSE5kMm1vMjlsOVgtczk3THFTN0VsNGdzaFZydnRLcE5NYTF4NGE2ai13bGpKY3M3bXNxYlc2bjF4dllVZVZSa1hwNklreWpSNV9udGc3cms5U21ZUVpWVWNkQnlHaWhfN1RkZw?oc=5",
+  "published_at": "2020-09-03T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "The Use of Glatiramer Acetate in Multiple Sclerosis"
+ },
+ "a8f2f539114aa3e8": {
+  "collected_at": "2026-12-05T14:41:46.370957+00:00",
+  "description": "Study: Ofatumumab Shows Efficacy Up to 6 Years for Multiple Sclerosis Pharmacy Times",
+  "id": "a8f2f539114aa3e8",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSE03QVlZQmt0b2pVbi1iR1FnNkVTUWNMb2lLOFZzanoxZjVQaDJQcjJfRVZsV05ya1N1aDhkN0xiRDZQY1pqeGdGUUNQczQzWmhzVTlSOGgyZUlkN3JRdzQ2U3lwZERrZ1FPVlVfSlJZQVdqUV9rYmhoSmd4bE40WlU1VjdTOWFsOGlsQ0VRV2h3Q2s5Zk9xaWxDOE9tOVdxdXVianVB?oc=5",
+  "published_at": "2024-04-23T07:00:00+00:00",
+  "source": "Pharmacy Times",
+  "source_type": "news_search",
+  "title": "Study: Ofatumumab Shows Efficacy Up to 6 Years for Multiple Sclerosis"
  },
  "a9600c963d11a849": {
   "about_ms": false,
@@ -7768,6 +7938,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Successful N-Acetylcysteine Treatment of... : American Journal of Gastroenterology"
  },
+ "adc1065630d55837": {
+  "collected_at": "2026-12-05T14:41:46.370431+00:00",
+  "description": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus PR Newswire",
+  "id": "adc1065630d55837",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNng1V19HaEFRYTFvcUlRaTZpR0xoSklXajVBWG9qcnRNZmNEbk5jc0dLdmJtR2k2S0pwN05MaTVYRnF5UXFPeWEwY18wR1BaYXJTUEZ4bTRndTl2TXJ3YjZ5WTNTcVJFNWxvR3dqLVZzVDZqRzVyU3hFQ04yMktZcWtSOXRTbnJHODV5SmgwTDQ5Rnk2djRTQU9GQmhXaUlnU1JWS093SjV4YTZ5WFVZQnZtdnlHNDF0aDNlczlvdXA1aXhreHZpUF91THROa0g2eG1fY3d4a0o3TFhMeWc1dUVwR1U3ZXVNVWJId1FXdTVpS3BfTlFCZGlKUjA0VGNO?oc=5",
+  "published_at": "2026-12-04T19:36:00+00:00",
+  "source": "PR Newswire",
+  "source_type": "news_search",
+  "title": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus"
+ },
  "ae7e02c227d2f573": {
   "about_ms": false,
   "category": "other",
@@ -7899,6 +8079,16 @@
   "summary": "According to an openPR.com headline, Roche's satralizumab has received FDA priority review for MOGAD (myelin oligodendrocyte glycoprotein antibody-associated disease). No further details, such as trial data or a decision date, are given in the text provided.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Roche's Satralizumab Secures FDA Priority Review for MOGAD,"
+ },
+ "b24491c7f6865b58": {
+  "collected_at": "2026-12-05T14:41:46.370459+00:00",
+  "description": "Dr. Reddy’s Receives U.S. FDA Approval for denosumab Biosimilars SYBDENSI™ and FIDONCY™ Yahoo Finance Singapore",
+  "id": "b24491c7f6865b58",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jR0FWUDFzVXF2dFNJdlQ0UTEtZ3Ixa3dNM2VFZnlEZDFBUnV4X0dtQmtncU5QcTg0dHNMZzUtUHRULWR3X3FnNkZob0V3WmtpYmVsUW9JT3N0OFMzbHJpbjRtTFEtS3NEQmI0M2xwcVVaZWZYX2pld0JGTUU?oc=5",
+  "published_at": "2026-12-05T07:17:00+00:00",
+  "source": "Yahoo Finance Singapore",
+  "source_type": "news_search",
+  "title": "Dr. Reddy’s Receives U.S. FDA Approval for denosumab Biosimilars SYBDENSI™ and FIDONCY™"
  },
  "b28e6f0d9276112d": {
   "about_ms": false,
@@ -8749,6 +8939,16 @@
   "summary": "Cleveland Clinic Health Essentials published an article titled \"What To Know About Biologics for COPD.\" Only the title is available, so no details on findings, drugs, or any link to multiple sclerosis can be stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "What To Know About Biologics for COPD"
+ },
+ "c745361ee608484a": {
+  "collected_at": "2026-12-05T14:41:46.370302+00:00",
+  "description": "Biogen’s lupus hopeful posts mixed results in Phase III Clinical Trials Arena",
+  "id": "c745361ee608484a",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGt1TFQzSFRpUno4dWR5bU9Dc1d6b3RWWVB1M1pDaVRubDd4dENJaG12V1FyenBlckhuaGUxVVZSVEdzaGZ6OUl4TFR4Q00zMEZYbnB6aUpwWUlUeEJQU3VxS094VmxXTGhHaC1jdVJCZjAzMGJIRjU1c05PRFlUZV9MZUFxWE15eU1MWVZtU2s0ci1H?oc=5",
+  "published_at": "2026-12-04T14:55:17+00:00",
+  "source": "Clinical Trials Arena",
+  "source_type": "news_search",
+  "title": "Biogen’s lupus hopeful posts mixed results in Phase III"
  },
  "c851ef91581e6f73": {
   "about_ms": false,
@@ -10106,6 +10306,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "newsGP - Miscarriage risk from common antibiotic reaffirmed"
  },
+ "e58df040d75d7f11": {
+  "collected_at": "2026-12-05T14:41:46.371310+00:00",
+  "description": "Reaction occurs due to wasp sting; recurs again after treatment The Detroit News",
+  "id": "e58df040d75d7f11",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHZkOUJqSG9VZW5zNmlBZWlqM01FeWlWbVR6bVAtbVZ6Sl90TjFIeldIMnRjb2RlSWJoMmV6cWNsbk1laXpnSmRyMkdXSGNfazNob0FJTTBlWldneG14M1UyVjEtckUtMjNVejJPSjM3elUwbUEwLVN2b0M3VkFxZHV6SEtSWDBvNTlEN1ZGVzlaT3RBVUVhbnRTR1F4dzVfTzJkY2ZtajBDOGN6YmwzSjRVZ3EzZ2Q5ZDdKag?oc=5",
+  "published_at": "2026-11-27T10:02:00+00:00",
+  "source": "The Detroit News",
+  "source_type": "news_search",
+  "title": "Reaction occurs due to wasp sting; recurs again after treatment"
+ },
  "e601377449339a56": {
   "about_ms": false,
   "category": "other",
@@ -11445,6 +11655,16 @@
   "summary": "This STAT roundup is titled as covering an approval of a novel stroke drug and a warning about GLP-1 drugs. No MS, NMOSD or MOGAD content is stated in the available text, and no further details were provided.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Pharmalittle: We're reading about an approval for novel drug for strokes, a warning for GLP-1 drugs, and more"
+ },
+ "ffa7830c72ac9b09": {
+  "collected_at": "2026-12-05T14:41:46.370282+00:00",
+  "description": "FNP122 Fails to Significantly Slow Functional ALS Decline in Phase 3 ADORE Trial NeurologyLive",
+  "id": "ffa7830c72ac9b09",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTAwVEJBRC1pUUk0eEh4eUhJUXlhR1I4NDR6c3VZR0lYZzRQT0l4S1JIRGc3cXhEdXlxMFJmM0x5a3oxdncycGhSajBFdWllaDM5aUpNZno5SGM0T18tWlJ6SXdPSEFPXy05bHgyMU9oQnJFOWNmM2F5azNaRWxSNFpmbi03ZkRDQ3FyTXpwQi03X2FMZzdKbzVJOEVyOFBfTGhNLTZnNHdjbnpPUnc?oc=5",
+  "published_at": "2026-12-01T18:33:17+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "FNP122 Fails to Significantly Slow Functional ALS Decline in Phase 3 ADORE Trial"
  },
  "ffb43a210191fd42": {
   "about_ms": false,
