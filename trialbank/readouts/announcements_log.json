@@ -1,15 +1,15 @@
 {
- "run_at": "2026-11-29T12:38:38+00:00",
+ "run_at": "2026-12-06T12:38:10+00:00",
  "have_key": true,
  "model": "claude-sonnet-5-5",
  "lines": [
-  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXETULxsUrkpnqitvgzy\"}",
-  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXETUnGQNo5SEmYwjGN3\"}",
-  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXETVEHqS5qyfjQkznH4\"}",
-  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXETVi4gErcw7tu41vBd\"}",
-  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXETW8sMJEN9wxUK9Tsf\"}",
+  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkV5pQ9Wsdqt8LmEpdFm\"}",
+  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkV5pdnfCX8yXNdPZJoT\"}",
+  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkV5pqgqzijbsafDZe7y\"}",
+  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkV5q27Me1GcmFfQEWx5\"}",
+  "reading failed: RuntimeError Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkV5qD1kt3dV9vAwgzo2\"}",
   "announcements: five readings failed in a row, stopping new readings this run",
-  "announcements: 67 candidates, 5 read this run, 12 results for 11 trials"
+  "announcements: 72 candidates, 5 read this run, 12 results for 11 trials"
  ],
  "error": null
 }
