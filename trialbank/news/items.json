@@ -3596,6 +3596,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Woman’s anaphylaxis triggered by amoxicillin in partner’s semen: case report"
  },
+ "52b325635cd321ea": {
+  "collected_at": "2026-12-06T14:41:08.751670+00:00",
+  "description": "Amoxicillin/Clarithromycin springermedicine.com",
+  "id": "52b325635cd321ea",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2lzSWU3a1luTE04WkRTUXRJc2p0NWZHVV8wWGRyajd3UUhzVG4zMl90N3dDaXdpc0p3bE0zbTZNRFV4U290akhLMkF5Y3ROYWNjZGtMT2h6cjNWX19XSFQzSUdLWndGQ3o2RzFjUWluTUF0Sk0tYlFyVUJjYnVRel85eVNkYTdKdFY3R2JJSlh5ZVhnLVlpR0ppMA?oc=5",
+  "published_at": "2026-10-17T07:00:00+00:00",
+  "source": "springermedicine.com",
+  "source_type": "news_search",
+  "title": "Amoxicillin/Clarithromycin"
+ },
  "52e8115f9bdc51f4": {
   "about_ms": false,
   "category": "other",
@@ -4519,6 +4529,16 @@
   "summary": "An openPR.com press-release-style piece titled 'Tysabri (natalizumab) Market Outlook Signals Expansion To Billion Through 2030' projects market growth for the MS drug. The text provided gives no figures, clinical data or regulatory information.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Tysabri (natalizumab) Market Outlook Signals Expansion To Billion Through 2030"
+ },
+ "6812d7d3189f086e": {
+  "collected_at": "2026-12-06T14:41:08.751239+00:00",
+  "description": "Once-yearly rituximab controls relapsing-remitting multiple sclerosis News-Medical",
+  "id": "6812d7d3189f086e",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazFndWJLTkNTNWQzXzNBODU2YWczSjJuRDFtamNpXzFJTC1ic2pnZXhzTkJORnQ5dlVCcjFnN2pCWGFUejRZdmlTLVlXSDFsRFdsM243VmR6NGxub1JEci1lMFZqT2pTNWE0amhiU0w0R3haeC1pcW9ibkVxRmFINEM1Wk9OUmdST2RFMGxIRGFTVExUWjFoaFFwV3F1VVcxSk5fNG02X3YzVWtJM015QWNMNHdJTHlC?oc=5",
+  "published_at": "2026-12-03T02:59:00+00:00",
+  "source": "News-Medical",
+  "source_type": "news_search",
+  "title": "Once-yearly rituximab controls relapsing-remitting multiple sclerosis"
  },
  "68990c0c612d9c95": {
   "about_ms": false,
@@ -7400,6 +7420,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Rx Product News"
  },
+ "a4915a7a6bb22108": {
+  "collected_at": "2026-12-06T14:41:08.751243+00:00",
+  "description": "Infection Risk Varies Across Multiple Sclerosis Therapies EMJ",
+  "id": "a4915a7a6bb22108",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWlPQkRtSFFfSFY2Zld5TEZjNW9Gbl9qNjNPWEJVME9JY1BlUDFGZUd2RWlSa3ppY1lYRkdyUG80Z1R0aGJuMUdFWHRSMTByaUFXUzhzRjI4bGxxZTFTeWRObmpObHozZUt0TkZPWGozV0I0R0lOckcxVjJFazN1OVg0ci1GeFl1aXJjU1ZtRTJvaS1ySHlqemFwcGtUWGhVd3c?oc=5",
+  "published_at": "2026-12-06T10:04:09+00:00",
+  "source": "EMJ",
+  "source_type": "news_search",
+  "title": "Infection Risk Varies Across Multiple Sclerosis Therapies"
+ },
  "a4efb77623142b75": {
   "collected_at": "2026-11-29T14:32:13.533070+00:00",
   "description": "Annual Rituximab Proves Non-Inferior to Semiannual Dosing in Multiple Sclerosis Trial Bioengineer.org",
@@ -7889,6 +7919,16 @@
   "summary": "An MS Trust podcast episode features a neurologist explaining disease modifying drugs (DMDs), most of which are for relapsing remitting MS. In RRMS they reduce relapse number and severity; each NHS-approved drug has different benefits and risks.",
   "summary_model": "claude-sonnet-5-5",
   "title": "What are disease modifying drugs in MS?"
+ },
+ "ad68eb98613a0712": {
+  "collected_at": "2026-12-06T14:41:08.751225+00:00",
+  "description": "Marijuana Legal Battles That Will Reshape the Marijuana Markets : Courts, Regulators, and Class Actions Digital Journal",
+  "id": "ad68eb98613a0712",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzM0R25VUkZTT0ZXZEhTdU9USnhWelBidnQtcmd4QTUtUG1hYW5mMmtBb2NnbTdaRkl6N3B2Y3ZhLUFXcTRHMjY4NWNvaGtKOWMzTTBQQnhNejk5S3NJUlAzVjRmTmI3UGNnbmFaNDI1bG9CLUtVODA0REZNMTRMYl9NZ19BQVQ0VWNNTUpjMkRTaDYtTDFPZEMzSk1IWWdsM0Q0SVQxek9xYjg?oc=5",
+  "published_at": "2026-12-06T03:34:12+00:00",
+  "source": "Digital Journal",
+  "source_type": "news_search",
+  "title": "Marijuana Legal Battles That Will Reshape the Marijuana Markets : Courts, Regulators, and Class Actions"
  },
  "ad77ec9f957e7b65": {
   "about_ms": true,
@@ -8433,6 +8473,16 @@
   "summary": "A personal column from MS News Today describes living with migraines in MS. The author says some migraines come and go with brief relief, others linger for days and disrupt normal routine, and another kind is anticipated before it arrives.",
   "summary_model": "claude-sonnet-5-5",
   "title": "The hardest part of MS migraines is living in the space between them"
+ },
+ "bdba0ef49079f757": {
+  "collected_at": "2026-12-06T14:41:08.751856+00:00",
+  "description": "Randomized Trial of Amoxicillin for Pneumonia in Pakistan NEJM",
+  "id": "bdba0ef49079f757",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZeEFqdWFwOHl0ZjF2MFVqX3lwUkR6TmpIbVVMbVNwSTdEbkgtdkxheFhjMG1MRjFMTnpvQ0RidUJMUGlDT3FRV3c1SzlIVDlTN19rTmNyVUpFdlp2c09PTA?oc=5",
+  "published_at": "2020-07-01T07:00:00+00:00",
+  "source": "NEJM",
+  "source_type": "news_search",
+  "title": "Randomized Trial of Amoxicillin for Pneumonia in Pakistan"
  },
  "bddc993dc8a25937": {
   "collected_at": "2026-11-28T14:30:50.035364+00:00",
@@ -9230,6 +9280,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Immunic Announces Vidofludimus Calcium Reduced Risk of Disability Worsening by 30% in Primary Progressive Multiple Sclerosis Patients from Phase 2 CALLIPER Trial"
  },
+ "cdd9512237c01398": {
+  "collected_at": "2026-12-06T14:41:08.751256+00:00",
+  "description": "Study Links Infection Risk to MS Therapy Choice Wisevoter",
+  "id": "cdd9512237c01398",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczRxZGZhYm04WXZ5MEJ2MllPZ2w5ckNjVHNGS25CNzVkcXZXZW1iX0xXOVFtY3VjLUFLZ0U1ekJHbFBOMFJhelhOU19NMXpjaHRDa2tpc044SHZyd2h6V1N4a2pwckdDNXhaVzVwaDZtSGRGOUszM08wVjc2dHJ3RTNRU2xvT2N5?oc=5",
+  "published_at": "2026-12-06T08:59:00+00:00",
+  "source": "Wisevoter",
+  "source_type": "news_search",
+  "title": "Study Links Infection Risk to MS Therapy Choice"
+ },
  "ceed466538b2c309": {
   "about_ms": false,
   "category": "other",
@@ -9371,6 +9431,16 @@
   "summary": "University of Cambridge reports that a trial found a diabetes drug and an antihistamine, used together, could repair damage caused by multiple sclerosis. The provided text gives no details on the drugs, participants or results.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Diabetes drug and antihistamine could together repair multiple sclerosis damage, trial finds"
+ },
+ "d19ce6ba4c15356d": {
+  "collected_at": "2026-12-06T14:41:08.751159+00:00",
+  "description": "Tiziana Life Sciences Announces Positive Results from Phase GlobeNewswire",
+  "id": "d19ce6ba4c15356d",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPai1tUGhYODU4R0k4NjFMQ1dqMVpaYTdESG1rMHJ3NkpPRVlTeEtiSFlSMnR5d2c2NEQtUENmTUhfMTFpQ3kxcEpJYk5DSXAwMnFQVVpRQWJYZmNKaVdTV0tFWjJyLVdoaFV4UkVrUm4zLXhKSGVwa0QtQW5PTmFIZ05QX0pHR3IyQmFlemRXaDFPZUVlTWZHd3VUWnZmZWR6dXc4NFVDb3FaQTl3YkJQOEZneXpzdDJXUU9OQVRwVXF6SDc3WmhWenlqXzlVakFhaWxhLURmWWxWQ1pRMFdGSzdCdjgyWmxRTDVyNVBpUGZTbnlEMFd4UWY3MnlEaEIxeHFfeHVTQTBpQ2JUOFh1Szh6dGhVY1p6?oc=5",
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "source": "GlobeNewswire",
+  "source_type": "news_search",
+  "title": "Tiziana Life Sciences Announces Positive Results from Phase"
  },
  "d27a7b7b32f7b4cb": {
   "collected_at": "2026-11-27T15:34:32.370440+00:00",
