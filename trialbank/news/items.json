@@ -9,6 +9,16 @@
   "source_type": "news_search",
   "title": "Obinutuzumab Beta Cuts Relapses in Phase 3 Trial for Neuromyelitis Optica Spectrum Disorder"
  },
+ "008f16aee4ad8a6e": {
+  "collected_at": "2026-12-12T21:01:07.264855+00:00",
+  "description": "Immunic downgraded by Ladenburg Thalmann Quantisnow",
+  "id": "008f16aee4ad8a6e",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPczhERU1LNWh2M2lnQmdjUVRESWFuU1NHZUZZRVd3TmxXMFNvS3dOWkZMYVgwaDRUZk9tTGJNdnp2UWhoQ0VqcTB3dnpTQV81OXNkSkhDMERPZlk0dUZoc0E5aFVBamJLQ2FpRFo5NzVuUFNLY2JtNUY4MUVDUzQ2bzhDS1lURnE4azh3?oc=5",
+  "published_at": "2026-12-09T14:39:46+00:00",
+  "source": "Quantisnow",
+  "source_type": "news_search",
+  "title": "Immunic downgraded by Ladenburg Thalmann"
+ },
  "00a0ffb6163c2fbf": {
   "about_ms": false,
   "category": "other",
@@ -765,6 +775,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Vitamin D and Sleep; Metformin-Cognition Link; FDA Rejects Duchenne Drug Again"
  },
+ "11cb9c4bf332668d": {
+  "collected_at": "2026-12-12T21:01:07.264775+00:00",
+  "description": "Levi & Korsinsky Notifies Investors of Pending Investigation Into Securities Claims Involving Immunic, Inc. (IMUX) GlobeNewswire",
+  "id": "11cb9c4bf332668d",
+  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZGlTZVVYdHBxWkJxdVN2eEhhY0wzTV9weE1EeHdGRmZTTkswVHFjNG5fbUFuVkx2dFlrNGR5UW9BekdfSlNNMl92Uk15T19ROVBzaTI5b1lBSzdBLUlNM0JOd2l3V2xSYlpsemRjNXJteWVjZ2YtTWxJSDNXUmFsbVpBb3RjQXJfdjZlQkdhUmMxb2MtbjFuSzJ2OFdWVjNyWUtuQUJicXFPQ1kwdWFZUnJQcmFzTFU3b0phTzVTUGlMb0hrQVFaSk00WFFpeThfYXFNS3V5ZERLb3k1RTRscEtkdlpBRm5PYmE2NVc4d2t6enFiWUpkeFZTZDA0WjktYUpxdXQwaGE3bWh5ZThnbg?oc=5",
+  "published_at": "2026-12-11T15:11:00+00:00",
+  "source": "GlobeNewswire",
+  "source_type": "news_search",
+  "title": "Levi & Korsinsky Notifies Investors of Pending Investigation Into Securities Claims Involving Immunic, Inc. (IMUX)"
+ },
  "11d4c4c8f6705aff": {
   "about_ms": false,
   "category": "other",
@@ -945,6 +965,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Real-World Study Demonstrates FDA-Approved NMOSD Therapies Outperform Rituximab on Relapse Outcomes"
  },
+ "1711620dc1e47278": {
+  "collected_at": "2026-12-12T21:01:07.265328+00:00",
+  "description": "Need for Escalation to Systemic Prednisone... : American Journal of Gastroenterology Ovid",
+  "id": "1711620dc1e47278",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjFKakI1ZU5qTWR2bGpnRHdHVDFlb3JBRktDd09CV2ExTGRma3FzN2RPNnRTX3RmUXJjcml1Wnh6LXlyQm04Ny1tTUdhNHh5NW4yQmNiaFRqVW9RWER6NnpqdUxUcHBlOFVEY2tpcmZTcmpBNDZjVElMS041S3pOajM0c3VJMElMSTFlRDE0d3ZMMWtmSjE1R19fQWdIV1hKbGZfSTRXRV81eU85M0lKbVRLOUpodnJZQW9v?oc=5",
+  "published_at": "2026-07-17T19:10:09+00:00",
+  "source": "Ovid",
+  "source_type": "news_search",
+  "title": "Need for Escalation to Systemic Prednisone... : American Journal of Gastroenterology"
+ },
  "1744c8a99e20d05b": {
   "about_ms": true,
   "category": "living_with_ms",
@@ -976,6 +1006,16 @@
   "summary": "A Nature-published study reports that fingolimod changes the transcriptome profile (gene expression pattern) of circulating CD4+ cells in people with multiple sclerosis. The provided text gives no further details on methods, sample size, or clinical significance.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Fingolimod alters the transcriptome profile of circulating CD4+ cells in multiple sclerosis"
+ },
+ "17a6d68308410e8c": {
+  "collected_at": "2026-12-12T21:01:07.264753+00:00",
+  "description": "XS411 Receives RMAT Designation, FUS-ALS Demonstrates Statistically Significant Benefit in ALS, IMU-838 Fails to Meet Primary End Point NeurologyLive",
+  "id": "17a6d68308410e8c",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcDBrQnI3dWZSRllQWU94ckNxT2o2UEtSbGUwWDBvQ0xXeUxWNldIRGI0OWV1QjNiZDVrbUNPY2NNejhMZTlGc3RpMU9DRm53TVR5bE5vbXlPb0ZZSVhBNlhMcVAwd01MTXBoQUxRMFFGTlJpV2lteW5HUzRpNFdsc0Q3RXlJNzBDdjh3TThmQkIzbkVIclFITkdmelZIQUxSUGRqUXlHTXhQZGlDLS1CZV9hc2pBcFZ3V0ZiSnppaXpHbnAybUItSmVOcmNpbE9YMHFJSHhFVEJwbHdPLWdSek9ZTkVuWWFTLXpVeVRRS3lkRTYz?oc=5",
+  "published_at": "2026-12-12T14:29:20+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "XS411 Receives RMAT Designation, FUS-ALS Demonstrates Statistically Significant Benefit in ALS, IMU-838 Fails to Meet Primary End Point"
  },
  "17eab7de0e008f32": {
   "about_ms": true,
@@ -3226,6 +3266,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Final Results Reported for EPISOD1 Trial of SOD1-ALS Gene Therapy AMT-162"
  },
+ "463bd28bc09afab3": {
+  "collected_at": "2026-12-12T21:01:07.264898+00:00",
+  "description": "Roche adds early-stage option to MS franchise with up to $1.45B Progentos buy BioSpace",
+  "id": "463bd28bc09afab3",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa09vNE9wTDlhR0liN3VQUHJtU0JMZ2s2UUdoeExJWkN1bFk0WkhZLVF4MnRLckdGbVZlRnQ0bk5USUlyNW5pWlptTGt1SFVGNnZZamZjaTF6dm1UMU1HNFhYTkN1TVVLV2RYb2gwUW14QUJ4bjUyeDhra0QyMmJrd2xwQjBqakw0czJvZGhvWGF3cUpyemZiQXNWMVVxbFNqNEs4Y1l5QzBJcF9ENFJZ?oc=5",
+  "published_at": "2026-12-09T13:22:44+00:00",
+  "source": "BioSpace",
+  "source_type": "news_search",
+  "title": "Roche adds early-stage option to MS franchise with up to $1.45B Progentos buy"
+ },
  "46657bd3416234ed": {
   "about_ms": true,
   "category": "treatment",
@@ -3573,6 +3623,16 @@
   "summary": "A Scientific Reports paper examines whether T-cell subsets measured before treatment are associated with how well people with multiple sclerosis respond to fingolimod. The source text gives only the title, with no details on methods, participants or results.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Pre-treatment T-cell subsets associate with fingolimod treatment responsiveness in multiple sclerosis | Scientific Reports"
+ },
+ "4bf613fb2885b6ab": {
+  "collected_at": "2026-12-12T21:01:07.264859+00:00",
+  "description": "Roche Holding stock: CHMP backs Gazyva for kidney disease ad-hoc-news.de",
+  "id": "4bf613fb2885b6ab",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenZCVEpGa3RPY2h2cWtTU1luaGJBZXdCSm9jdWFRZVBiVENid3dLbWk4N3Y0SWVORzJabGFmdHRjb0NrdnR4MWdiNW1vMHJhQXZpUWlFVzlkZlZrcnI3TmlZeS1XejV6NGR6S3p1MkQ5SkxoZVo1RVVLRUFwUGwxZENPR25tSF9XNHlmbTFxMlI0bFBPUHJNU1JWSXVndjRTdEYyYUN1cUZDU0JxWGFGVDRWSTcteF9NUFI4?oc=5",
+  "published_at": "2026-12-12T11:35:28+00:00",
+  "source": "ad-hoc-news.de",
+  "source_type": "news_search",
+  "title": "Roche Holding stock: CHMP backs Gazyva for kidney disease"
  },
  "4c38658e10ed93a9": {
   "about_ms": false,
@@ -4712,6 +4772,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA Approves Capivasertib Plus Abiraterone and Prednisone for PTEN-Deficient mHSPC"
  },
+ "64880f12313789ea": {
+  "collected_at": "2026-12-12T21:01:07.265189+00:00",
+  "description": "Novartis' repurposed cancer drug Arzerra outpaces Sanofi's Aubagio in multiple sclerosis trial Fierce Pharma",
+  "id": "64880f12313789ea",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWE9xS3E0YmlxLWtXdkpFdFcyTlBZaXlzMHJqNmZoU0NIV09SQkxnU2NqcDdVcmJsckI2amp4akRGZGRVbmtTejl3X0VyZ1hzMGo5bGJoNElMXzdVNmFaYXhOZ1FzX0N1NmZxNm5KdEdVRFhzMHdNZnVPQzVkWUl1V05SXy1JLXRsQm56a0hmY2dZS0RZWXdvcnhUWEMtTW9DbXJ4dnpoNTkyd2JSWU9mZE5xcXlnTEdlbm5McGNPSUQ2MU13?oc=5",
+  "published_at": "2019-08-30T07:00:00+00:00",
+  "source": "Fierce Pharma",
+  "source_type": "news_search",
+  "title": "Novartis' repurposed cancer drug Arzerra outpaces Sanofi's Aubagio in multiple sclerosis trial"
+ },
  "64db217fe34e3400": {
   "about_ms": false,
   "category": "other",
@@ -5232,6 +5302,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA Approves Secukinumab as First IL-17 Biologic for Polymyalgia Rheumatica"
  },
+ "6e11d1fc9c5cd2a9": {
+  "collected_at": "2026-12-12T21:01:07.264815+00:00",
+  "description": "New data in late-stage trial highlights success for Otsuka’s ALS drug Drug Discovery News",
+  "id": "6e11d1fc9c5cd2a9",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFlpSWJPLXFwU09OOFpwOV9IdEJLZm1MRzFabzRJYjJuLXVTOHExLWVwcXlOVGNzOVIySFFNX0lfWUU2c3lTeThvN0YxLUF1ZGhIQlBNNlNCbWdDMFdrMWdhOGpuRTFJY0ZEaXlhWm44R2hETDNub09jcWQ2VWhZQ3VEczlDRm5tQTBwMGRNT3BaTkhXd3FNQW9tbVV2RW9vR202aWFTU295anNuUVE?oc=5",
+  "published_at": "2026-12-11T21:27:25+00:00",
+  "source": "Drug Discovery News",
+  "source_type": "news_search",
+  "title": "New data in late-stage trial highlights success for Otsuka’s ALS drug"
+ },
  "6e18ce73b4057557": {
   "about_ms": false,
   "category": "regulatory",
@@ -5405,6 +5485,16 @@
   "summary": "The title reports that systemic steroids cleared a rare case of bladder sarcoidosis that followed hematuria with clots. The source text gives no further detail, and the title does not mention multiple sclerosis or related demyelinating disease.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Systemic Steroids Clear Rare Bladder Sarcoidosis Following Clot-Forming Hematuria"
+ },
+ "72f04e7ff4a0246f": {
+  "collected_at": "2026-12-12T21:01:07.264797+00:00",
+  "description": "AbbVie and Genmab's Epkinly Cuts Lymphoma Progression Risk 60% in Phase 3 Trial Wisevoter",
+  "id": "72f04e7ff4a0246f",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHVJcWxjTDFFWS1pRWI4RFlwZklzWmVQWWZSUDJSemxOLXdXMHZuSm5NUE1ON1VVSl9oUlBMMlF3TG16Nl8xMTJVZzJuRVpJSWZBd0JxZzE0R0VCN3ppbTBGdGJRTjFwZjY5NVBIVlVlZzd0WldVWXAxeXF3cHhndzRxS2sycmRxSWk5MTNR?oc=5",
+  "published_at": "2026-12-12T13:24:00+00:00",
+  "source": "Wisevoter",
+  "source_type": "news_search",
+  "title": "AbbVie and Genmab's Epkinly Cuts Lymphoma Progression Risk 60% in Phase 3 Trial"
  },
  "731bc4dc12ae1834": {
   "collected_at": "2026-12-09T19:24:41.818257+00:00",
@@ -6864,6 +6954,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "TG Therapeutics Hits Record High as FDA Takes Up One-Shot Briumvi Start"
  },
+ "8bdda93af6f75cac": {
+  "collected_at": "2026-12-12T21:01:07.264536+00:00",
+  "description": "",
+  "id": "8bdda93af6f75cac",
+  "link": "https://www.nature.com/articles/s41419-026-09523-1",
+  "published_at": "2026-12-12T00:00:00+00:00",
+  "source": "Nature",
+  "source_type": "research_news",
+  "title": "Creatine ameliorates demyelination by enhancing oligodendrogenesis via the mTOR signaling pathway"
+ },
  "8be4ee5c3dc47bb5": {
   "about_ms": false,
   "category": "other",
@@ -7747,6 +7847,16 @@
   "summary": "The headline reports that the FDA approved asundexian for secondary stroke prevention in adults. The source text gives no further detail, and nothing in it mentions multiple sclerosis or related demyelinating diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA Approves Asundexian for Secondary Stroke Prevention in Adults"
+ },
+ "9cdc2611fe0b401b": {
+  "collected_at": "2026-12-12T21:01:07.264889+00:00",
+  "description": "Roche buys MS drug developer Progentos for $1.45bn pharmaphorum",
+  "id": "9cdc2611fe0b401b",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNFRlcC1kQ2xaU0xTN1pCTmRiREpKb3U2SGhfSTBXWEViYzZsNzlZUGZBVm02a1NHeGdBUkVTZjE1MG5mMnpoV1E2TXM2Q2kyV3F0NkROTmRDZmg2RkdjV2dQcjBwNzc2bEc4UDQyNURsSURPbFhiMTBETGxvR1E?oc=5",
+  "published_at": "2026-12-09T13:17:16+00:00",
+  "source": "pharmaphorum",
+  "source_type": "news_search",
+  "title": "Roche buys MS drug developer Progentos for $1.45bn"
  },
  "9db1cbc53afbc88a": {
   "about_ms": true,
@@ -8880,6 +8990,16 @@
   "source_type": "news_search",
   "title": "November FDA Round Up: Major Regulatory Developments"
  },
+ "b50eaae8a1fb02b1": {
+  "collected_at": "2026-12-12T21:01:07.265173+00:00",
+  "description": "Biogen pays InnoCare $125m upfront for potential multiple sclerosis treatment PMLiVE",
+  "id": "b50eaae8a1fb02b1",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUhpbnZsN1NXblc4TzVaQXhBQzNzV2daZzBkS1dxNDFoeTlVWnBQMVNEWUd6VHpHZ2NCWGlSR1h0eW5iV0lUUVJvTmkxa1lJUG9tM1VFWnhzQTFFVE91bFF0MmE2MVV5dkhUc09iTDBrakdFWlIxRUNxcHJzMklhb2JLUFVPbVFic1pjaTFNRWFaOHBRUFZGMGhaYnB4TktZTjViTldiRkVLU2pNSzliWFNFdThoejQ?oc=5",
+  "published_at": "2021-07-13T07:00:00+00:00",
+  "source": "PMLiVE",
+  "source_type": "news_search",
+  "title": "Biogen pays InnoCare $125m upfront for potential multiple sclerosis treatment"
+ },
  "b517a4af7621306e": {
   "collected_at": "2026-12-10T21:19:11.752772+00:00",
   "description": "European MS registries recognised by European Medicines Agency for medicine safety studies MS International Federation .",
@@ -9387,6 +9507,16 @@
   "summary": "Novartis has halted its CAR-T trials following patient deaths, according to the headline from pharmaphorum. The text provided gives no details on the conditions studied, the number of deaths, or any link to multiple sclerosis.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Novartis halts CAR-T trials after patient deaths"
+ },
+ "c1072ac42512858c": {
+  "collected_at": "2026-12-12T21:01:07.264848+00:00",
+  "description": "Immunic downgraded by Stifel with a new price target Quantisnow",
+  "id": "c1072ac42512858c",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUpQRHFSVS1abGktZ0V2SWZRdDNqUVpUYUk2aENmejRDZVJaWGRvd3RuTFZkc2RVYWtSN1FwTXNxRXhob2JDcVNjUnNCOG1lNTVPOEJRVXBaUnJEaVBHY0FvcTIxa1AzdjNJQzV2bHVhXzI5SVotZklrcGxUaTA1MDdUU3BxaFRvM3lvRDdJS2lONGkzbDdBRWxpdw?oc=5",
+  "published_at": "2026-12-08T15:29:41+00:00",
+  "source": "Quantisnow",
+  "source_type": "news_search",
+  "title": "Immunic downgraded by Stifel with a new price target"
  },
  "c1293f2aad9dcabc": {
   "collected_at": "2026-12-04T06:20:33.051005+00:00",
