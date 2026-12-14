@@ -267,6 +267,16 @@
   "source_type": "news_search",
   "title": "Mixed results in Novartis skin disease drug trials cloud pipeline outlook"
  },
+ "05fa2e4cba0b2d3b": {
+  "collected_at": "2026-12-14T23:21:26.962851+00:00",
+  "description": "Roche acquires Progentos Therapeutics in a deal worth up to $1.45 billion to advance a potential remyelination therapy for multiple sclerosis marketscreener.com",
+  "id": "05fa2e4cba0b2d3b",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU3JRNDB2aXA1eXBGdVlvTDZFWkpaQjM5RUtrN01xZ01HaXRjTnFISV8yaFR4RTVGY3FVV3RqcHFLN1EwMjgxdzNVYjk0cEVjeTVPdTA0Q0pEc0xlanRvLUhvS3FaVWVDbWd6NnJNa2J2VXFSSmlaLTRkRV9ZdWt3Rkl2UGNGZk9HaThweFJ4OTg5NGN2T0xIMUxrcWtUVUxOamtqUGp4NWRfdVJDUUU1dElkR2Qzd0ZLSDNCTnZUOHdpSDZFVm8yNVVjLU1pY0lOcVlITUFOY2Vrb3dpR29POTR1Vk9kSDA?oc=5",
+  "published_at": "2026-12-09T12:05:03+00:00",
+  "source": "marketscreener.com",
+  "source_type": "news_search",
+  "title": "Roche acquires Progentos Therapeutics in a deal worth up to $1.45 billion to advance a potential remyelination therapy for multiple sclerosis"
+ },
  "067f5123c237f35e": {
   "collected_at": "2026-12-13T20:20:03.518682+00:00",
   "description": "Sanofi’s Tolebrutinib Misses Two of Three Late-Stage Multiple Sclerosis Readouts BioSpace",
@@ -783,6 +793,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Protective roles of green plant extracts as functional foods and N-acetylcysteine against CCL"
  },
+ "108dc679302f4c79": {
+  "collected_at": "2026-12-14T23:21:26.963367+00:00",
+  "description": "Bone Health and Prednisone Counseling in CSPC Pharmacy Times",
+  "id": "108dc679302f4c79",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQejhOMDEyblRuc3cyXzNoTWFfTk5JUkVZUnduX25BU0g4TEJCUEt6cjdwUU9rMTBlcTBXM1hwNUo5bnEwRG5TbmhBZTFMODdhZXZ5QVhpSmU2aDRRNlRheTVzQ2VaUmFqQTRfWEVld0tHajE0d0ZNMEp5d0NuN1NUZHhpS3paWUU?oc=5",
+  "published_at": "2026-12-14T15:45:00+00:00",
+  "source": "Pharmacy Times",
+  "source_type": "news_search",
+  "title": "Bone Health and Prednisone Counseling in CSPC"
+ },
  "10c5d8353a0bdfb6": {
   "collected_at": "2026-12-10T21:19:11.752881+00:00",
   "description": "Primary Progressive Multiple Sclerosis Market Set for Growth Through 2036 as Fenebrutinib and Orelabrutinib Advance Toward Potential Market Entry | DelveInsight PR Newswire UK",
@@ -834,6 +854,16 @@
   "summary": "This MedPage Today roundup covers vitamin D and sleep, a link between metformin and cognition, and another FDA rejection of a Duchenne muscular dystrophy drug. The text provided gives no details and does not mention MS or related demyelinating diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Vitamin D and Sleep; Metformin-Cognition Link; FDA Rejects Duchenne Drug Again"
+ },
+ "116425d17a5cf0e3": {
+  "collected_at": "2026-12-14T23:21:26.962879+00:00",
+  "description": "Vanda shares falter after FDA rejects psoriasis drug over manufacturing concerns BioSpace",
+  "id": "116425d17a5cf0e3",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEg4UlBRS2pYc3RPN2V6SmNKNEtIMEY2QmZIOS01TTVtZ3kwY0dKZ3BPcS1vT1g5MlRxVGN1VEQ4MDVJVGhRUS0xMU85a09Mako5Vlp3enlqWGJScWhoRFgyNXkxRFRxdVRLN2ZwUm9MV0twd18xZ2p3bXBzODhGbW4zLWE3N2w4Rmh2X0JfbGJ5RzBkSUg2b3dwbjIwYUtRb1RvME5acjhaTTZDRVE?oc=5",
+  "published_at": "2026-12-14T14:59:29+00:00",
+  "source": "BioSpace",
+  "source_type": "news_search",
+  "title": "Vanda shares falter after FDA rejects psoriasis drug over manufacturing concerns"
  },
  "11cb9c4bf332668d": {
   "collected_at": "2026-12-12T21:01:07.264775+00:00",
@@ -1158,6 +1188,16 @@
   "summary": "HCPLive features a discussion between a neurologist and a pharmacist on neuromyelitis optica spectrum disorder (NMOSD), describing it as underdiagnosed and overlooked, and on the path to better care. No further details are available in the provided text.",
   "summary_model": "claude-sonnet-5-5",
   "title": "NMOSD Underdiagnosed and Overlooked: A Neurologist and Pharmacist on the Path to Better Care"
+ },
+ "189ec41f2b33400d": {
+  "collected_at": "2026-12-14T23:21:26.963763+00:00",
+  "description": "Consensus recommendations on multiple sclerosis management in Australia and New Zealand: part 2 Medical Journal of Australia (MJA)",
+  "id": "189ec41f2b33400d",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1RKcUZoMmZSRGRwV2JxM2J1M0FKanJwU2JfSzFWUGZ5bXkzU1JHbVJUaUx6aUtzWml5NlRWZGxFOE02MG5Sd3hyTGhOeHhHMWk4X05UYWhvLUt1aHJ6VlBtTHZreDQzZWxWeElQTGg2WWpydXZIOHJiNUJob19TSkM3R2RIbFdtS0FrYUJZV3Y2UlliQVJhQkFCcTR0Uk9JQ3YzNVZaQ1RRMEJORWdDQXFBcnVmbW5F?oc=5",
+  "published_at": "2025-02-10T08:00:00+00:00",
+  "source": "Medical Journal of Australia (MJA)",
+  "source_type": "news_search",
+  "title": "Consensus recommendations on multiple sclerosis management in Australia and New Zealand: part 2"
  },
  "199d66e5f5bf83f7": {
   "about_ms": true,
@@ -1540,6 +1580,16 @@
   "summary": "A Neurology® Journals report describes a complicated monkeypox infection in a patient with multiple sclerosis who was being treated with fingolimod. No further details, such as outcomes or patient characteristics, were provided in the available text.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Complicated Monkeypox Infection in a Patient With Multiple Sclerosis and Fingolimod Treatment"
+ },
+ "224136d22ec3713a": {
+  "collected_at": "2026-12-14T23:21:26.962711+00:00",
+  "description": "2026: A year of progress, collaboration and global impact MS International Federation .",
+  "id": "224136d22ec3713a",
+  "link": "https://www.msif.org/news/2026/12/14/2026-a-year-of-progress-collaboration-and-global-impact/",
+  "published_at": "2026-12-14T10:35:45+00:00",
+  "source": "MSIF",
+  "source_type": "patient_org",
+  "title": "2026: A year of progress, collaboration and global impact"
  },
  "22452581fe943558": {
   "about_ms": true,
@@ -2469,6 +2519,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Doxycycline Use in First-trimester Tied to Pregnancy Loss"
  },
+ "3569450306051ef7": {
+  "collected_at": "2026-12-14T23:21:26.962573+00:00",
+  "description": "",
+  "id": "3569450306051ef7",
+  "link": "https://www.nature.com/articles/s41467-026-79695-z",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "source": "Nature",
+  "source_type": "research_news",
+  "title": "Treatment of multiple sclerosis with CD19-targeting CAR-T cells"
+ },
  "35a8db14a4a855b9": {
   "about_ms": false,
   "category": "research",
@@ -3137,6 +3197,16 @@
   "source": "Bioengineer.org",
   "source_type": "news_search",
   "title": "Cladribine Reduced Relapses but Not Disability Progression in Secondary Progressive MS"
+ },
+ "40fa93132560b438": {
+  "collected_at": "2026-12-14T23:21:26.962832+00:00",
+  "description": "Roche bets $1.45B on Progentos and its early-stage MS drug Dealroom",
+  "id": "40fa93132560b438",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2sxQzZ4R2kwWDhhN3ZZMzBESDFDWmVlN1JPbVdDNnVhRjdmVmZ6OUdhTXJnV1hJdHZ4MkQ0RTdTTTcxMVgxRnpvUzE1VmhiTTVDR2dDaklmQWZ5MnMtWUctNUFfRlMtWEJHYnFObFhMdjNGcVJSTHpfWnlndDYxaXRscUtyLWpDV2JhYTVSczNUdmoxS2c?oc=5",
+  "published_at": "2026-12-09T12:51:10+00:00",
+  "source": "Dealroom",
+  "source_type": "news_search",
+  "title": "Roche bets $1.45B on Progentos and its early-stage MS drug"
  },
  "4116f68e37324ecc": {
   "about_ms": false,
@@ -4644,6 +4714,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Earlier diagnosis requires more than new criteria"
  },
+ "5b44dfc98f4f37e9": {
+  "collected_at": "2026-12-14T23:21:26.962971+00:00",
+  "description": "Ocrelizumab Shows MRI Benefits vs Fingolimod in Phase 3 Pediatric-Onset Multiple Sclerosis Study NeurologyLive",
+  "id": "5b44dfc98f4f37e9",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlI3UUkwbVJPUF9ySkI2OTczTHV0MW1KR3hDVmd0S1pWOXh0Q2hPWUtobjI0Tm85Snl2WmpKTThrZ3kxTEZrWktUVnduRjNrVjRPTnFIX2pBOUxrYVpVMU9HWmtHX3hYa2RtV04tbjVkb2Z0MHRwNDdVT25VOFZZNUJDVXpuM0t2Y1dScy0yamdKNlpoYTUzX1ppZnFxLWJfUVRQUXU5R1hCdjB0VEE?oc=5",
+  "published_at": "2026-10-18T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Ocrelizumab Shows MRI Benefits vs Fingolimod in Phase 3 Pediatric-Onset Multiple Sclerosis Study"
+ },
  "5b62aaf3a3c09ff7": {
   "collected_at": "2026-12-03T05:35:02.338791+00:00",
   "description": "Neuraxpharm seeks simpler BRIUMVI dosing approach PharmaTimes",
@@ -4831,6 +4911,16 @@
   "summary": "NeurologyLive reports on a New York forum addressing unmet needs in multiple sclerosis care. The provided text contains only the headline, so no details on the topics discussed, participants, or any findings are available.",
   "summary_model": "claude-sonnet-5-5",
   "title": "New York Forum Tackles Unmet Needs in Multiple Sclerosis Care"
+ },
+ "5f94940dc4fffa27": {
+  "collected_at": "2026-12-14T23:21:26.963435+00:00",
+  "description": "New approaches of N-acetylcysteine on fatty acid transport and metabolism in a rat model of MASLD induced by high-fat diet Nature",
+  "id": "5f94940dc4fffa27",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWC1wZFZnTF9mckhqc0toVkxESFZjMjl2Q1I5TDA3RER3TUJ2ODhYaHRyS2NfYWkxWF9CZDVCbDY0cWNiRVBfREpMLXVvWWpOMFpQcmJma2xCSFBCaTJz?oc=5",
+  "published_at": "2026-05-31T07:00:00+00:00",
+  "source": "Nature",
+  "source_type": "news_search",
+  "title": "New approaches of N-acetylcysteine on fatty acid transport and metabolism in a rat model of MASLD induced by high-fat diet"
  },
  "5fc4a74b87bf7553": {
   "about_ms": true,
@@ -5229,6 +5319,16 @@
   "summary": "A Nature paper describes cognitive impairment in an animal model of multiple sclerosis and reports that glatiramer acetate improved it. Only the title was available, so species, methods and size of the effect are not stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Cognitive impairment in an animal model of multiple sclerosis and its amelioration by glatiramer acetate"
+ },
+ "661936d147ed880e": {
+  "collected_at": "2026-12-14T23:21:26.962875+00:00",
+  "description": "Cabaletta’s stock sinks as autoimmune CAR-T program paused after patient death Fierce Biotech",
+  "id": "661936d147ed880e",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0M1dEVaY2pIWnQ2WWNlWW45YlBzU01DVkIzY1drVmdZckxFN3U5N0QzcXQ2YXAxUlBNelZ1dWQzeGxYZGVPX2plb3JjRXROd3J2NDdIY294aEp6aUd1Z0VEZDVBV0NCSnV0UXlrcE11TTJVWF9jcjBJSm9vSWlhbHlCUUJTN0M0emR4SUcyMGJOelhMcWVZOUpNZHVYV0NWTjRpLW03YUV2WXlUWnNwaG1R?oc=5",
+  "published_at": "2026-12-14T14:10:02+00:00",
+  "source": "Fierce Biotech",
+  "source_type": "news_search",
+  "title": "Cabaletta’s stock sinks as autoimmune CAR-T program paused after patient death"
  },
  "6694e7428bd521bf": {
   "collected_at": "2026-12-13T20:20:03.518600+00:00",
@@ -6178,6 +6278,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Tiziana to Host Investor Call with Key Opinion Leaders to Discuss Positive Phase 2a INFORM-MS Topline Results"
  },
+ "787c6315a3087911": {
+  "collected_at": "2026-12-14T23:21:26.962964+00:00",
+  "description": "Untreated US Patients With Relapsing MS Had Greater Acute Care Use Bioengineer.org",
+  "id": "787c6315a3087911",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdU42QzB4b0Vvb3VldGtlNTNsMGY4cXJzcTM5VUNuRFBXMm1LaW00eXZ4T3d4bDlmTEhTdklvQUxNNlRzNEh4VnRnbzI4V1hHUEJTMXZobGducjRxNlBNS3hrcmgxamtTR01veEZTZllNRWFsY0lDTlpGLXdWcTJ2bm1tUDlQUkM3T0FiamJRTHZ0TkVBSkE?oc=5",
+  "published_at": "2026-12-14T16:04:01+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "Untreated US Patients With Relapsing MS Had Greater Acute Care Use"
+ },
  "789ee4b13687142b": {
   "collected_at": "2026-12-09T19:24:41.818359+00:00",
   "description": "Animal testing may continue years after drugs are approved for people Medical Xpress",
@@ -6802,6 +6912,16 @@
   "source_type": "research_news",
   "title": "FGF induces reversible oligodendrocyte disease states and myelin damage"
  },
+ "807929543ffe6b51": {
+  "collected_at": "2026-12-14T23:21:26.962912+00:00",
+  "description": "D.C. Circuit Rejects Marijuana Operators' Emergency Stay, Declares Businesses Were Built Largely in Violation of Federal Law Big News Network.com",
+  "id": "807929543ffe6b51",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS21JeVVYRzZjUWEtODRORzd5LVM1SU95V0tRWEc1TllZeEpQUkNyZjQtMHZKb2t4MWFzX3lZVXFGN3FiV3VfWVd5dlVKMVdPQWVyOTZuSEZ5Sk1rek1tV0lKUU01WGxPdzZJLUNtelJ3cmg1Rndhak5EVWJKV1lqdWVIdVFZaExwYmt0UVpKdVVUclVJa1QweGFWZU9jZjdoWThyZlAwcDdTLW1jNmM0QXJBSkE4TGVYcVd3dkJpMXR6YTh2ZUpTR3dfbW1qbk1oWWk4dTlxUVc3Rm4yWG01bkpQX3hlSVdJS1hLQ05LU0VJR1FpYy1ZYThR?oc=5",
+  "published_at": "2026-12-08T21:05:00+00:00",
+  "source": "Big News Network.com",
+  "source_type": "news_search",
+  "title": "D.C. Circuit Rejects Marijuana Operators' Emergency Stay, Declares Businesses Were Built Largely in Violation of Federal Law"
+ },
  "80c6a39bd4f79fc4": {
   "collected_at": "2026-12-02T00:18:46.372352+00:00",
   "description": "Novartis's Rhapsido hits one of two Phase 3 goals in hidradenitis suppurativa MLQ.ai",
@@ -6822,6 +6942,16 @@
   "source_type": "news_search",
   "title": "St. Jude Team Raises CAST DNA Insertion Activity 100-Fold and Maps How It Picks Targets"
  },
+ "814d1ffa62d08b56": {
+  "collected_at": "2026-12-14T23:21:26.962735+00:00",
+  "description": "ROCKVILLE, Md., Dec. 14, 2026 /PRNewswire/ -- REGENXBIO Inc. (Nasdaq: RGNX), a biotechnology company on a mission to improve lives through the curative potential of gene therapy, today announced the appointment of Christine Mikail, J.D. to its Board of Directors. Ms. Mikail is President...",
+  "id": "814d1ffa62d08b56",
+  "link": "https://www.prnewswire.com/news-releases/regenxbio-strengthens-board-of-directors-with-appointment-of-christine-mikail-302966973.html",
+  "published_at": "2026-12-14T21:05:00+00:00",
+  "source": "PR Newswire",
+  "source_type": "press_release",
+  "title": "REGENXBIO Strengthens Board of Directors with Appointment of Christine Mikail"
+ },
  "8181cdd38bf919c2": {
   "about_ms": false,
   "category": null,
@@ -6837,6 +6967,16 @@
   "summary": null,
   "summary_model": "claude-sonnet-5-5",
   "title": "MRI analysis of MS ReBUILD data shows remyelination with clemastine"
+ },
+ "81ec5df7371cc9fe": {
+  "collected_at": "2026-12-14T23:21:26.962861+00:00",
+  "description": "FDA Approves Teclistamab Monotherapy for Earlier-Line Relapsed or Refractory Multiple Myeloma Pharmacy Times",
+  "id": "81ec5df7371cc9fe",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcUZ6SFlfY19yTW5KN3BmVVFTWHRKbFg0dlVmWmt2TFR5YWw1bWg0cVNEOVl5RUJ6R1U4UmR5WFVXM0I1cl9uQWtmT19laDVIS2NJd3FMTU9JbzVfR3BmdXU2M1FrcXpVVTJWVmI0ZXltMlJSamhtamExTlBjRXN4M3M3Z0kwY2UtV0xaa3U1ZGIxeWh1NmZUX29RdTZRbFRwR2ZIYUl1aHFwdW43WXl1QjlMZkg3NDVVM2poN0R5NlBXM25iQ1FN?oc=5",
+  "published_at": "2026-12-10T20:28:26+00:00",
+  "source": "Pharmacy Times",
+  "source_type": "news_search",
+  "title": "FDA Approves Teclistamab Monotherapy for Earlier-Line Relapsed or Refractory Multiple Myeloma"
  },
  "821b5e6ba865bab9": {
   "about_ms": false,
@@ -7035,6 +7175,16 @@
   "source": "Mugglehead Investment Magazine",
   "source_type": "news_search",
   "title": "Biogen CLE trial meets goal as litifilimab SLE trials miss"
+ },
+ "857e12b224d6e5ee": {
+  "collected_at": "2026-12-14T23:21:26.962924+00:00",
+  "description": "FDA Drug Approval Decisions Expected in January 2027 Infectious Disease Advisor",
+  "id": "857e12b224d6e5ee",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTVIOTlUT2xyakJoNkxvcTFpRjBCeWxNbk1pVXU2MU1vWVpERXFfTHJXT0NaNzVPdlpyc2p6eXJlN2J3Mkc4dnk0d1hoUml5c3NlTk1na0p1cmF6WDNwRXBMUzJ3aVRrem0yb2hwT3pDXzBCTG5EaTBwNTdJeDFfMFlTTFVYNWx6LTl1Q2g5UUh0N2Y5NU9FMndrNmg?oc=5",
+  "published_at": "2026-12-10T05:00:00+00:00",
+  "source": "Infectious Disease Advisor",
+  "source_type": "news_search",
+  "title": "FDA Drug Approval Decisions Expected in January 2027"
  },
  "85caeab92ffd9a47": {
   "about_ms": false,
@@ -7842,6 +7992,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Trial of Fingolimod versus Interferon Beta-1a in Pediatric Multiple Sclerosis"
  },
+ "91ea98e6b330aea1": {
+  "collected_at": "2026-12-14T23:21:26.962542+00:00",
+  "description": "Roche will take over the development of PRO-1562, an experimental oral treatment designed to repair damaged myelin in people with multiple sclerosis (MS), after acquiring its former developer, Progentos Therapeutics. PRO-1562 has shown potential to promote myelin repair in preclinical models and recently entered a Phase 1/2a clinical trial (NCT07826689). The first participant has been […] The post Roche gains experimental MS myelin repair treatment in Progentos deal appeared first on Multiple Sclerosis News Today .",
+  "id": "91ea98e6b330aea1",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/14/roche-gains-experimental-ms-treatment-progentos-deal/",
+  "published_at": "2026-12-14T15:45:30+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "Roche gains experimental MS myelin repair treatment in Progentos deal"
+ },
  "927657fbef9b5bed": {
   "collected_at": "2026-11-28T14:30:50.035416+00:00",
   "description": "Tiziana Life Sciences reports no drug-related serious adverse events in foralumab filing Mugglehead Investment Magazine",
@@ -7897,6 +8057,16 @@
   "summary": "A Nature paper describes an approach for quantifying cortical lesions in multiple sclerosis MRI datasets using multi-contrast post-processing and deep learning. Only the title was available, so no results or performance details are known.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Quantifying cortical lesions in multiple sclerosis MRI datasets using multi-contrast post-processing and deep learning"
+ },
+ "938d7cfe6d4497d0": {
+  "collected_at": "2026-12-14T23:21:26.963216+00:00",
+  "description": "‘Exciting’ clinical results offer hope for new class of MS therapies | Multiple sclerosis The Guardian",
+  "id": "938d7cfe6d4497d0",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVU3Wk92TVQtVWQ2SklNQlFiWm9nbzMtcDM0bXJ5STRCbEx4YUdIRlhpMnA5NmoyQWQ0NXhINUxlRDVxcHg2cjR5a1NaTXp1RXFxeGJyUXFUbTlhai1QNFJTd1BEeDNEZS04R3dpNks0eEpJeWJkc3hJTDJxWElMT2ltWDlGU3Q3UmlLd1pHSXVvVzNtQ3g1LTRBYWJlbFJ1dVRSUTNxa2I3R3loUHJEWHA2SXJHU0ZvSW1zakZzV2l2bU05MHRkTTZpN2Nodw?oc=5",
+  "published_at": "2025-09-26T07:00:00+00:00",
+  "source": "The Guardian",
+  "source_type": "news_search",
+  "title": "‘Exciting’ clinical results offer hope for new class of MS therapies | Multiple sclerosis"
  },
  "93db09a136668d59": {
   "about_ms": true,
@@ -8112,6 +8282,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Real-World Cladribine Study Shows Low Relapse Rates in Older Multiple Sclerosis"
  },
+ "97b0ff8d742bc335": {
+  "collected_at": "2026-12-14T23:21:26.962921+00:00",
+  "description": "Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM) Cureus",
+  "id": "97b0ff8d742bc335",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5",
+  "published_at": "2026-12-14T17:37:36+00:00",
+  "source": "Cureus",
+  "source_type": "news_search",
+  "title": "Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)"
+ },
  "97cef8147414fb47": {
   "collected_at": "2026-12-09T19:24:41.818243+00:00",
   "description": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis. Progentos announced the deal Wednesday morning, about two and a ...",
@@ -8314,6 +8494,16 @@
   "source_type": "news_search",
   "title": "Cognito’s Spectris Anti-Alzheimer Headset Misses Its Primary Endpoint in the 673-Patient HOPE Trial"
  },
+ "9b6525a2abbd5a3f": {
+  "collected_at": "2026-12-14T23:21:26.963682+00:00",
+  "description": "Use of Long-Term Intrathecal Methotrexate in Progressive Forms of MS (P04.139) Neurology® Journals",
+  "id": "9b6525a2abbd5a3f",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TRmw1aW5pVVhaRnVuSndvd2M0OUxmS3k1TjlLd2lJaHlGbW5iaXJIVEtWRUQ1NWZiZ3ZFYWJuNTNMcFFCMDVrbVRlVEU0T2owdERVaHRkaDl3Ym9yaTNnS0xMTHNkRlZUbEg0emdVNmp0UzQ?oc=5",
+  "published_at": "2023-12-17T03:35:31+00:00",
+  "source": "Neurology® Journals",
+  "source_type": "news_search",
+  "title": "Use of Long-Term Intrathecal Methotrexate in Progressive Forms of MS (P04.139)"
+ },
  "9b75848620e711a1": {
   "collected_at": "2026-12-13T20:20:03.519302+00:00",
   "description": "Modafinil Effective for Treating EDS, Ravulizumab Controls NMOSD, Regardless of Rituximab Use, Reviewing 2026 Q1 FDA Approvals NeurologyLive",
@@ -8371,6 +8561,16 @@
   "summary": "A Bioengineer.org report says teriflunomide, a multiple sclerosis drug, eases inflammatory diseases by directly inhibiting NLRP3. The provided text gives no details on study type, models used, or results, so the findings' relevance to people with MS is unclear.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Multiple Sclerosis Drug Teriflunomide Eases Inflammatory Diseases by Directly Inhibiting NLRP3"
+ },
+ "9c127e6071f1dd0c": {
+  "collected_at": "2026-12-14T23:21:26.962871+00:00",
+  "description": "Cabaletta crashes on report of patient death in CAR T cell autoimmune trial BioSpace",
+  "id": "9c127e6071f1dd0c",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWXo1MVZ4YXRwaFJoZmVBZTRrOGlxVlFHZmFuc1ROa0Y0Vllzb2NCbUFIdzBIbURhMGtCVW5iNXc4Wi1aaWxTVE9PWFlBMG9CV29pYm4zcjBTVTF0Sjkwbkd3ZDFvalRrdUVUc1RDeDhRM0ozMS1mX2hoY05XZEx2cEd5Qm93RjBRRktWekI2ajZEb3lBbDVSQzg4bXhUcDFsTXRaVW1ZZUkySFB2SEV3a0lMeE16QzNj?oc=5",
+  "published_at": "2026-12-14T16:02:31+00:00",
+  "source": "BioSpace",
+  "source_type": "news_search",
+  "title": "Cabaletta crashes on report of patient death in CAR T cell autoimmune trial"
  },
  "9c13dab757234991": {
   "about_ms": false,
@@ -9380,6 +9580,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "What are disease modifying drugs in MS?"
  },
+ "ad53780f32e4e791": {
+  "collected_at": "2026-12-14T23:21:26.962883+00:00",
+  "description": "FDA Approves Talquetamab-tgvs Combination for Earlier-Line Relapsed or Refractory Multiple Myeloma Pharmacy Times",
+  "id": "ad53780f32e4e791",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2Nuci1LVEpuNERSLXRYYU5zemJUdU0tdjczWUNVMDZzREVEZldQOVdjNXZZZXdpbHBURWVUTmpYVU42aE41MFMxUjNvX04tWExmWWxMeEMtOHl3clpuNEs5TEtqQjJZa0h0S29oUEVib3FIZjN3RkFQMW1aUlF5WEpVRkhEV3Q3NzhpSzItX0tXVW1zNFJVTHM3TDFKYVNYUGpGRmljUlVzN2xGU3dVTk9FOUxKdXlfM2N0MGtYTzZPTGltb1dfX29ud2tPZw?oc=5",
+  "published_at": "2026-12-10T21:43:26+00:00",
+  "source": "Pharmacy Times",
+  "source_type": "news_search",
+  "title": "FDA Approves Talquetamab-tgvs Combination for Earlier-Line Relapsed or Refractory Multiple Myeloma"
+ },
  "ad68eb98613a0712": {
   "collected_at": "2026-12-06T14:41:08.751225+00:00",
   "description": "Marijuana Legal Battles That Will Reshape the Marijuana Markets : Courts, Regulators, and Class Actions Digital Journal",
@@ -10198,6 +10408,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "FDA Safety Database Analysis Identifies Delayed Postmarketing Events for Eculizumab in NMOSD"
  },
+ "bef54125d67d4f2c": {
+  "collected_at": "2026-12-14T23:21:26.962741+00:00",
+  "description": "NEW YORK--(BUSINESS WIRE)--North Haven Private Income Fund LLC (“PIF”), a business development company externally managed by MS Capital Partners Adviser Inc. (the “Adviser”), announced today that it has completed its previously announced merger with North Haven Private Income Fund A LLC (“PIF A”). As part of the Merger, PIF acquired approximately $688 million of total investment commitments at par value and assumed approximately $141 million of indebtedness from PIF A’s existing credit facility.",
+  "id": "bef54125d67d4f2c",
+  "link": "http://www.businesswire.com/news/home/20261214048335/en/North-Haven-Private-Income-Fund-LLC-Closes-Merger-with-North-Haven-Private-Income-Fund-A-LLC-the-%E2%80%9CMerger%E2%80%9D/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+  "published_at": "2026-12-14T21:05:00+00:00",
+  "source": "Business Wire",
+  "source_type": "press_release",
+  "title": "North Haven Private Income Fund LLC Closes Merger with North Haven Private Income Fund A LLC (the “Merger”)"
+ },
  "beffcf47c2c8fd36": {
   "about_ms": false,
   "category": "research",
@@ -10271,6 +10491,16 @@
   "source": "Bioengineer.org",
   "source_type": "news_search",
   "title": "Severe anemia improves after transfusions and steroids in adult osteopetrosis case"
+ },
+ "c00b9b0b3512eb44": {
+  "collected_at": "2026-12-14T23:21:26.962753+00:00",
+  "description": "Clinical Trials Round-Up: September/October 2026 pharmaphorum",
+  "id": "c00b9b0b3512eb44",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15VDRibUNienBvR1ZNZzFDenJwOThHc3pCU0ZCcWhHVEhYVXd3WEphcE1zOXFtQklqV1l1NFpCR2RjMzJuVDZVOGxNRHF5R2gtRlgyZmhxZ0I2MGNhSzJ1UmlKcnh1ZWRlNjBaa0ZMeFBVNjN0clowTDg2MA?oc=5",
+  "published_at": "2026-12-14T12:00:00+00:00",
+  "source": "pharmaphorum",
+  "source_type": "news_search",
+  "title": "Clinical Trials Round-Up: September/October 2026"
  },
  "c0471148a0a9c352": {
   "collected_at": "2026-12-13T20:20:03.518712+00:00",
@@ -10447,6 +10677,16 @@
   "source": "The Real Economy Blog",
   "source_type": "news_search",
   "title": "5 things to know in life sciences: Week of Dec. 7, 2026"
+ },
+ "c25dd48c7017ed7f": {
+  "collected_at": "2026-12-14T23:21:26.962967+00:00",
+  "description": "Sanofi retreats from cancer, neurology in R&D reset KELO-AM",
+  "id": "c25dd48c7017ed7f",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXZuT3NENkNCWVZvWW12RnQxdXF2cFRRQy1NMENxTWNoRDg1TkRrTG1qQ250VFBzNUl1YWtDMnlOMWpjLWcwX19MV3dMRWctNjJyRy1yZnF6bWU4M3lNaHpGNUEzeDB2LTJadEdzeE4zXzh5dXFLR2VPcEV6eXozX3U4Umd4emxhVFRXRjQ1T0xaN1pMTTZzNG5aNzhwektSM2poTjE4Ym43UTF1TTRZ?oc=5",
+  "published_at": "2026-12-09T17:33:58+00:00",
+  "source": "KELO-AM",
+  "source_type": "news_search",
+  "title": "Sanofi retreats from cancer, neurology in R&D reset"
  },
  "c29b6226cae8368d": {
   "about_ms": false,
@@ -10844,6 +11084,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Challenges and future directions for multiple sclerosis after the 2024 McDonald diagnostic criteria"
  },
+ "c9bff14dce1bc42c": {
+  "collected_at": "2026-12-14T23:21:26.962960+00:00",
+  "description": "Roche buys Progentos and its early-stage MS therapy for up to $1.45B FirstWord Pharma",
+  "id": "c9bff14dce1bc42c",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FTDNRVl9PUmZ1SkNDSFpBcE5QRVR3d0g3VzdicVdFcXNrWU12dkRUSFh4ZkszRlJQMkl2Mlg2bnZWcU1lVmVtVGtJUkVPYlI3djRJ?oc=5",
+  "published_at": "2026-12-09T14:03:11+00:00",
+  "source": "FirstWord Pharma",
+  "source_type": "news_search",
+  "title": "Roche buys Progentos and its early-stage MS therapy for up to $1.45B"
+ },
  "c9c043a1b1fe30e6": {
   "collected_at": "2026-12-02T00:18:46.372556+00:00",
   "description": "Ofatumumab Increases NEDA-3 Likelihood in MS Compared With Teriflunomide NeurologyLive",
@@ -11053,6 +11303,16 @@
   "source": "MS News Today",
   "source_type": "news",
   "title": "Asian ginseng shows promise in MS animal models, but not in people"
+ },
+ "ccd5d23a316dc5ce": {
+  "collected_at": "2026-12-14T23:21:26.962948+00:00",
+  "description": "Russia registers R-Pharm’s ocrelizumab biosimilar Reprizak Новости GxP",
+  "id": "ccd5d23a316dc5ce",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaElrbDdOdTc1b2JHV21VSGtFZklucVhDemF5MmhHLXh1ZEhtSzFZUTBMUUJRc3dmRXVab0M3VFRaSE1sdjY5clZqOHVlaEUtdVlzMTdNSXFfOC1JeHRzVlBkVThINkx2bWZ4Y0VKRkF6aURLdlhfZmhwczl0RXN1SzltT29jWlFLU2JMM3M3bnJob3PSAZMBQVVfeXFMUGhJa2w3TnU3NW9iR1dtVUhrRWZJbnFYQ3pheTJoRy14dWRIbUsxWVEwTFFCUXN3ZkV1Wm9DN1RUWkhNbHY2OXJWajh1ZWhFLXVZczE3TUlxXzgtSXh0c1ZQZFU4SDZMdm1meGNFSkZBemlES3ZYX2ZocHM5dEVzdUs5bU9vY1pRS1NiTDNzN25yaG9z?oc=5",
+  "published_at": "2026-12-10T09:05:18+00:00",
+  "source": "Новости GxP",
+  "source_type": "news_search",
+  "title": "Russia registers R-Pharm’s ocrelizumab biosimilar Reprizak"
  },
  "ccfbb66d31ee307e": {
   "about_ms": true,
@@ -11335,6 +11595,16 @@
   "summary": "Roche's oral breast cancer drug Wilserdly received two FDA approvals, according to the headline. Roche's CEO reportedly sees it competing to become the best-selling drug in history. The text provided does not mention multiple sclerosis or related diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Roche's Oral Breast Cancer Drug Wilserdly Wins Dual FDA Approvals; CEO Sees It Vying for Best-Selling Drug in History"
+ },
+ "d3efe8de28978397": {
+  "collected_at": "2026-12-14T23:21:26.962916+00:00",
+  "description": "No High Times On Bourbon Street For New Year's: Federal Court Shuts Flagship Dispensary And Exposes DEA Cannabis Compliance Issue Big News Network.com",
+  "id": "d3efe8de28978397",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQW5feTZWeE54NW9kQWpMbV9sTGFyeU9kSjY4UkVRb0JPajJBYUYtUFpDaDJWSEJBc2VWX01HLTM2TFdtQkszeFV0ajZ0T3dPSTFFa3RxaHVrS1VFSzlXaEU2NU4xSjNOdHNmT0RFLTFod2c5R2NRWEtDamdwVGhQcW1yZkQyOEhzSTFMOTZfRHBmSnNNM3BJeVdIZldIYmJjRVlJemJjSklIeXlQSjZ2X2J0Y3ZmRjlzWi1WT3VxZ0NGZmdVQmFpYmJRSFp2Nl84Sk5EQmMtaHZPOURKLUFEYVpCVGI1VFFFSFpjcDJqMjBhc0VDck16V3NaWXA5TGVSQ3c?oc=5",
+  "published_at": "2026-12-11T20:30:00+00:00",
+  "source": "Big News Network.com",
+  "source_type": "news_search",
+  "title": "No High Times On Bourbon Street For New Year's: Federal Court Shuts Flagship Dispensary And Exposes DEA Cannabis Compliance Issue"
  },
  "d3fce5c7b57941cc": {
   "about_ms": false,
@@ -12363,6 +12633,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "UKHSA amoxicillin, erythromycin and doxycycline warning as hundreds fall ill"
  },
+ "e549c06bd736c21d": {
+  "collected_at": "2026-12-14T23:21:26.962776+00:00",
+  "description": "PRF Technologies’ LayerBio Doses First Patient in Phase 2 Clinical Trial of OcuRing™-K Yahoo Finance UK",
+  "id": "e549c06bd736c21d",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnljUmpkeDJvTDJYdURzbzE2ajdZUkF5VFhZTFJ2ZGRPUU12dU9nWFJYVzg0SnNVMHJNNzZmTmVkanJBVXVDTGR4dXRkZTJjbnM4UVY3V2J5RjVWaHBtUUpoS01PSTVOcWt5TkZreW1aRjdnendGa1BJYXBGcjNOY2piX3E2Wkc1dHd6UHZ2Yw?oc=5",
+  "published_at": "2026-12-14T13:30:00+00:00",
+  "source": "Yahoo Finance UK",
+  "source_type": "news_search",
+  "title": "PRF Technologies’ LayerBio Doses First Patient in Phase 2 Clinical Trial of OcuRing™-K"
+ },
  "e567bea7b8053aa3": {
   "about_ms": false,
   "category": "research",
@@ -12807,6 +13087,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Effect of high-dose N -acetylcysteine on exacerbations and lung function in patients with mild-to-moderate COPD: a double-blind, parallel group, multicentre randomised clinical trial"
  },
+ "eb61e110f66f54cf": {
+  "collected_at": "2026-12-14T23:21:26.962845+00:00",
+  "description": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye Holland & Knight",
+  "id": "eb61e110f66f54cf",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3JzeWpVRG40bHg3UGNGV2FOZFBZcU1kZzl0ZFZ3VDU2bDc5enZpcFR5RnowNEljTmx3R0JKR1kta2h1WWtncXQzZ1BPLUhfaVg3WmVuR0E2c0NCam0teGswQVAxaE9ubWU2N3IzUFg4RHVYUmhod0VjTmZfOC1NanU5RkdrS2RPZm1YVU12eXZYOURhM3hnd0hFeXI1T2I0Y1g0WVVjVmJZOXV6dWlqeEVlSjFLR0FmQXc?oc=5",
+  "published_at": "2026-12-14T16:19:36+00:00",
+  "source": "Holland & Knight",
+  "source_type": "news_search",
+  "title": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye"
+ },
  "ec61e6fd34acbfe3": {
   "about_ms": true,
   "category": "research",
@@ -12884,6 +13174,16 @@
   "source": "Ophthalmology Advisor",
   "source_type": "news_search",
   "title": "Steroids Not Indicated for Every Patient with MS-Related Optic Neuritis"
+ },
+ "edea3c33c0cc468b": {
+  "collected_at": "2026-12-14T23:21:26.963769+00:00",
+  "description": "MOGAD Accounted for Two-Thirds of Isolated Pediatric Optic Neuritis Bioengineer.org",
+  "id": "edea3c33c0cc468b",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW9LV2xxTDVkQkJsTy05elM2RGp6bVVYSjhnREhlSmE4Z0wxYjhCdUk2Zmw1bzdvME1TM1lQMXBlWmZaVVhlRy1DSXpHOGhRcW9INnhBQldMS3lzRlpSNlhyZE02WTQydFZVVWdiMUF5a3ZfN0E2enQ2ci1UT0RJNE1abWdXVndRcEpFRTBWR2gwVmd1cnUw?oc=5",
+  "published_at": "2026-12-14T08:14:01+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "MOGAD Accounted for Two-Thirds of Isolated Pediatric Optic Neuritis"
  },
  "ee244cf0eb8f7361": {
   "about_ms": true,
@@ -13860,6 +14160,26 @@
   "source": "Medical Dialogues",
   "source_type": "news_search",
   "title": "Nearly 1 in 5 Patients With Dental Infections Receive High-Risk Antibiotics, suggests study"
+ },
+ "fd206cca83436240": {
+  "collected_at": "2026-12-14T23:21:26.962894+00:00",
+  "description": "Roper Technologies, Inc. (ROP) stock price, news, quote and history Yahoo Finance Australia",
+  "id": "fd206cca83436240",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KelBxR1lYMHBuVkFNdS1kSWd0UzBUMzdjR3VyZlVGdExfcThLbmVZQ2dEbTZPNHdJYUllRGRKel9QWDRHNkJDeWU1VGlHRm11?oc=5",
+  "published_at": "2026-12-12T14:51:36+00:00",
+  "source": "Yahoo Finance Australia",
+  "source_type": "news_search",
+  "title": "Roper Technologies, Inc. (ROP) stock price, news, quote and history"
+ },
+ "fd3b84849122bae6": {
+  "collected_at": "2026-12-14T23:21:26.962867+00:00",
+  "description": "FDA Approves Talquetamab Combos for Early-Line R/R Multiple Myeloma The American Journal of Managed Care",
+  "id": "fd3b84849122bae6",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazhCa3d5dUNLbnp5dTgzaWNBNy1DZE1xZTFzelZGRmNWZVBrR3BmYXl0WTNjQUNpbjFIX1VpVUdYdzNCcjYxel9mS2JkWWJzM1BkZi14TThUSTFuZE43NjRaX1pKT0lVZ2JkMzJaSEZpVnhnd3l6YXRxbE5ITkZfOGZ1a1B5SjVWNE5ySlE0cHUzZmNkWUZkdQ?oc=5",
+  "published_at": "2026-12-11T18:05:31+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "FDA Approves Talquetamab Combos for Early-Line R/R Multiple Myeloma"
  },
  "fdfa729ef951347a": {
   "about_ms": false,
