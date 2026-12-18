@@ -701,6 +701,16 @@
   "source_type": "news_search",
   "title": "Lyme Disease Vaccine Market: Promising Phase 2 Results Showcase"
  },
+ "0e2cc9e001e5d7bb": {
+  "collected_at": "2026-12-18T11:36:55.643398+00:00",
+  "description": "",
+  "id": "0e2cc9e001e5d7bb",
+  "link": "https://www.nature.com/articles/s41467-026-80497-6",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "source": "Nature",
+  "source_type": "research_news",
+  "title": "Extrinsic cues unlock cross-germ layer differentiation potential of CNS stem cells during regeneration"
+ },
  "0e6050758374407b": {
   "collected_at": "2026-12-13T20:20:03.519437+00:00",
   "description": "Corticosteroid-depending effects on peripheral immune cell subsets vary according to disease modifying strategies in multiple sclerosis Frontiers",
@@ -1012,6 +1022,16 @@
   "summary": "A single-center study in Thailand found about four in 10 people with MS were at risk of malnutrition or already malnourished, which appeared associated with more severe disability. A significant proportion of people with related autoimmune disorders, including NMOSD, were also affected.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Small Thai study finds high malnutrition risk rate in MS patients"
+ },
+ "125c72c076194112": {
+  "collected_at": "2026-12-18T11:36:55.643597+00:00",
+  "description": "Zenas BioPharma (NDQ:ZBIO): It Crashed After Clinical Success, But Barely Fell After Failure. What's the Story? Stocks Down Under",
+  "id": "125c72c076194112",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VZXM2MWNGamxabThIMmlycVlmdl9XRktyb3FPYWVIY1BRaTlfa3JheUYteThVWGdZTE9vS05QX1ZyQUVvT0loYWVkcFFJT2tOSkZjd0dSQ0NPUEI5eHc?oc=5",
+  "published_at": "2026-12-17T18:21:17+00:00",
+  "source": "Stocks Down Under",
+  "source_type": "news_search",
+  "title": "Zenas BioPharma (NDQ:ZBIO): It Crashed After Clinical Success, But Barely Fell After Failure. What's the Story?"
  },
  "12d89b9e9f1d5f35": {
   "collected_at": "2026-12-13T20:20:03.518641+00:00",
@@ -1363,6 +1383,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "New serious risk alert for drugs like amoxicillin, erythromycin and doxycycline"
  },
+ "1b892c5046d7fe42": {
+  "collected_at": "2026-12-18T11:36:55.644148+00:00",
+  "description": "Emirates Drug Establishment grants global first approval for ‘Tolebrutinib’ for secondary progressive multiple sclerosis (SPMS) Gulf News",
+  "id": "1b892c5046d7fe42",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbU85cWV6Y3Bla3IzOGxXUjh6VDdiNkVWVmZiWGtyQ0toenA3ekJCbG9zNXdMQV9sZDVXZVR4d2xYSGJsYmg4S1gza1RLcF9BRUY1Q29LMjZYUU9xN0FZMnRMOHhDejNxWlZZUlp5bEg2X0tidEhrOTEyZ2FpWm1VcDduMDBqejZwNWVSMGx3eUt6NGhXS0ZsLTBLR0kwSHRwMTZVaEVGbXZ5QWx3SzZ5QmlqMUVuSC1DU3hLVUc3dXI3YkM3R3ZsNHNVOXMwaTdOdHM2a01CejZORC1fTzBoMWNUcWtyWGhWb1lHZ3FxRjk1TDg2LXRYV3N5SdIBjgJBVV95cUxQWG9GOFZTQ0p5U2xIZ05MUGk5TjE4cUVxVXZac0Z3Sm5CVU0tVHNpT1Q3aXk5LTNwSmtZS1JjWFBIT2VUaW1meV9NWklEcVBYVVp0NmZPVnh2azFpVWt3Z3NYYTRmcFZSM3AxbU1mQ0tFRHJ0dUxZaGpDUVc3VjhXRDZfSy1RR0Z0b2UxMVF0OVNyMUFNcWJiOXQtQmNwRXlUN1pNTERtU0Q5d1NHUnBKbHNPaElXbjJPdlkwWGhlbzhJU2QyandBdHZVUlkzTThPWTczUFVfdExLNlhQanl2VGFrQTVDODl0SWcwVlJHN3l4Y25mcG1vYmFHY3kzMDlTY2ltaDY1c2JaeGJWY2c?oc=5",
+  "published_at": "2025-08-26T07:00:00+00:00",
+  "source": "Gulf News",
+  "source_type": "news_search",
+  "title": "Emirates Drug Establishment grants global first approval for ‘Tolebrutinib’ for secondary progressive multiple sclerosis (SPMS)"
+ },
  "1b958a0574f37567": {
   "about_ms": false,
   "category": "other",
@@ -1586,6 +1616,26 @@
   "summary": "The source is titled as a report on N-acetylcysteine's role in maintaining kidney function in cancer patients receiving cisplatin-based chemotherapy. No findings or details are given beyond the title, and it does not mention multiple sclerosis or related demyelinating disease.",
   "summary_model": "claude-sonnet-5-5",
   "title": "N-Acetylcysteine Role in Maintaining Renal Function in Cancer Patients with Cisplatin-Based Chemotherapy"
+ },
+ "1fb31bfe5bb3fd95": {
+  "collected_at": "2026-12-18T11:36:55.643636+00:00",
+  "description": "Tongue V. Sanofi: Supreme Court's Omnicare Decision Does Not Require The Disclosure Of Every Fact Counter To An Honestly Held Belief Legal 500",
+  "id": "1fb31bfe5bb3fd95",
+  "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdURCOC1Kb1hFRHhZOHdGMjd4RTlKYlhlR3M5NjBkX29xU2hzZFlGUXdfemFFM1R5QV9PM2hIZmVYSnVLazhkbWpCLXlabFNFbXk0NDYwOW55bmpoU0ZIS3YxUkZPYURJT1pjNDlvMWRfU1dkVTk1UlQ0NW50QnhlZkRSTTByMVQwbllkNWhMU2d0YzczOWdnb3NkbU92YWF1VVQ2TW9mSHBlQWt6QmhnWVR4QV94LThxV1RVYUJaZjRRWEVqNV9wUjJYUTNNb1lTVjJmWWJMZ3N3ZHlwdERkTV92d0wzenhFdkJoMVkyWVJMV092WXhpN0FSVE9lczRsbVJYUDctZUNUS2dhTkgzVDVRZEFOdzhLSUR6MUxPVWNlb3hZQURzajBxMWx3a3lT?oc=5",
+  "published_at": "2026-12-17T14:27:22+00:00",
+  "source": "Legal 500",
+  "source_type": "news_search",
+  "title": "Tongue V. Sanofi: Supreme Court's Omnicare Decision Does Not Require The Disclosure Of Every Fact Counter To An Honestly Held Belief"
+ },
+ "20085789ed55a50c": {
+  "collected_at": "2026-12-18T11:36:55.643363+00:00",
+  "description": "Genetic factors that may make it harder for the body to fight the Epstein-Barr virus (EBV) may also increase a person’s risk of developing multiple sclerosis (MS), according to a study led by researchers at Yale School of Medicine. Researchers found a strong overlap between genes associated with EBV persistence and those linked to increased […] The post Study sheds light on how Epstein-Barr virus may trigger MS appeared first on Multiple Sclerosis News Today .",
+  "id": "20085789ed55a50c",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/17/study-sheds-light-epstein-barr-virus-trigger-ms/",
+  "published_at": "2026-12-17T14:15:20+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "Study sheds light on how Epstein-Barr virus may trigger MS"
  },
  "2012176fd28cae08": {
   "collected_at": "2026-12-13T20:20:03.519506+00:00",
@@ -4286,6 +4336,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "BTK Inhibitor Orelabrutinib Shows Promising Efficacy in Phase 2 Study of Relapsing-Remitting Multiple Sclerosis"
  },
+ "4cc961207696caad": {
+  "collected_at": "2026-12-18T11:36:55.643585+00:00",
+  "description": "Novartis Hopes For Rapid Expansion Of Rhapsido CSU Label Scrip",
+  "id": "4cc961207696caad",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMVJkdUUzZGhUOWd4RkxYX3BNdFRsQVlqSlQ4RkIzbXdxRDdBVEUwb091STljME5ZLXYyNExqUURQYm5rMV9rQnh5V2FseTUzaUUyZFl1cXZ1Vkl0NXo5bWhUT1FQQkZVT1RNTkdrZHhmYlpha0I2cmY0NlZ6Y1dQVktPTGZmcEoxSzJONWhSaU1TcXNqNDRsV3ZSaTdsbzhSSDgzTWF2OWU4VnltRlJ3clVhNVhmTVVIRTVpS1dxenBmdmhaWUJjczdHQ1Y4dWpFcWpoWjhJbGxUU29UbVVWZHVhQnBzZ1g4a3F3?oc=5",
+  "published_at": "2026-12-17T14:20:46+00:00",
+  "source": "Scrip",
+  "source_type": "news_search",
+  "title": "Novartis Hopes For Rapid Expansion Of Rhapsido CSU Label"
+ },
  "4d0358b037e8a9a9": {
   "about_ms": true,
   "category": "research",
@@ -4468,6 +4528,16 @@
   "source_type": "news_search",
   "title": "10 Ways to Beat the Chronic Pain of NMOSD"
  },
+ "5096d76b0993f6dd": {
+  "collected_at": "2026-12-18T11:36:55.643676+00:00",
+  "description": "Paradromics Drops Wheelchair Requirement for BCI Study Medical Product Outsourcing",
+  "id": "5096d76b0993f6dd",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEhMNHFXenZERVpmWXp1UFdnNWF2U0EyeGdJMy10aEdaRnd1b1EzVko1M1JsQ04zMnJXbjZ2aVlSZXRWby1ZYU84NWRnX2VGVExDNmM5STdsMS12YTM1eGwxeUpaanBwdl9ONDl6Z0plUFpmbUhXU1NFbHQ4X3ZpWjJodEtBRjJRb1RZQTUwb3BSeFBhOU81Nw?oc=5",
+  "published_at": "2026-12-17T15:17:51+00:00",
+  "source": "Medical Product Outsourcing",
+  "source_type": "news_search",
+  "title": "Paradromics Drops Wheelchair Requirement for BCI Study"
+ },
  "50cfe8378d7b616d": {
   "collected_at": "2026-12-13T20:20:03.519425+00:00",
   "description": "Immunoadsorption Better Than 2nd Round of Steroids for MS Relapse Multiple Sclerosis News Today",
@@ -4641,6 +4711,16 @@
   "summary": "A Nature article describes activated carbon made from pomegranate peel to remove the antibiotic amoxicillin from water, examined through batch adsorption, kinetic modeling, and thermodynamics. It does not concern multiple sclerosis or related demyelinating diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Eco-friendly activated carbon derived from pomegranate peel for amoxicillin removal: batch adsorption, kinetic modeling, and thermodynamics"
+ },
+ "532717829615e606": {
+  "collected_at": "2026-12-18T11:36:55.643683+00:00",
+  "description": "Full Appeals Court Denies Relief as State Marijuana Operators Warn of Insolvency Digital Journal",
+  "id": "532717829615e606",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXgzX3dlb3ItUkVmRXFkdW1fQnFReF81NEhHVUc4UHdoVW5hWFNoUXhzUXZIMlVVUlBkbmhLclR6X005cEZaUWVYaVdmTFliRVNyZE8wZ3pHUTZ0eHotUXM5UFJkS1dwYkpnT0VzMC1NNDlKWC1qdmVXNFlNbVdseHpUM1pud1pqYWVyRDN5aHpWdExoYWFSeVh3bkttam9yNzZ4SnpR?oc=5",
+  "published_at": "2026-12-18T02:22:06+00:00",
+  "source": "Digital Journal",
+  "source_type": "news_search",
+  "title": "Full Appeals Court Denies Relief as State Marijuana Operators Warn of Insolvency"
  },
  "534e6ffb35af763c": {
   "collected_at": "2026-12-05T14:41:46.370314+00:00",
@@ -5980,6 +6060,16 @@
   "source_type": "news_search",
   "title": "Insights into the Multiple Sclerosis Treatment Market Emphasize Important Segments and Regional Expansion"
  },
+ "6aa802c490eea57c": {
+  "collected_at": "2026-12-18T11:36:55.644249+00:00",
+  "description": "Clinical Guidance for Scarlet Fever Centers for Disease Control and Prevention | CDC (.gov)",
+  "id": "6aa802c490eea57c",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oV3V3WmlBTEZkTFI2cFRrTzVoWTVnVkRvZVNxRFJHS2JQUkdzNUs0aG1fVTN0ZXpRUkNrVlVvZEt0NjA2dGdFYlJMTUd1eFM1NXUxdVV0UU9XSlF3eF9MTWs0b2lQQ0dsc0QzZ2dickNmRUQ2ZnBOTmItdDRGLXc?oc=5",
+  "published_at": "2026-02-20T08:00:00+00:00",
+  "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+  "source_type": "news_search",
+  "title": "Clinical Guidance for Scarlet Fever"
+ },
  "6aaf3b603fc56f62": {
   "about_ms": false,
   "category": "other",
@@ -7306,6 +7396,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "The Risks Of Long Term Prednisone Use For Your Muscles And Joints Guide"
  },
+ "804e3d1f5de38778": {
+  "collected_at": "2026-12-18T11:36:55.644526+00:00",
+  "description": "Age of Onset and Vision Loss in Neuromyelitis Optica Spectrum Disorders NeurologyLive",
+  "id": "804e3d1f5de38778",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pQ1UzMlpFdE5GOUZoRUJ3TVc0M0FBOTNuUVZfdVBmUTBHS0M0R2pvRTkwU0JkTXZTMU83LWpsazZvc29qdVdBZlVuc2pJaHRpbDI4ekhsNHh2STZlMDVjNlBsRHg5aXFQU0NNSWxTd2xHYXBReEtyakV3?oc=5",
+  "published_at": "2021-02-16T08:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Age of Onset and Vision Loss in Neuromyelitis Optica Spectrum Disorders"
+ },
  "8056b7b81752524a": {
   "about_ms": false,
   "category": "other",
@@ -7835,6 +7935,16 @@
   "summary": "The Alliance for American Manufacturing published a piece titled 'A Push on Capitol Hill to Strengthen American-made Medicines.' The provided text gives no further details, and no mention of multiple sclerosis or related diseases appears.",
   "summary_model": "claude-sonnet-5-5",
   "title": "A Push on Capitol Hill to Strengthen American-made Medicines"
+ },
+ "8874fb81fce4dcb7": {
+  "collected_at": "2026-12-18T11:36:55.643722+00:00",
+  "description": "CD56bright NK Cells Show Limited Link to MS Activity Bioengineer.org",
+  "id": "8874fb81fce4dcb7",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1R0MUJWaTdzTXdZa2hNcVRRQkJPZVJ1a0M2cV8wX0E4S096Mkxpa3Q4cC1leVpMZXI2cGZwSjlWUnZrRHBSUWFOQmFKOWtpS0dkRVhBNVRNU3VWNXF4TUpXOGFER29lUUJWaHhvaHNtZWt4TkxnVUFFb1NiZDAwLUFKbw?oc=5",
+  "published_at": "2026-12-17T15:07:15+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "CD56bright NK Cells Show Limited Link to MS Activity"
  },
  "889717b2ce81eaae": {
   "collected_at": "2026-11-29T14:32:13.533033+00:00",
@@ -8937,6 +9047,16 @@
   "summary": "The title says Yarrowia lipolytica yeast mobilizes phosphate and enhances tomato and maize growth. It is an agricultural topic with no stated connection to multiple sclerosis or related demyelinating disease. No further details were provided.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Yarrowia lipolytica Yeast Mobilizes Phosphate and Enhances Tomato and Maize Growth"
+ },
+ "9ac919e0c7f28926": {
+  "collected_at": "2026-12-18T11:36:55.643565+00:00",
+  "description": "Novartis eyes broader frontier for Rhapsido in CSU after phase 3 win in teens Fierce Pharma",
+  "id": "9ac919e0c7f28926",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXdCZ3V1ckluRFBtZE9BbDk3LW4zVnplc0dyNldud1QtWHBTR016aHFMVjY5aUdOTmRxRXppdWRHZWg3OEFVMXIyWF84U0xBRHQ2OUVYTHdkLXE2ZzAySm1wOEFzNXIzYWYxRlVWMnNwV3hfSlFtUGxYRGRySExyV3FMR2FraUhOT1VPYklxdWVGUWdSNWlDQUhPWTh1RFd6LWg4cEhn?oc=5",
+  "published_at": "2026-12-17T15:26:30+00:00",
+  "source": "Fierce Pharma",
+  "source_type": "news_search",
+  "title": "Novartis eyes broader frontier for Rhapsido in CSU after phase 3 win in teens"
  },
  "9ad6fccb74c0a1b0": {
   "about_ms": false,
@@ -10244,6 +10364,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "TG Therapeutics Ranked Number 5 Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500™"
  },
+ "aea120450258bf9e": {
+  "collected_at": "2026-12-18T11:36:55.643692+00:00",
+  "description": "MMJ: Big Marijuana's Legalization Victory Could Become A Rico and Product Liability Nightmare ACCESS Newswire",
+  "id": "aea120450258bf9e",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ2I2UGp3cTI1WjdUaHFXTkV4aExwV2hHb1dHS1htY3pnVFFQR0hLZVFfUjRPb0htVjlDWG5uTjFkdXNHYi1XNkU3cE5QVXhkS29sdEFySkNmT0xrNGgzMXJhbkJmeW9JTXFuS2M1OGQ5THR2M0s3dVVmNWFHbTRkaTJ3RGw5cF9vcDNnaFdHNjl4SjBRUzlRVDMtUEdJU1BmanlwdC0ySFkxRk5QWTIzczgxZ283SFlZLVlKaktsSk5nVDZrYTJFNlhOWjRSZTZidW9GQkxiZjg5Mi1qeHBRTnhEQTQ?oc=5",
+  "published_at": "2026-12-17T17:15:00+00:00",
+  "source": "ACCESS Newswire",
+  "source_type": "news_search",
+  "title": "MMJ: Big Marijuana's Legalization Victory Could Become A Rico and Product Liability Nightmare"
+ },
  "af3c9dfc65990ed2": {
   "about_ms": false,
   "category": "research",
@@ -10805,6 +10935,16 @@
   "summary": "A Nature paper reports altered T cell phenotypes associated with clinical relapse in people with multiple sclerosis who were receiving fingolimod therapy. The provided text gives only the title, so study design, size and findings are not stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Altered T cell phenotypes associated with clinical relapse of multiple sclerosis patients receiving fingolimod therapy"
+ },
+ "baf600dcebb043d7": {
+  "collected_at": "2026-12-18T11:36:55.643706+00:00",
+  "description": "Rituximab Linked to Sustained Suppression of Relapses in Relapsing-Remitting MS Optometry Advisor",
+  "id": "baf600dcebb043d7",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2ZTODdIOFJwUGgtdVppbWsycWhETnNpcjBZNEJ5V0t1bF9wQl9fZE9vSmJuVUNlSVNodTFCRzlRamp2U214ZlVoTnoyWDFxZl9MNWRYVUFPNFpsbmlRaFpHRWRiNk1jMEZHc0tLR0lpUWFHa3AxOWJkVnpocnlfbjlWM0lQNnRwYTdXSURNbTRRR0JlYW0wSEY3anAxX1F0LXlxNy1la3phNERVSUFkdFc4aWVPUlhPVnc?oc=5",
+  "published_at": "2026-12-17T05:00:00+00:00",
+  "source": "Optometry Advisor",
+  "source_type": "news_search",
+  "title": "Rituximab Linked to Sustained Suppression of Relapses in Relapsing-Remitting MS"
  },
  "bb23ac3ccb55767b": {
   "about_ms": true,
@@ -11646,6 +11786,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "How Lead Exposure Erodes Long-Term Memory"
  },
+ "c8585c0c67d94903": {
+  "collected_at": "2026-12-18T11:36:55.643601+00:00",
+  "description": "Friday Five – All about ASH, patent cliff concerns, Pfizer feels the squeeze…and more FirstWord Pharma",
+  "id": "c8585c0c67d94903",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85b2VaYU51SG9ZWmNSeG95cVZ0bFNod0FiWUpxYnZkRDV1eGFiSl9ob3Z1YVFqZW5kd1VPUUxFRkU1UHJPdmhXRXpBa083QzkyYjJz?oc=5",
+  "published_at": "2026-12-18T01:51:33+00:00",
+  "source": "FirstWord Pharma",
+  "source_type": "news_search",
+  "title": "Friday Five – All about ASH, patent cliff concerns, Pfizer feels the squeeze…and more"
+ },
  "c866496f58bdc341": {
   "about_ms": true,
   "category": "other",
@@ -12238,6 +12388,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Experimental therapy may curb chronic brain inflammation in MS"
  },
+ "d2cfd87f72cb3cf4": {
+  "collected_at": "2026-12-18T11:36:55.643644+00:00",
+  "description": "TSU chemists develop manufacturing technology for dimethyl fumarate API Новости GxP",
+  "id": "d2cfd87f72cb3cf4",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWJEc29jdVQyV3JOcjR3bkRIdWRMT3NrOXhiNnhxaTZpYlp2TUFYdkctNDJvempBU3NzdkowMUJfd1JPNlJVTF9tWEJHeUFwd05ocVdETFpObDIySThXOW45b3NVenREbDdaQVoxR0o0SHJmWWdpNFJkRVpESnA4NFZLWGg2WDNONlVLUEd1V2VrTEkxa0x4REJkMjc5Uk1zXzk2dkJB0gGmAUFVX3lxTE5lYkRzb2N1VDJXck5yNHduREh1ZExPc2s5eGI2eHFpNmliWnZNQVh2Ry00Mm96akFTc3N2SjAxQl93Uk82UlVMX21YQkd5QXB3TmhxV0RMWk5sMjJJOFc5bjlvc1V6dERsN1pBWjFHSjRIcmZZZ2k0UmRFWkRKcDg0VktYaDZYM042VUtQR3VXZWtMSTFrTHhEQmQyNzlSTXNfOTZ2QkE?oc=5",
+  "published_at": "2026-12-17T22:47:29+00:00",
+  "source": "Новости GxP",
+  "source_type": "news_search",
+  "title": "TSU chemists develop manufacturing technology for dimethyl fumarate API"
+ },
  "d2de81b5f5ffe20c": {
   "about_ms": false,
   "category": "other",
@@ -12527,6 +12687,16 @@
   "summary": "The Yahoo Finance Singapore piece asks whether Alzheimer's data is changing the investment case for Biogen (BIIB). Only the headline was provided, so no details on the data or on multiple sclerosis are available.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Is Alzheimer’s Data Altering The Investment Case For Biogen (BIIB)?"
+ },
+ "d97cd8c853c2b959": {
+  "collected_at": "2026-12-18T11:36:55.643591+00:00",
+  "description": "Novartis reports symptom improvement with Rhapsido in adolescent CSU trial 더파마뉴스",
+  "id": "d97cd8c853c2b959",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnBHb3NnNXVfZnRyU1dzSndNOGFVYVdMQWhkeG96eFNGcGJmbGU3UTh4ZjJRVnVGNF9tbF8wc2VNeGVIai1VX2NNeGdhZHBiLXFZUWtzTENObjYtRnVJb3Z6R21fVUFKMy10QkZZRXA5YzFCYzYzOG5talRJTWd4MEk5M0s3aXgtXzJubU5vdzhxc2RTMDNVYm9pR1dYREx4U3dNUHJ1ZkEzaDZYWG1YX1dNSF8?oc=5",
+  "published_at": "2026-12-17T19:29:00+00:00",
+  "source": "더파마뉴스",
+  "source_type": "news_search",
+  "title": "Novartis reports symptom improvement with Rhapsido in adolescent CSU trial"
  },
  "d9ca1ab436963ac7": {
   "collected_at": "2026-12-10T21:19:11.752935+00:00",
@@ -12977,6 +13147,16 @@
   "summary": "Immunic announced it will present additional data from its Phase 2 CALLIPER trial of vidofludimus calcium in progressive multiple sclerosis at the ACTRIMS Forum 2026. The announcement text provided gives no results or details.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Immunic to Present Additional Phase 2 CALLIPER Trial Data for Vidofludimus Calcium at the ACTRIMS Forum 2026, Reinforcing Its Potential in Progressive Multiple Sclerosis"
+ },
+ "dffc2a25d487e1a6": {
+  "collected_at": "2026-12-18T11:36:55.644436+00:00",
+  "description": "Hallopeau-Type Pemphigus Vegetans Emerging Under Long-Term Oral Prednisone Therapy Termedia",
+  "id": "dffc2a25d487e1a6",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVzhRb2NBQWxMUGlaTjAwenIzenI1TzBWTkZ1TE9GU1BfcGRIcHRtZmNNcU9TYUZtcklZVEM1emF6S3RIMnFSWXVvSDI2N2Q2dTNUSEdjb3NXMGU4YmlZam1GRC01WW8yRDlJVi1adnVGa2dNeTFYRkR6T2ljdzdXUzNVbXFtZmRJdk5QZ0JPTFJacUNmSU14VXZURE4yS2xrVGVxcHRUWUFhM2ZRZEw3b2VpZ3o1dks2ZFczcElOQTJ6dw?oc=5",
+  "published_at": "2026-06-06T10:59:23+00:00",
+  "source": "Termedia",
+  "source_type": "news_search",
+  "title": "Hallopeau-Type Pemphigus Vegetans Emerging Under Long-Term Oral Prednisone Therapy"
  },
  "e000caa049b4a990": {
   "collected_at": "2026-12-10T21:19:11.752528+00:00",
@@ -13876,6 +14056,16 @@
   "source": "Holland & Knight",
   "source_type": "news_search",
   "title": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye"
+ },
+ "eb81600887f0de66": {
+  "collected_at": "2026-12-18T11:36:55.643374+00:00",
+  "description": "An online program that teaches people with multiple sclerosis (MS) to play the ukulele may help patients improve cognitive performance and psychosocial well-being, according to a small pilot study. Participants who took ukulele lessons had lower anxiety and depression scores after the 12-week program and performed better on a test of cognitive flexibility one month […] The post Online ukulele lessons boost mood, cognition in MS pilot trial appeared first on Multiple Sclerosis News Today .",
+  "id": "eb81600887f0de66",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/17/online-ukulele-lessons-boost-mood-cognition-ms-pilot-trial/",
+  "published_at": "2026-12-17T13:00:47+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "Online ukulele lessons boost mood, cognition in MS pilot trial"
  },
  "ec61e6fd34acbfe3": {
   "about_ms": true,
@@ -15030,6 +15220,16 @@
   "source": "The American Journal of Managed Care",
   "source_type": "news_search",
   "title": "FDA Approves Talquetamab Combos for Early-Line R/R Multiple Myeloma"
+ },
+ "fdacbb0dbd91538b": {
+  "collected_at": "2026-12-18T11:36:55.643548+00:00",
+  "description": "COLUMBUS, Ohio--(BUSINESS WIRE)--Innovative Lab Services (“ILS”), one of the fastest-growing independent analytical equipment service providers in the U.S., today announced the acquisition of the instrument service and data review business of Chem Quant Analytical Solutions (“Chem Quant”), a provider of analytical instrument services and technical support. The acquisition expands ILS's technical capabilities, particularly in Shimadzu liquid chromatography-mass spectrometry (LC-MS), and adds exp",
+  "id": "fdacbb0dbd91538b",
+  "link": "http://www.businesswire.com/news/home/20261218482264/en/Innovative-Lab-Services-Acquires-ChemQuants-Service-Business/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+  "published_at": "2026-12-18T11:00:00+00:00",
+  "source": "Business Wire",
+  "source_type": "press_release",
+  "title": "Innovative Lab Services Acquires ChemQuant's Service Business"
  },
  "fdfa729ef951347a": {
   "about_ms": false,
