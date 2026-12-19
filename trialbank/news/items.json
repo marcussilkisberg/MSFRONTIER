@@ -613,6 +613,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "New MRI technique may reveal signs of myelin repair in multiple sclerosis"
  },
+ "0bd46881b23751ad": {
+  "collected_at": "2026-12-19T10:59:23.443226+00:00",
+  "description": "Boston Forum Focuses on Progression Independent of Relapse Activity in Multiple Sclerosis NeurologyLive",
+  "id": "0bd46881b23751ad",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXF0WXNDQndSakdTM1luR1NBYWpaajNWQ1pSVkVoTEVaQ3IxN0FWSTlEZi1BTFVHVWRyNUVTdjNRLTV1R0ZfV3hCRERJVmFpb3hXeFh4ZTRucmhRVlNHSDhWVTUzaXlWR0FHUmJjamZNY0RYbW1KTEhPdlNrWTR2WVpGVWM3OHB5QjB6bVNsNFg1bm1PLXVaelNHeGpwTXky?oc=5",
+  "published_at": "2026-12-18T13:05:11+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Boston Forum Focuses on Progression Independent of Relapse Activity in Multiple Sclerosis"
+ },
  "0be57d9acd08766f": {
   "collected_at": "2026-12-07T17:31:20.478486+00:00",
   "description": "Early B-Cell Therapy Linked to Fewer MS Relapses, Similar Disability AJMC",
@@ -1095,6 +1105,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Watchdog probes U.S. drugmaker Biogen over restricted access to multiple sclerosis test"
  },
+ "1467b2ef279b7643": {
+  "collected_at": "2026-12-19T10:59:23.443004+00:00",
+  "description": "Top 5 Multiple Sclerosis Content of 2026 The American Journal of Managed Care",
+  "id": "1467b2ef279b7643",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yZXBEWlN5SnhDUVhKdEZ4bDhBWG5fR21HY3BmMDY3SER4SUE1REdzTUpVZW9sdmEtc0ZRdGpMNnZvZnYxd2ttSFRPZl9OaTFFYndBeXltUS1zQ3FNWUhlODgxWmMzck9rdkRlZGFRbE5WeDl3?oc=5",
+  "published_at": "2026-12-18T17:18:12+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "Top 5 Multiple Sclerosis Content of 2026"
+ },
  "14862a73a5873af2": {
   "about_ms": true,
   "category": "research",
@@ -1120,6 +1140,16 @@
   "source": "The American Journal of Managed Care",
   "source_type": "news_search",
   "title": "FDA Approves Isatuximab On-Body Injector, Raising Anti-CD38 Competition in Myeloma"
+ },
+ "157ca16c4bc1c6f3": {
+  "collected_at": "2026-12-19T10:59:23.442829+00:00",
+  "description": "AP-101 Phase 2 Findings Shape Joint Endpoint Strategy for ALS Phase 3 Trial NeurologyLive",
+  "id": "157ca16c4bc1c6f3",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3BvRFFFUXJVcFB3R3YwbE0waHV1ejY0bXJjN1FJYVlqTDdiNDBSdzdKWXpoMnVTTjBZcmRKMVpkTTk3WGJ0LWE5NGoyNzFRQUxQX2dabE84N2dSaWdVTEtLTXBkOTBLZzBMb21WSGJ5SnNOUVlpbHFudWQ2Wi1tcG9wVjRGdklhR2dpRm1NdFRjOUpYdWhWTW1oa2pmQVJiRENiRFpRc3h1dw?oc=5",
+  "published_at": "2026-12-18T22:08:31+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "AP-101 Phase 2 Findings Shape Joint Endpoint Strategy for ALS Phase 3 Trial"
  },
  "164959aea3048938": {
   "about_ms": false,
@@ -1314,6 +1344,16 @@
   "summary": "A Bioengineer.org item reports that receiving MS treatment at home is linked to higher patient satisfaction. The provided text gives no details on the study, treatments, participants or how satisfaction was measured.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Home MS Treatment Linked to Higher Patient Satisfaction"
+ },
+ "19b1318c80bd1a73": {
+  "collected_at": "2026-12-19T10:59:23.443128+00:00",
+  "description": "ICYMI: Highlights From Maui Derm 2026 The American Journal of Managed Care",
+  "id": "19b1318c80bd1a73",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRRUU0ck5zSUJSVzB4X0xWSk1GU3JOS2ZCSTZwUWR6VG9YRTJYVWxZN0ZXZnZkVXhweXZRT2ExajFnSmZ2RWpYaW5iWWprdXZqZ1RUb1A1WWYwTFRkSkZvQUs2Sjh2cXZMcGY4YkhsYw?oc=5",
+  "published_at": "2026-12-18T19:57:12+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "ICYMI: Highlights From Maui Derm 2026"
  },
  "19e7ab847f142a05": {
   "collected_at": "2026-12-16T01:32:57.175223+00:00",
@@ -1704,6 +1744,16 @@
   "source": "MS News Today",
   "source_type": "news",
   "title": "Cardio fitness levels tied to brain volume in young MS patients"
+ },
+ "21c2017f7323fdf7": {
+  "collected_at": "2026-12-19T10:59:23.442815+00:00",
+  "description": "BMI | Multiple Sclerosis Drug Pipeline Outlook for 2027 Fitch Solutions",
+  "id": "21c2017f7323fdf7",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNX0pRVzNvcExiM1FibVJJbmhYUXBZeDhRZllYYVdYeG5NT20ta3Blb1dDc1hNdmdBdXdRV1JEYUJZZkVQNmRDbU1nZ0VqVHdic3BvcGNzdW1nOExzQWtaY2s5SVNIMGwwTG1WRGNjbWlFNC1kNWZiOXFIc2lmWTJUNzlaTkJZSnZxaXpQWC1jeXVnMnNKU05xNHQzc3JuMlpCaWFuT1BMLWpJRUZEWmtQLWdOcGh6Z1g1VU1RbERGN0txOVN5VWRLM0xreVJsUl81bmMxZWxLX1ZxbXI4RUNRSFFvTlhQT0p4bjFWSXc1V0pqd0xCVHdLZnpn?oc=5",
+  "published_at": "2026-12-15T08:00:00+00:00",
+  "source": "Fitch Solutions",
+  "source_type": "news_search",
+  "title": "BMI | Multiple Sclerosis Drug Pipeline Outlook for 2027"
  },
  "21c7b35a44ce821a": {
   "collected_at": "2026-12-10T21:19:11.753037+00:00",
@@ -2384,6 +2434,16 @@
   "source": "The Lancet",
   "source_type": "news_search",
   "title": "Oral corticosteroids for multiple sclerosis relapse"
+ },
+ "2dac3e7304a6a400": {
+  "collected_at": "2026-12-19T10:59:23.444338+00:00",
+  "description": "LC–MS/MS Helps Set Amoxicillin Dose for Penguins Chromatography Online",
+  "id": "2dac3e7304a6a400",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVTFwbVVNeFhyN2tuX2dMTXRNVWtQN0t1RG9rbnhrdGRpanRaS2dJN3BpclNEZ3ZwZFZSS0l4Mmw1YmFJbV9MZjIzNDJqbmE0UGVZVDhEOURuR08xcEZIVDRONnlfRXItbDV1Y1dBSXBlZnkxOXlrdGp0bk5mZ3BDQzdIa0x4TDdTM3R2Qmt6Zw?oc=5",
+  "published_at": "2026-12-18T14:30:11+00:00",
+  "source": "Chromatography Online",
+  "source_type": "news_search",
+  "title": "LC–MS/MS Helps Set Amoxicillin Dose for Penguins"
  },
  "2ddb6d565f32a5c0": {
   "about_ms": false,
@@ -3255,6 +3315,16 @@
   "summary": "NEJM lists a study comparing oral fingolimod with intramuscular interferon in relapsing multiple sclerosis. The text provided gives only the title, with no results, so findings and outcomes are not stated.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Oral Fingolimod or Intramuscular Interferon for Relapsing Multiple Sclerosis"
+ },
+ "3c09944e52a1b754": {
+  "collected_at": "2026-12-19T10:59:23.442941+00:00",
+  "description": "Nine Drugs Is a Red Flag: Rethinking Medication Lists in People Aging With MS NeurologyLive",
+  "id": "3c09944e52a1b754",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oMnlyd1dKX0lXbjBPNXlnOVd4OVM0OEMyeDFIX19mbUc4dXVLQWVxbUVQVGFMdGNqeWdGRVV2SVlMeDNRbXRaRW1mY1M3b1NLbVZZVmdyMHFmM05PQ1VGd3V6ZTVBMXlVZXVJb013YjQ5MGJI?oc=5",
+  "published_at": "2026-12-17T18:38:53+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Nine Drugs Is a Red Flag: Rethinking Medication Lists in People Aging With MS"
  },
  "3c33d28b123d3498": {
   "about_ms": false,
@@ -4848,6 +4918,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Pregnancy Outcomes in Ofatumumab-Treated Women Appear Consistent With General Population Rates"
  },
+ "5670536d43aaf74d": {
+  "collected_at": "2026-12-19T10:59:23.442949+00:00",
+  "description": "5 biopharma stocks to watch in 2027 BioSpace",
+  "id": "5670536d43aaf74d",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOTXdfLWVfUHMwWE5CRmwzUGxrc1pHVi04U1dOMzZCRjFSd3gtUlhmQ0hsbnFJYUxEMzd4ZVcxR0JwcnhqSUc0aWdkZk5kR1BPRDZaLTh6U3ZwcWJocWsxRHlRT2t5U1IxYzRkMF9CNU03OTBuelNzbw?oc=5",
+  "published_at": "2026-12-18T14:54:00+00:00",
+  "source": "BioSpace",
+  "source_type": "news_search",
+  "title": "5 biopharma stocks to watch in 2027"
+ },
  "57129617bbabacc0": {
   "about_ms": true,
   "category": "research",
@@ -5302,6 +5382,16 @@
   "source_type": "news_search",
   "title": "New approaches of N-acetylcysteine on fatty acid transport and metabolism in a rat model of MASLD induced by high-fat diet"
  },
+ "5f9b3f0e4e642974": {
+  "collected_at": "2026-12-19T10:59:23.443074+00:00",
+  "description": "FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer The American Journal of Managed Care",
+  "id": "5f9b3f0e4e642974",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcncyaHpmWGZxa1NoQjVOTk9pWmFkUUE0UExUbzFRcGFyM2xCaV90NkNGSEtxWnZhdDBYWnA1eHpIN3EzRVc3a2hTNmplMFhsYkh1d1JiQUJBN0tFc0xkVFdiVHFVX1drQjlHRWV6UzFlaEFWdTFYQ2ZHUGFaTm9UQm81aEo0Qk1tV3lMYzZGeHBHbWtuazRfTlFHNA?oc=5",
+  "published_at": "2026-12-18T16:07:46+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer"
+ },
  "5fc4a74b87bf7553": {
   "about_ms": true,
   "category": "trial_news",
@@ -5411,6 +5501,16 @@
   "summary": "A German cohort study on polymyalgia rheumatica reports broad adherence to recommended care, with gaps in steroid dosing. The source text is only a headline and does not mention multiple sclerosis or related demyelinating disease.",
   "summary_model": "claude-sonnet-5-5",
   "title": "German Cohort Study Reveals Broad Polymyalgia Care Adherence Despite Steroid Dosing Gaps"
+ },
+ "614c250ca69264c1": {
+  "collected_at": "2026-12-19T10:59:23.443993+00:00",
+  "description": "Interferon-gamma-secreting cells in multiple sclerosis patients treated with interferon beta-1b Neurology® Journals",
+  "id": "614c250ca69264c1",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BbnF0b01pVjJoczJMMXBjY2hfYXpaVDhMckdLTHhmMjM4VFB0QW9MeXdhdEFxMGJRZFZ4dG9SUVowTlhhWVhFZkZVb0NJTElheGxJblRTZ3dMTVNjeGNWZGpR?oc=5",
+  "published_at": "2023-12-07T15:51:34+00:00",
+  "source": "Neurology® Journals",
+  "source_type": "news_search",
+  "title": "Interferon-gamma-secreting cells in multiple sclerosis patients treated with interferon beta-1b"
  },
  "6197e758468c1099": {
   "about_ms": false,
@@ -5859,6 +5959,16 @@
   "source": "Scientific Frontline",
   "source_type": "news_search",
   "title": "Rituximab and Silent Disability Progression in MS"
+ },
+ "688b2e4fdec9b95a": {
+  "collected_at": "2026-12-19T10:59:23.442930+00:00",
+  "description": "Phase 3 LUNA Data Strengthen Evidence for Intermittent Atogepant in Menstrual Migraine NeurologyLive",
+  "id": "688b2e4fdec9b95a",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcU0ybGl4QlNCa2FxdjdwZlpJVXQ1OEh6YW44cDVWUXFQWThSQW5sV2h2WFU2V241VkJBQXFmQm9fUzlCZzFsQWk4NUk4OG9wY250LVMxM3RFdmdjSnVJYUJ2YnFoX21zM3dfYVpCbHBCQWMydldOR3VLY2ZfMHFmeXQ3U29wbjlncTF5ckVXUmdRempZQ1hVTWY2M2JPUEhCVXA5UHptbHlPSExhcDNXcFl3eUI?oc=5",
+  "published_at": "2026-12-13T17:13:31+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Phase 3 LUNA Data Strengthen Evidence for Intermittent Atogepant in Menstrual Migraine"
  },
  "68990c0c612d9c95": {
   "about_ms": false,
@@ -6365,6 +6475,16 @@
   "source": "scanx.trade",
   "source_type": "news_search",
   "title": "Oculis to submit Privosegtor IND for acute MS relapses in Q4 2026"
+ },
+ "6f6732edf45a14b2": {
+  "collected_at": "2026-12-19T10:59:23.443866+00:00",
+  "description": "End-of-Dose Phenomena Observed With Multiple Sclerosis Medication Ofatumumab NeurologyLive",
+  "id": "6f6732edf45a14b2",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlNxTzJYMVVLeUlNRXBBSGdHY01mRFo5Tm1hR0prYzBnbjI0VTZaNW1BVkYyUkNTbDIyZUkzM3ZpSk9wanlPc0VBSkQ3STVNVGNEWkJMQWxIUTB0Sl9VSE5WZGNWbTdCQTZBdTEtVGFYN3ZYamtuRHQyOHVFdGc5RGtTNEZrd0tCaU8tcW16azc4aWppeGhGb2IzdXgyQQ?oc=5",
+  "published_at": "2024-09-21T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "End-of-Dose Phenomena Observed With Multiple Sclerosis Medication Ofatumumab"
  },
  "6f9f3cb0b2325586": {
   "collected_at": "2026-12-05T14:41:46.370464+00:00",
@@ -8784,6 +8904,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "How to Diagnose Barth Syndrome in 2026"
  },
+ "96c02e494eba10a6": {
+  "collected_at": "2026-12-19T10:59:23.442838+00:00",
+  "description": "Novartis eyes Rhapsido’s paediatric expansion on late-stage CSU victory Clinical Trials Arena",
+  "id": "96c02e494eba10a6",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlB4cFlCckZSb2FzM2RNbFA2STNnbjZxVDNRQXJQM0RLOWxPbWQ4QXNGYmhXZ3dHUnpMUnNmYWZpY1dEOS0zMXBnVm5yYzk5Zk1KRTZqc0xUZ0lpMldTMFFiU0JWTUo3b2F6WkEwU05UYllIZm40R2xHcTlRZjhXVHJpRkdhYlh2aDhwbmszbTBnRW5TSkZB?oc=5",
+  "published_at": "2026-12-18T14:02:30+00:00",
+  "source": "Clinical Trials Arena",
+  "source_type": "news_search",
+  "title": "Novartis eyes Rhapsido’s paediatric expansion on late-stage CSU victory"
+ },
  "972e5af155ac5527": {
   "collected_at": "2026-11-29T14:32:13.533364+00:00",
   "description": "Prednisone Reduces Bone Biomarkers in Duchenne Muscular Dystrophy EMJ",
@@ -9434,6 +9564,16 @@
   "source_type": "news",
   "title": "Targeting nerve ‘self-destruct’ switch may prevent permanent MS damage"
  },
+ "9f893f76aab50338": {
+  "collected_at": "2026-12-19T10:59:23.443658+00:00",
+  "description": "Ofatumumab, siponimod comparable with fingolimod in pediatric multiple sclerosis Healio",
+  "id": "9f893f76aab50338",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcllYcjNjalNBVVNfLUVXVy16MnhBMnFOYkQySUlEZU01SVFBU1JpNXZDdDVtazl1MmdJb3RKeE85OVN3RmhLTUFWckVDZXJvR3BPWlpHZEZCenFPdXNTaG1nekprcVBSUDBMS1NrVW92SXg2cnRtMHRLR2RVNzFuSk9tZkpNWi16QWI0TnhxRmhXMlhrd1ZSbEh2MWNzU24zNnp1SlVuZ0ptMlFNbWVVQ25HaTVxSnlBa2t1dlE4R1VOUURo?oc=5",
+  "published_at": "2026-12-08T08:00:00+00:00",
+  "source": "Healio",
+  "source_type": "news_search",
+  "title": "Ofatumumab, siponimod comparable with fingolimod in pediatric multiple sclerosis"
+ },
  "9ffafce8351ebf71": {
   "about_ms": false,
   "category": "other",
@@ -9783,6 +9923,16 @@
   "summary": "The New England Journal of Medicine published a report on oral fingolimod (FTY720) as a treatment for relapsing multiple sclerosis. The provided text gives only the title, with no details on study design, results or safety.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Oral Fingolimod (FTY720) for Relapsing Multiple Sclerosis"
+ },
+ "a7251d5e2060319d": {
+  "collected_at": "2026-12-19T10:59:23.443167+00:00",
+  "description": "Neurological Disorder Drugs Market SNS Insider",
+  "id": "a7251d5e2060319d",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUZlUXEtNjRPdGw0b2YweGxnZHdUemFaTlRjYW4zSmdhTklwOHh3SWxheVkxeEF4YUxBeVFDRWU3VEhYSnpJQzA5TFVNeXZZNU9kUDV6TmpDczg5LVdKeXZuRDZfSGJyWDkwYnczV0tjaGVDZ1BSM2hkN3BITnV1MEZaYU9WZ21yWVE?oc=5",
+  "published_at": "2026-12-18T12:36:08+00:00",
+  "source": "SNS Insider",
+  "source_type": "news_search",
+  "title": "Neurological Disorder Drugs Market"
  },
  "a745e7bf7676dfd0": {
   "about_ms": false,
@@ -10140,6 +10290,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Largest trial of antibiotic amoxicillin for treating chest infections in children finds little effect"
  },
+ "abd43bbe7572bf82": {
+  "collected_at": "2026-12-19T10:59:23.444708+00:00",
+  "description": "Early Use of Intravenous N-acetylcysteine in... : Current Medical Issues Ovid",
+  "id": "abd43bbe7572bf82",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNjhBRzdmaHRrd0FoT285R3JiZS1sMC1lc3ZGUnpINkpZV1hOOHctQWgxNkJteVhpVmFpdnp2WUpFLVFHcW8zc1hOLURsSDR3dEY5N0xwNE1EVVZWM2tWamRvTGNSaHlxRU80aTlnX3R4TE1WSk5RWjZiYXdPVnFBUjllRkhsNnB6Y190QkVJWlNQZUxfSktyWFo1OHRydHNMSWNmNjBjVDJpUk5mNTdwejh2clNoUDJZV0x5RkZnSQ?oc=5",
+  "published_at": "2026-02-12T16:58:31+00:00",
+  "source": "Ovid",
+  "source_type": "news_search",
+  "title": "Early Use of Intravenous N-acetylcysteine in... : Current Medical Issues"
+ },
  "abd4b071ff902067": {
   "collected_at": "2026-12-09T19:24:41.818429+00:00",
   "description": "Overview of the Neuromyelitis Optica Spectrum Disorder Market Highlighting Major Trends and Industry Progress openPR.com",
@@ -10347,6 +10507,16 @@
   "source": "PR Newswire",
   "source_type": "news_search",
   "title": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus"
+ },
+ "ae7a9f5343383f00": {
+  "collected_at": "2026-12-19T10:59:23.444888+00:00",
+  "description": "Structural and mechanistic profiling of Nurr1 modulation by vidofludimus enables structure-guided ligand design Nature",
+  "id": "ae7a9f5343383f00",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eFdwUnIteXlUZlJ1REJFU2l0Q01ZSHRhenE2YTVwYUgzZktuRkN2NTA1SnlBU0YyV25WeWEwVk82MnM5OXhPUEpxRTVaU2VSNTRTeUpweHJGSkpMNlBJ?oc=5",
+  "published_at": "2025-05-21T07:00:00+00:00",
+  "source": "Nature",
+  "source_type": "news_search",
+  "title": "Structural and mechanistic profiling of Nurr1 modulation by vidofludimus enables structure-guided ligand design"
  },
  "ae7e02c227d2f573": {
   "about_ms": false,
@@ -10862,6 +11032,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "ECTRIMS 2025: Drug combo shows promise for myelin repair in trial"
  },
+ "ba0d60dab1fa48a0": {
+  "collected_at": "2026-12-19T10:59:23.442909+00:00",
+  "description": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
+  "id": "ba0d60dab1fa48a0",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
+  "published_at": "2026-12-18T05:41:13+00:00",
+  "source": "scanx.trade",
+  "source_type": "news_search",
+  "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI"
+ },
  "ba2f8f03084673de": {
   "collected_at": "2026-12-08T17:09:01.575286+00:00",
   "description": "FDA grants first authorization for blood test to assess multiple sclerosis activity — News-Medical UA.NEWS",
@@ -11043,6 +11223,16 @@
   "source": "practicalneurology.com",
   "source_type": "news_search",
   "title": "Relapse Management in Multiple Sclerosis: Corticosteroids Remain the Linchpin of Therapies"
+ },
+ "bd431400adc472a7": {
+  "collected_at": "2026-12-19T10:59:23.445118+00:00",
+  "description": "Combination Therapy with Interferon Plus Methotrexate or Methylpredinsolone Fails to Show Statistical Benefit Neurology Today",
+  "id": "bd431400adc472a7",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPS0pHR2xtTXBtT2JMVktwQ1dfVWtRVTczMThxLU5nN1hJLURQaEVrc0ZaNjFMOVhXZ25BaE8tZ1FZX0d4a0haMEpOdHRTcFY2ME1MV25aR19OQmdwRUhuWjVXZ3JheS1xd2t1a3JBT2R6Q0RaZGJV?oc=5",
+  "published_at": "2025-10-23T23:46:02+00:00",
+  "source": "Neurology Today",
+  "source_type": "news_search",
+  "title": "Combination Therapy with Interferon Plus Methotrexate or Methylpredinsolone Fails to Show Statistical Benefit"
  },
  "bdb0dcaaa8c6b734": {
   "collected_at": "2026-12-09T19:24:41.818037+00:00",
@@ -11759,6 +11949,16 @@
   "source": "Clinical Trials Arena",
   "source_type": "news_search",
   "title": "Biogen’s lupus hopeful posts mixed results in Phase III"
+ },
+ "c77892c4d96f819d": {
+  "collected_at": "2026-12-19T10:59:23.444789+00:00",
+  "description": "Tapering Off Steroids for Polymyalgia Rheumatica: What to Know Everyday Health",
+  "id": "c77892c4d96f819d",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTdGRjRVRlJsajJJQ3ZpRmpsZ1Z0d19Gdmp4ZzZPQTRRRmFoaTFseU85anZZTzZHRm5TS3FqeWFpYW9ZT2lTdTF0RExHa3FFcTlmWVBHd2hQd2lNa2xWQWxRUVJISnRiRHIwMmpzcGEzckhGcmNLSFVSY3JCTzdIb1ZQQURHZnNxQ3dESWlpUm00VWxqbDN5eFZndmkyN3JqT3lNZ1JKejJjeFlIeElpZg?oc=5",
+  "published_at": "2026-05-05T21:55:44+00:00",
+  "source": "Everyday Health",
+  "source_type": "news_search",
+  "title": "Tapering Off Steroids for Polymyalgia Rheumatica: What to Know"
  },
  "c7dd0b8ff3eebf51": {
   "collected_at": "2026-12-13T20:20:03.518757+00:00",
@@ -12533,6 +12733,16 @@
   "source": "Quiver Quantitative",
   "source_type": "news_search",
   "title": "Tiziana Life Sciences Reports Favorable Safety and Tolerability of Intranasal Foralumab After 48.1 Patient-Years of Exposure"
+ },
+ "d56b62d8696639e6": {
+  "collected_at": "2026-12-19T10:59:23.442384+00:00",
+  "description": "An experimental cell therapy developed by Indapta Therapeutics is able to selectively destroy immune cells that target healthy brain tissue in people with multiple sclerosis (MS), according to a new preclinical study. The therapy, known as g-NK cells, was tested in samples from 101 people spanning different forms of MS, including those whose samples were […] The post Experimental treatment selectively targets MS-driving immune cells appeared first on Multiple Sclerosis News Today .",
+  "id": "d56b62d8696639e6",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/18/experimental-treatment-selectively-targets-ms-driving-immune-cells/",
+  "published_at": "2026-12-18T18:15:11+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "Experimental treatment selectively targets MS-driving immune cells"
  },
  "d575ca6831b93641": {
   "collected_at": "2026-12-13T20:20:03.518752+00:00",
@@ -13487,6 +13697,16 @@
   "source_type": "news",
   "title": "Long-term data back safety of experimental nasal spray for MS"
  },
+ "e3a684857edfec0b": {
+  "collected_at": "2026-12-19T10:59:23.443400+00:00",
+  "description": "Cladribine treatment in chronic inflammatory demyelinating polyradiculoneuropathy and multifocal motor neuropathy: two case reports Frontiers",
+  "id": "e3a684857edfec0b",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3VnRTA2V0UwRDFUcFBWb3N4ZzVSbm00RFZSUmU3em5VdmZuYV9hUGlWQVkwcGJZLThNUWgwRkNWWW44dVFKdzF2dy01bG51bVUyZkNleW84X05IRElFSll6UFpzb3dNMl9OSU5HeXluVzdIaG1TMkpkM0E2RnowazNaTmtPbFFsOHNWbm9FZTdyUQ?oc=5",
+  "published_at": "2026-06-24T09:24:34+00:00",
+  "source": "Frontiers",
+  "source_type": "news_search",
+  "title": "Cladribine treatment in chronic inflammatory demyelinating polyradiculoneuropathy and multifocal motor neuropathy: two case reports"
+ },
  "e431654901cf8f60": {
   "collected_at": "2026-12-16T01:32:57.174812+00:00",
   "description": "Millions of Americans inject medication away from home. Where do the used needles go? HomeTown Register",
@@ -13640,6 +13860,24 @@
   "summary": "Manufacturing Chemist reports that Pheno Therapeutics has secured two patents for its neurological drug pipeline. The provided text gives no details on the drugs, the conditions targeted, or any link to multiple sclerosis or related diseases.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Pheno Therapeutics secures two patents for neurological drug pipeline"
+ },
+ "e65c4fca66c1f44e": {
+  "collected_at": "2026-12-19T10:59:23.445210+00:00",
+  "description": "Introduction Current treatments for multiple sclerosis (MS) do not address the pathological processes of neurodegeneration and chronic demyelination. This, coupled with the significant challenges of translating promising phase II results to phase III trial success, highlights the need for more efficient trial designs, such as platform multiarm multistage (MAMS) trial approaches. MAMS trials have demonstrated success in areas such as oncology and infectious diseases. They are typified by a statistically robust core trial design that allows the addition of further treatment arms and utilisation of interim outcome analyses at predefined timepoints, to determine whether to terminate a treatment arm early or proceed to the final outcome analysis.To address the challenges in progressive multiple sclerosis (PMS) treatment discovery, the Optimal Clinical Trials Platform for PMS (OCTOPUS) trial was developed. It currently uses a multivariate composite of MRI whole-brain atrophy, Expanded Disability Status Scale (EDSS), Timed 25-Foot Walk (T25FW) and 9-Hole Peg Test (9HPT) as its interim outcome measure and the clinically relevant composite EDSS-Plus as its final outcome measure. A rigorous and systematic drug selection process that assessed preclinical in vitro and animal model evidence, along with additional human data, led to the prioritisation of R/S-alpha-lipoic acid (R/S-ALA) and metformin for testing against placebo, targeting pathobiological mechanisms relevant to PMS. All part",
+  "doi": "10.1136/bmjopen-2026-126541",
+  "id": "e65c4fca66c1f44e",
+  "journal": "BMJ Open",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43187214/",
+  "pmid": "43187214",
+  "pub_types": [
+   "research-article",
+   "randomized controlled trial",
+   "journal article"
+  ],
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "source": "BMJ Open",
+  "source_type": "paper",
+  "title": "Optimal Clinical Trials Platform for Progressive Multiple Sclerosis (OCTOPUS): protocol for an international, multiarm, multistage, platform, randomised controlled, double-blind, phase III clinical trial."
  },
  "e6661f3d084e8518": {
   "about_ms": true,
@@ -14503,6 +14741,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Ofatumumab Shows Strong Relapse Control in Chinese Multiple Sclerosis Patients Over 12 Months"
  },
+ "f261d425c8629693": {
+  "collected_at": "2026-12-19T10:59:23.443121+00:00",
+  "description": "FDA Approves Glemway, First GLP-1/Amylin Combination for Obesity The American Journal of Managed Care",
+  "id": "f261d425c8629693",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnMxYUF2WFRiVDk1NmhPU0dQRW5ab2NNYVBlYXA3X0lydHZwdU5GaFp0R1VVcnViWGVvTEFxX1BlU2M1RlppS3E3dmVuLXRhNlpaNW5DUDNYSmdqRG5RdnBzRmJZT1F0V2FpR052VzhUZ0h1Rk12RDMxMnl0SVVZMGtsY25acGtfcmUyNUJ0Q1djQXM?oc=5",
+  "published_at": "2026-12-18T16:13:12+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "FDA Approves Glemway, First GLP-1/Amylin Combination for Obesity"
+ },
  "f2cb55d0280d6a0a": {
   "collected_at": "2026-12-16T16:19:20.817009+00:00",
   "description": "Pediatric Multiple Sclerosis: Considerations for Treating With Fingolimod NeurologyLive",
@@ -15220,6 +15468,16 @@
   "source": "The American Journal of Managed Care",
   "source_type": "news_search",
   "title": "FDA Approves Talquetamab Combos for Early-Line R/R Multiple Myeloma"
+ },
+ "fda5d03a627ddc0c": {
+  "collected_at": "2026-12-19T10:59:23.444725+00:00",
+  "description": "Glycine and N-acetylcysteine supplementation, with or without exercise, in brain health and functional aging: implications for sarcopenia and frailty in older adults Frontiers",
+  "id": "fda5d03a627ddc0c",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObU1Ibktxa0ZrcFNpYlEtWnhVZEhrcl9EdUROcUI1NWRRQjlwMFYwdUN4ZGpEeWw5RG52ZGlnVGlhbzJkcVNxVTFWYlliTUNoMjhaQUFueGdfa05yYlZtYXB1YzFUNzBRVzdVcU1lSnd0S3RaNmVQMEt3dzRoemJpcmlDdEMyTDJRdmpZVmRobw?oc=5",
+  "published_at": "2026-04-01T19:46:48+00:00",
+  "source": "Frontiers",
+  "source_type": "news_search",
+  "title": "Glycine and N-acetylcysteine supplementation, with or without exercise, in brain health and functional aging: implications for sarcopenia and frailty in older adults"
  },
  "fdacbb0dbd91538b": {
   "collected_at": "2026-12-18T11:36:55.643548+00:00",
