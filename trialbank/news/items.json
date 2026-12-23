@@ -145,6 +145,16 @@
   "source_type": "news_search",
   "title": "Roche buys Progentos in up to $1.45 billion deal to expand multiple sclerosis pipeline"
  },
+ "01b1cf2cef941571": {
+  "collected_at": "2026-12-23T12:40:10.093369+00:00",
+  "description": "Retinal GCL Thickness Moderately Distinguished MS From NMOSD in a Small Study Bioengineer.org",
+  "id": "01b1cf2cef941571",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHd6LVRkU3dZbENXMVRkSkxpYWxiRElfVXkxQnIzNExKYy1ORjBsM2t2bVBpLVNWZ2JrZFQwLThTUjhYZ0ZxTDZDN3RXWERsRnlYTmhHTWJxOXRFcUVGdGRlbnRzOGZFU19PMU04TEhQQXZ6ek13aXg2M0drZmlyb29pRXlzLXl4QnNiMXlmaFhPdWJ6SlZiVE1rT1V3S3UyeFJBRw?oc=5",
+  "published_at": "2026-12-22T12:48:35+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "Retinal GCL Thickness Moderately Distinguished MS From NMOSD in a Small Study"
+ },
  "01c30707a414f8f6": {
   "collected_at": "2026-12-13T20:20:03.519475+00:00",
   "description": "Breastfeeding May Be Safe for New Mothers Treated for MS Relapse Multiple Sclerosis News Today",
@@ -1005,6 +1015,16 @@
   "source_type": "news_search",
   "title": "Vanda shares falter after FDA rejects psoriasis drug over manufacturing concerns"
  },
+ "11ca791402ac8d98": {
+  "collected_at": "2026-12-23T12:40:10.092830+00:00",
+  "description": "The end of the year naturally lends itself to introspection and reflection on the challenges we faced, the lessons we learned, and the personal growth we experienced. Honestly, I’m not happy with how I showed up in all facets of my life this year. With work sapping my energy, I’ve dropped the ball with my […] The post I’m learning not to neglect the practices that allow me to be resilient appeared first on Multiple Sclerosis News Today .",
+  "id": "11ca791402ac8d98",
+  "link": "https://multiplesclerosisnewstoday.com/columns/2026/12/22/learning-not-neglect-practices-allow-me-be-resilient/",
+  "published_at": "2026-12-22T15:00:29+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "I’m learning not to neglect the practices that allow me to be resilient"
+ },
  "11cb9c4bf332668d": {
   "collected_at": "2026-12-12T21:01:07.264775+00:00",
   "description": "Levi & Korsinsky Notifies Investors of Pending Investigation Into Securities Claims Involving Immunic, Inc. (IMUX) GlobeNewswire",
@@ -1727,6 +1747,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "N-Acetylcysteine Role in Maintaining Renal Function in Cancer Patients with Cisplatin-Based Chemotherapy"
  },
+ "1e8288226eb84c9e": {
+  "collected_at": "2026-12-23T12:40:10.093476+00:00",
+  "description": "Personalized Cladribine Dosing for Multiple Sclerosis NeurologyLive",
+  "id": "1e8288226eb84c9e",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uNFNzYUdEcm9Sem1wa2gwUTVPdmdTLU5iay1YLWZybWFFZFdObHdyNzBXUl9NQ0tUOHJZZmZkOWwyb0YtaGJBbVVKSDdCblpGVzVFWmFKOFlsaEhMVExnWllnVGRjaVRhSnFQMF81Ni1xQW5RM0ln?oc=5",
+  "published_at": "2021-04-15T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Personalized Cladribine Dosing for Multiple Sclerosis"
+ },
  "1fb31bfe5bb3fd95": {
   "collected_at": "2026-12-18T11:36:55.643636+00:00",
   "description": "Tongue V. Sanofi: Supreme Court's Omnicare Decision Does Not Require The Disclosure Of Every Fact Counter To An Honestly Held Belief Legal 500",
@@ -2310,6 +2340,16 @@
   "summary": "Bristol Myers Squibb presented first clinical data from two Phase 3 studies in the ADEPT program, which is evaluating KarXT for psychosis associated with Alzheimer's disease. The source text gives no results or details, and the topic is not multiple sclerosis.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Bristol Myers Squibb Presents First Clinical Data from Two Phase 3 Studies in the ADEPT Program Evaluating KarXT for Psychosis Associated with Alzheimer’s Disease"
+ },
+ "2ab54ce074060e31": {
+  "collected_at": "2026-12-23T12:40:10.093318+00:00",
+  "description": "NMOSD & You: Questions to ask your doctor Black Doctor",
+  "id": "2ab54ce074060e31",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NTi1ZZnB1MGYwOE0tdnFCcmdNZzI2OXBQUVpWSVRCU2xyUFpXNnFhYVkySXNKYTIyV0llZ2pBdHFzb3RPUTZNdUU0RjdrbGRablJUaHVzYWhvZFJhdFYwNDQ2RFhGUTRHSFBlMUxfVks?oc=5",
+  "published_at": "2026-12-23T05:58:47+00:00",
+  "source": "Black Doctor",
+  "source_type": "news_search",
+  "title": "NMOSD & You: Questions to ask your doctor"
  },
  "2af74d9647b798df": {
   "about_ms": true,
@@ -3405,6 +3445,16 @@
   "source": "NeurologyLive",
   "source_type": "news_search",
   "title": "Nine Drugs Is a Red Flag: Rethinking Medication Lists in People Aging With MS"
+ },
+ "3c194c83a8836a7b": {
+  "collected_at": "2026-12-23T12:40:10.093178+00:00",
+  "description": "MediciNova ALS Drug Misses Primary Endpoint in Phase 2b/3 Trial grafa.com",
+  "id": "3c194c83a8836a7b",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdURTcHhTZXVzLTBfUFVuMEhGTzl0UzNXeGtvdTF0c19FSnROWUlmQmIyVF94bkwzWS1aV2NCRmUxNkVIZHkwWVBnS29fOUZtUGxrNl82akhhQ3g2NWtVb1FZQUhlNkNZb3ZHUVpESEE3ME9PSlA1Tm5SVlBsYVJ6WEpBWHhGc3pUOC14Tl9NR1BIU0xHYkJLM1E5dDFpckE?oc=5",
+  "published_at": "2026-12-23T11:34:14+00:00",
+  "source": "grafa.com",
+  "source_type": "news_search",
+  "title": "MediciNova ALS Drug Misses Primary Endpoint in Phase 2b/3 Trial"
  },
  "3c2bec93840a4054": {
   "collected_at": "2026-12-21T13:30:28.729317+00:00",
@@ -4516,6 +4566,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "BTK Inhibitor Orelabrutinib Shows Promising Efficacy in Phase 2 Study of Relapsing-Remitting Multiple Sclerosis"
  },
+ "4c99d6d145962d33": {
+  "collected_at": "2026-12-23T12:40:10.092873+00:00",
+  "description": "",
+  "id": "4c99d6d145962d33",
+  "link": "https://www.nature.com/articles/s41467-026-81312-y",
+  "published_at": "2026-12-22T00:00:00+00:00",
+  "source": "Nature",
+  "source_type": "research_news",
+  "title": "A precision genomics framework to identify pathways by which cardiometabolic risk predicts multiple sclerosis outcomes"
+ },
  "4cc961207696caad": {
   "collected_at": "2026-12-18T11:36:55.643585+00:00",
   "description": "Novartis Hopes For Rapid Expansion Of Rhapsido CSU Label Scrip",
@@ -4622,6 +4682,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "ECTRIMS 2025: Vidofludimus calcium shows promise against MS"
  },
+ "4ed2c2eb8dae4780": {
+  "collected_at": "2026-12-23T12:40:10.093221+00:00",
+  "description": "FDA Grants Accelerated Approval to Anito-Cel for R/R Multiple Myeloma The American Journal of Managed Care",
+  "id": "4ed2c2eb8dae4780",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXkyNlpmMHRUN1VDRklvWHdnZWtGcDVhdDI3aEt2M1lUQ1lodnJuM0JWSDVicGZVY2NmZ0dCeE95UVNDU042OFQyZl9jWVp1R0JWLVdqdVlNU25maWpGbFFEa1FEX1pjNWVxSms3bWVIREJDclZWOGFPQXpxSElaYWhyejctaG1EMEFGY281N2JZODBHN1dMZ0Nwdw?oc=5",
+  "published_at": "2026-12-22T16:08:37+00:00",
+  "source": "The American Journal of Managed Care",
+  "source_type": "news_search",
+  "title": "FDA Grants Accelerated Approval to Anito-Cel for R/R Multiple Myeloma"
+ },
  "4eec4636ec67189b": {
   "collected_at": "2026-12-16T16:19:20.817689+00:00",
   "description": "Breaking Down Prednisone Too Quickly May Short-Circuit Its Benefit for Rare Neuromuscular Disorder National Center for Advancing Translational Sciences (.gov)",
@@ -4717,6 +4787,16 @@
   "source": "HealthCentral",
   "source_type": "news_search",
   "title": "10 Ways to Beat the Chronic Pain of NMOSD"
+ },
+ "5053d12871692032": {
+  "collected_at": "2026-12-23T12:40:10.093310+00:00",
+  "description": "One Toke Over the Line: MMJ Takes CMS's Deleted Marijuana Announcement to Federal Court Big News Network.com",
+  "id": "5053d12871692032",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlNaMzZoa3BZbm1uamlPQnJQVXBnbG04RnhROWllZWV1bWN6QUJhd0I0Q1I5YXNOb0Q4TU41SU9OYUtxTHo5d0VnVHR2QzVXaUlsSGNrbUExYVl0NnM5RU1Dd25POVhBTnhaX3RzTGlwYXNFYmpUaWJxTkFvX0xwVlBoN3VncDJkZUVfWnpGSjlheXZDQUsyR0hBR0ZLQ0psOHlFalRJa0I3aUNtNFpuX0FsaTExcmRlMEZ6NkhOZWd1V0lQRWxZN3NR?oc=5",
+  "published_at": "2026-12-22T16:51:00+00:00",
+  "source": "Big News Network.com",
+  "source_type": "news_search",
+  "title": "One Toke Over the Line: MMJ Takes CMS's Deleted Marijuana Announcement to Federal Court"
  },
  "5096d76b0993f6dd": {
   "collected_at": "2026-12-18T11:36:55.643676+00:00",
@@ -4902,6 +4982,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Eco-friendly activated carbon derived from pomegranate peel for amoxicillin removal: batch adsorption, kinetic modeling, and thermodynamics"
  },
+ "531eadc2275a0ab0": {
+  "collected_at": "2026-12-23T12:40:10.093289+00:00",
+  "description": "Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027 Minichart",
+  "id": "531eadc2275a0ab0",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5",
+  "published_at": "2026-12-22T18:03:00+00:00",
+  "source": "Minichart",
+  "source_type": "news_search",
+  "title": "Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027"
+ },
  "532717829615e606": {
   "collected_at": "2026-12-18T11:36:55.643683+00:00",
   "description": "Full Appeals Court Denies Relief as State Marijuana Operators Warn of Insolvency Digital Journal",
@@ -5047,6 +5137,16 @@
   "source": "BioSpace",
   "source_type": "news_search",
   "title": "5 biopharma stocks to watch in 2027"
+ },
+ "5685e0c4598921b6": {
+  "collected_at": "2026-12-23T12:40:10.093933+00:00",
+  "description": "Tolebrutinib slows disability accumulation in secondary progressive multiple sclerosis Healio",
+  "id": "5685e0c4598921b6",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVlVlbGZEdFZjRzJGcmowMkZxajQzY1JlZVJoVm1qVGR6Ujc2M1MwalROVXNxWWI5Nnhheklodmg4c09QYTlyU0kxM0tVSGt6YkxMLXFSeFZsWEQzTFA3TDRTYWlYVUFIMmw4ZHdfOTF2S3pDN2JJclF3dzRpYUlKc0hzUFdoRWFUcVctbFk2QUNpUHZKS3BXdm9SaWl1c2NITFgxYlZCWGRSX2hIUFBpQ0JlRFlHZDBjeXpQQThVbEd6MW5vSjVxOXVPRk54Zw?oc=5",
+  "published_at": "2025-04-04T07:00:00+00:00",
+  "source": "Healio",
+  "source_type": "news_search",
+  "title": "Tolebrutinib slows disability accumulation in secondary progressive multiple sclerosis"
  },
  "57129617bbabacc0": {
   "about_ms": true,
@@ -5725,6 +5825,16 @@
   "source": "Bioengineer.org",
   "source_type": "news_search",
   "title": "MOGAD Relapses Frequently Strike Initial Central Nervous System Anatomical Locations"
+ },
+ "6267a9a7b6601aed": {
+  "collected_at": "2026-12-23T12:40:10.094583+00:00",
+  "description": "Cognitive Therapy, Modafinil, Combo All Beneficial for Multiple Sclerosis Fatigue Neurology Advisor",
+  "id": "6267a9a7b6601aed",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZm1ndVVVQTUxdlRNYklkUkhiVzFXSzVDQ1NhOThrbEZpNXRQSUlMODBGWEFPZjVCbkhjX2JmM0RzczBZTTZMRll0RUNXb0t2LXE2bDF5bHdMXzBDdC1XY1hOeFl6dmR6dER2T1hBRXlvMmJQVkhGTzMtNFpuUkJjNFo3NnQ2dlZGRG5VMlRobUxNMGRYWXdLVHRyRlVtZGpRWVdCLXBXZHpmb2tjOUNINzJ2TnJKaFZvenc?oc=5",
+  "published_at": "2024-10-29T07:00:00+00:00",
+  "source": "Neurology Advisor",
+  "source_type": "news_search",
+  "title": "Cognitive Therapy, Modafinil, Combo All Beneficial for Multiple Sclerosis Fatigue"
  },
  "626afad18bd21a9c": {
   "about_ms": false,
@@ -6583,6 +6693,16 @@
   "summary": "A Swedish study found that workplace exposure to petroleum-based lubricants, such as engine oil, concrete form oil and cutting fluids, is linked to higher odds of multiple sclerosis. The association was particularly strong among current smokers and people with certain genetic risk factors.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Workplace lubricant exposure linked to higher odds of MS in new study"
+ },
+ "6ea44d364f47b3a3": {
+  "collected_at": "2026-12-23T12:40:10.093670+00:00",
+  "description": "B-Cell Depletion Persists Into Third Trimester After Ofatumumab Cessation, Real-World MS Cohort Finds NeurologyLive",
+  "id": "6ea44d364f47b3a3",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZHFJai00SFFsZ3RrMHZkcUZjcTBIejFVRFpYSEVUMXVaS2VldmtlUHJ0MmhVTHVVSGJ2NnpzajFUOUE3Tlp4TE5uNno5MHFIQTZDZ0Z6czFzMzVDQ2o0LS1kcWpvVWQ1U1gzMWhSNFAxMUpQWG1yVWFCUDNCZ09sZkNvUXFjX3V2LUQ2Uk96UXhpSlhFS0xSVEEzTnhaWGxMc3dkMGVLZm5TNVVoYUdqT3NyUjFtS3RidnpnZFlYZzJLNUxyejlXZGt3?oc=5",
+  "published_at": "2026-08-04T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "B-Cell Depletion Persists Into Third Trimester After Ofatumumab Cessation, Real-World MS Cohort Finds"
  },
  "6ebfb60ec68d948b": {
   "collected_at": "2026-12-02T00:18:46.372690+00:00",
@@ -7850,6 +7970,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Cortical lesions in multiple sclerosis: 25 years of progress, remaining challenges and future directions"
  },
+ "8273bd3c1a3090dc": {
+  "collected_at": "2026-12-23T12:40:10.094782+00:00",
+  "description": "NIH launches 1st large trial examining possible Long COVID treatment in youth ABC News - Breaking News, Latest News and Videos",
+  "id": "8273bd3c1a3090dc",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXVZMkl0cnhURGIxRU9ybkdfUnNkNW1SN1RqQV83OHBmY0VmelRwVnBZbkRhclJMUzFjTlh5VWFFLTB2eWFucmVad0lUbENzalM4UVBoNEtkOVZHOGpkcWRZMVNmSWlPckRTYzh5cGFCMXRvbDd6MTdBWnVfM01aTENxcW55T2dHeHc0YUtoRk5SOXNubk1xZ3JLc9IBoAFBVV95cUxOai0zcFpfYVl0aF96Yk84Z2RzX1k1VG4tNktYYTRXNjFsU21hY2NGVmRKeEljSWFiN0FwWWtRdHJBWGpzZVBMSC1PVUwxa0F4V19ieTJzS0l0ZjNjb3AxWVZjVFUtc2VWOVFrU2VWRVRqMDkzWko4aTdGeWplWnplVVJIeThDYzdVU0pJMDBvdF8tLVA0TDZKRGVLNy1PSmQ5?oc=5",
+  "published_at": "2026-12-22T21:08:07+00:00",
+  "source": "ABC News - Breaking News, Latest News and Videos",
+  "source_type": "news_search",
+  "title": "NIH launches 1st large trial examining possible Long COVID treatment in youth"
+ },
  "8286c54f037fdd87": {
   "about_ms": true,
   "category": "regulatory",
@@ -8733,6 +8863,16 @@
   "summary": "An MS Trust podcast episode from 14 July 2022 features Dr Nikos Evangelou discussing how and why heat affects people with MS. It also shares listeners' experiences and tips on heat sensitivity, with links to MS Trust information on temperature sensitivity and Uhthoff's phenomenon.",
   "summary_model": "claude-sonnet-5-5",
   "title": "Heat sensitivity and MS"
+ },
+ "8fae539310538dff": {
+  "collected_at": "2026-12-23T12:40:10.092813+00:00",
+  "description": "Eating a high-fat or high-cholesterol diet may worsen inflammation and disease severity in multiple sclerosis (MS) by making immune cells more likely to trigger an inflammatory response, according to a study in mice and cells. Researchers found that cholesterol altered how certain immune cells generate energy and regulate gene activity, favoring the development of inflammatory […] The post High-cholesterol diet may fuel inflammation in MS, mouse study finds appeared first on Multiple Sclerosis News Today .",
+  "id": "8fae539310538dff",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/22/high-cholesterol-diet-may-fuel-inflammation-ms-mouse-study/",
+  "published_at": "2026-12-22T17:45:57+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "High-cholesterol diet may fuel inflammation in MS, mouse study finds"
  },
  "8fd2a51e9a8e5ac5": {
   "about_ms": true,
@@ -9618,6 +9758,16 @@
   "source_type": "news_search",
   "title": "Roche buys MS drug developer Progentos for $1.45bn"
  },
+ "9cfb91fe0280fa1e": {
+  "collected_at": "2026-12-23T12:40:10.094005+00:00",
+  "description": "Real-World Ofatumumab Use Highlighted Post-Approval for MS NeurologyLive",
+  "id": "9cfb91fe0280fa1e",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2VVai1uS3lWME1aczdIUTUtOXVhYUpTS3pHTDE1WUlDc2RtWTZTbThVUlc1V3lOOXdQWHFsUlIxQUZGT1Brb1h0MUswT1JUejBNTkpQOENGN3BnVFBqUzdFcWpWUnc1WXBxN21ndzRIUVBmUEN0VTdwT2I1Y3JDeFhFR0NwR3R4MGZVTFExeER4T3BmOGV2c1ZMNTJYWEZ4eVZYN1hzRWs?oc=5",
+  "published_at": "2021-10-15T07:00:00+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Real-World Ofatumumab Use Highlighted Post-Approval for MS"
+ },
  "9d10375115223fb3": {
   "collected_at": "2026-12-13T20:20:03.518782+00:00",
   "description": "Sanofi finds a silver lining in mixed MS drug results BioPharma Dive",
@@ -9794,6 +9944,16 @@
   "source_type": "news_search",
   "title": "Ofatumumab, siponimod comparable with fingolimod in pediatric multiple sclerosis"
  },
+ "9fa7d60627c6996d": {
+  "collected_at": "2026-12-23T12:40:10.093122+00:00",
+  "description": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population Yahoo Finance UK",
+  "id": "9fa7d60627c6996d",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBMSXc3djV3MFRjWm9iX0ttOF9lRWJwWXhrbzZEUmQ3VjZ6V0swRGlybXE5OHNsNkxZSGpsWlFxUGlEQ0s4TTVVcW9HREhabFdfVE05b0RiekFLZEVnWl9zNkFCZUpzalVwVXdRVi1NdTM5dDVCTDRkSTU3R01qRHRkalZWeFBLQU82RWxpUWxFOXJVSUc4?oc=5",
+  "published_at": "2026-12-23T11:00:00+00:00",
+  "source": "Yahoo Finance UK",
+  "source_type": "news_search",
+  "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population"
+ },
  "9ffafce8351ebf71": {
   "about_ms": false,
   "category": "other",
@@ -9820,6 +9980,16 @@
   "source_type": "news_search",
   "title": "Developer stops large trial of promising treatment for progressive MS"
  },
+ "a0785e1111241589": {
+  "collected_at": "2026-12-23T12:40:10.093295+00:00",
+  "description": "NIH begins trial examining alcohol use disorder drug as Long COVID treatment NewsBreak: Local News & Alerts",
+  "id": "a0785e1111241589",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnVOV1E4TC1DSGt3d05FZEd2Uk1DQndjY01BSGpEMGVweWp0aWl2ejVlTld4WTBIZDhMUUllam0zQjZhbzRaUHNLN0lhb3NlencyVGJWb0VYRjQ2T041d3ZrMDFfVWkzOENGb1U1UTNXMllwRDZtakhpdkNvWEZQdU5iRkZZZ2d3R2hjX2ZzNHFiMDZFckYwZmdObGY3eHBzRGIwcVV6Y0xiNHBhYk1ldDF1SURjNVhucjhua29EQjBMX0RWTjlwb1VFR3c?oc=5",
+  "published_at": "2026-12-22T14:13:04+00:00",
+  "source": "NewsBreak: Local News & Alerts",
+  "source_type": "news_search",
+  "title": "NIH begins trial examining alcohol use disorder drug as Long COVID treatment"
+ },
  "a0a9805072e0c933": {
   "about_ms": true,
   "category": "research",
@@ -9835,6 +10005,16 @@
   "summary": "Medscape published a roundup of relapsing-remitting MS (RRMS) updates from the 2026 ACTRIMS-ECTRIMS meeting. The source text gives only the title, so no specific findings, drugs or data are available here.",
   "summary_model": "claude-sonnet-5-5",
   "title": "RRMS Updates From ACTRIMS-ECTRIMS 2026"
+ },
+ "a0f7c70e6634b12d": {
+  "collected_at": "2026-12-23T12:40:10.093764+00:00",
+  "description": "Ocrelizumab versus ofatumumab efficacy and safety after natalizumab discontinuation in multiple sclerosis: a retrospective real-world comparison springermedicine.com",
+  "id": "a0f7c70e6634b12d",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORkxLYWlUQ0ZRODMxZG1XRWR1NVR4Z2hieFBrU1BQdVVneThLc1hTTTFaSjZhdUN5bG41MTlEamlQWVN2bW50V0owdzVteTVaSWExYVlvWWNNcjRKOER1eGg0Z2hFTHlsMVpGV2dkR3YxclNUSDJCVUQyN250b1dZd3o4bE9icWFkMlU2NkRiM1ZyY2pkaERsaml5TXV6YVFEclIwV2FlR2ktRTJFY2M3UC0zOTNGa1JoaEdBb0JJVFZlR1Z2enhIUA?oc=5",
+  "published_at": "2026-01-10T08:00:00+00:00",
+  "source": "springermedicine.com",
+  "source_type": "news_search",
+  "title": "Ocrelizumab versus ofatumumab efficacy and safety after natalizumab discontinuation in multiple sclerosis: a retrospective real-world comparison"
  },
  "a106ec41107aa7b3": {
   "collected_at": "2026-12-13T20:20:03.518736+00:00",
@@ -11194,6 +11374,16 @@
   "source_type": "news_search",
   "title": "Immunic's Vidofludimus Calcium Fails Two Phase 3 Multiple Sclerosis Trials, Company Drops Relapsing MS Program"
  },
+ "b894298fe6954a13": {
+  "collected_at": "2026-12-23T12:40:10.093265+00:00",
+  "description": "Year in Review: Most-Read Stories of 2026 NeurologyLive",
+  "id": "b894298fe6954a13",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHOE9lWjNMVERvRTZtSFI4RjVhV1luUVJmMjdJb1Zpc0Jld3p5QnVoT3BnX2NvWURiVGxvd1l4TE1ZM0FQd1FfSlRhV2pkV3M4LU0xcU1xelNQM2VnXzV0cUFER1hmMlZaTmFJTjJONm54Zkh2QlZoQg?oc=5",
+  "published_at": "2026-12-22T18:17:27+00:00",
+  "source": "NeurologyLive",
+  "source_type": "news_search",
+  "title": "Year in Review: Most-Read Stories of 2026"
+ },
  "b9361f634ffac734": {
   "about_ms": false,
   "category": "trial_news",
@@ -11413,6 +11603,16 @@
   "source": "StockTitan",
   "source_type": "news_search",
   "title": "After two late-stage trials, Immunic (IMUX) plans to stop developing its drug for relapsing MS."
+ },
+ "bc9c187cf1a9eb31": {
+  "collected_at": "2026-12-23T12:40:10.093278+00:00",
+  "description": "MediciNova’s MN-166 Misses Primary Endpoint in ALS Trial StockTitan",
+  "id": "bc9c187cf1a9eb31",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGNMWEhLSVdENnp2ZHNodTRUVlBYVHMzb1ZCRFVtM1pPdVpSalJic0xTdzJBLVVISzd2ZkxYWlY5bEJoZ2VrNEFvT19UN2lZZ2U2dnlBcDNqTV94cm5XM2NWOEJYZWxOVXQ0Uk5fSTY3YTJuMnFMZzNHS01ydlFsUFJiRmhGZUdSZ1cwZTZOTTFGelhkV1Ytb2RrQUQ3SkhsNDgxZmQzd010S1lody1NN3dQZmZRQ0wxaEZ5Y0hVVUQ?oc=5",
+  "published_at": "2026-12-23T11:00:00+00:00",
+  "source": "StockTitan",
+  "source_type": "news_search",
+  "title": "MediciNova’s MN-166 Misses Primary Endpoint in ALS Trial"
  },
  "bca70d8d47c500ee": {
   "collected_at": "2026-12-16T16:19:20.816762+00:00",
@@ -11701,6 +11901,16 @@
   "source": "Pharmacy Practice News",
   "source_type": "news_search",
   "title": "FDA Approves Biosimilars to Simponi, Simponi Aria, and Eylea"
+ },
+ "c06316cdc6297e7c": {
+  "collected_at": "2026-12-23T12:40:10.094618+00:00",
+  "description": "Factors influencing intravenous methylprednisolone pulse therapy in Chinese patients with isolated optic neuritis associated with AQP4 antibody-seropositive neuromyelitis optica Nature",
+  "id": "c06316cdc6297e7c",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95MTZNQkxMMEI5M29saElXUUlKY1NQcy05c0l2NzdZeHJTOXNvTzUxWUZ5cWlNMXhHcHhGajZ3cDhYMUNnYm8yUkNQUTZHZW5pVXYwQ2VIVGcwbUtnRXl3?oc=5",
+  "published_at": "2021-11-15T08:00:00+00:00",
+  "source": "Nature",
+  "source_type": "news_search",
+  "title": "Factors influencing intravenous methylprednisolone pulse therapy in Chinese patients with isolated optic neuritis associated with AQP4 antibody-seropositive neuromyelitis optica"
  },
  "c0c4694a72f196f4": {
   "about_ms": false,
@@ -12600,6 +12810,16 @@
   "source_type": "news_search",
   "title": "Analysis Suggests Oral Steroids Better Than Intravenous Ones for Treating Relapsing MS"
  },
+ "ce8c8c3f0b026ec2": {
+  "collected_at": "2026-12-23T12:40:10.093323+00:00",
+  "description": "NMOSD Monitoring May Miss Injury Beyond Clinical Relapses Bioengineer.org",
+  "id": "ce8c8c3f0b026ec2",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVUdJcER5dWZOVjJVeWNkU0M4b0FTbEdvLVpGSk5TV21abDZ2c0duTEs4clMzUjhaRzY2VUlOcTVoa3FLTld1aTcwOHhLTl9IZXdsNXM3bWc2NkYxVDFBbTNVZ2xEVTJGTkVSQzBmQmM0WFdMT1hZTUR6SlduZFdFZVpndURCX1NDekE?oc=5",
+  "published_at": "2026-12-23T10:04:36+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "NMOSD Monitoring May Miss Injury Beyond Clinical Relapses"
+ },
  "ceed466538b2c309": {
   "about_ms": false,
   "category": "other",
@@ -13091,6 +13311,16 @@
   "source": "The Pharma Letter",
   "source_type": "news_search",
   "title": "Immunic shares plunge 83% as vidofludimus calcium fails both Phase III MS trials"
+ },
+ "d80b0e8d9a69ae9c": {
+  "collected_at": "2026-12-23T12:40:10.092840+00:00",
+  "description": "The burden of multiple sclerosis (MS) in the U.S. rose substantially from 1990 to 2021, with disability rates rising by 11% and mortality rates increasing by 44%, a study found. The proportion of people living with the disease nationwide increased by more than 5% over the three decades, with approximately 100 out of every 100,000 […] The post MS disability, mortality rates climbed in US from 1990-2021 appeared first on Multiple Sclerosis News Today .",
+  "id": "d80b0e8d9a69ae9c",
+  "link": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/22/ms-disability-mortality-rates-climbed-us-1990-2021/",
+  "published_at": "2026-12-22T13:00:17+00:00",
+  "source": "MS News Today",
+  "source_type": "news",
+  "title": "MS disability, mortality rates climbed in US from 1990-2021"
  },
  "d8807f229512491b": {
   "collected_at": "2026-12-16T16:19:20.816840+00:00",
@@ -14006,6 +14236,16 @@
   "source": "Bioengineer.org",
   "source_type": "news_search",
   "title": "Computational screen highlights vidanga compound naringenin against Helicobacter pylori enzyme"
+ },
+ "e47fe433c6f95908": {
+  "collected_at": "2026-12-23T12:40:10.093337+00:00",
+  "description": "Neuromyelitis Optica Spectrum Disorder Market Poised openPR.com",
+  "id": "e47fe433c6f95908",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2tUdTV2M3o1Sm9IaWhGWXB6MV9xYk9jQURsTzdJWjZCQmlURlMxMUVfSHFZNjU4NGZyeWpVR0tlSm8zaGcxQzNOaUx1VjM3WFJnT0VpQk1ESVpNWi1ERVlqd3NQOVREVDhsakREZTc5NGdhMldldkcycnBiZ0NNeGZEc2NtbVV1VnBrZ20zNkI2UQ?oc=5",
+  "published_at": "2026-12-22T20:15:29+00:00",
+  "source": "openPR.com",
+  "source_type": "news_search",
+  "title": "Neuromyelitis Optica Spectrum Disorder Market Poised"
  },
  "e4d2cf93c82ae925": {
   "collected_at": "2026-11-28T14:30:50.035881+00:00",
@@ -15527,6 +15767,16 @@
   "source_type": "news_search",
   "title": "EMA, FDA both accept filing of Novartis’ ofatumumab"
  },
+ "f9222af08004ed7c": {
+  "collected_at": "2026-12-23T12:40:10.093355+00:00",
+  "description": "US Multiple Sclerosis Burden Rises Over Three Decades Medscape",
+  "id": "f9222af08004ed7c",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzdaemxDTnFwWGpqSVNZOER2MjBmeVU5Q2VJWGZ3WHRpd2RYSkhGQVREVWRidkpjZGZIOWhpdl8tNkV1NkV0NlFHVVMxQTJkNlpZWkJQVW1odDJXaGEtT0QtUk52QXZ4ZmhOQXBMZko5dmJCMU5lQnBPQnppay13aHBuMmpnb0hOQUFKaFpWU1h4eFBpRC1TT0N4Y2tzaWxwYkl2ZDVnTQ?oc=5",
+  "published_at": "2026-12-21T10:39:29+00:00",
+  "source": "Medscape",
+  "source_type": "news_search",
+  "title": "US Multiple Sclerosis Burden Rises Over Three Decades"
+ },
  "f935a89356178093": {
   "collected_at": "2026-12-13T20:20:03.518589+00:00",
   "description": "Tolebrutinib gets UAE OK for progressive MS, a world 1st Multiple Sclerosis News Today",
@@ -15640,6 +15890,16 @@
   "source": "Cleveland Clinic Newsroom",
   "source_type": "news_search",
   "title": "Cleveland Clinic-Led Trial is the First to Show a Delay in Confirmed Disability Progression in Non-relapsing Secondary Progressive Multiple Sclerosis"
+ },
+ "fc3b12e3a85ae000": {
+  "collected_at": "2026-12-23T12:40:10.093235+00:00",
+  "description": "FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed or Refractory Multiple Myeloma Pharmacy Times",
+  "id": "fc3b12e3a85ae000",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS21vZEtmNUNLdHh3RlI4cnBsQ1NtNzZPRmphR0VRN1JERnIxQ2VUWHExdW82N1l2cnpENk9mX3JzbFpLazBpUHZvZEpHSUhySDJ1LTl1a0pLeHdxYzJHNDRFVWg3MTVKclBrSnlDZzBXdmhZTDdYNDRqWmRCSWtSbTdZZ1hmRFNzU0N0RnQ0TWZ2cW54akpVSHNySWx1WWdydnlra2JzZFNQaldPdmZRbUNFMzJYOFR3VnpRcGtiUHplM3dqTEx1Zjd4cWlpdHRUZGNqQW1n?oc=5",
+  "published_at": "2026-12-22T15:45:06+00:00",
+  "source": "Pharmacy Times",
+  "source_type": "news_search",
+  "title": "FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed or Refractory Multiple Myeloma"
  },
  "fc5029ab291bd661": {
   "collected_at": "2026-12-13T20:20:03.518128+00:00",
