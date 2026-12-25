@@ -45,6 +45,16 @@
   "summary_model": "claude-sonnet-5-5",
   "title": "Low-Virulence Bacteria Fail to Prove Causation in Spinal Disc Degeneration"
  },
+ "00d1865484692a5e": {
+  "collected_at": "2026-12-25T12:35:52.846568+00:00",
+  "description": "From narcolepsy to ADHD: How far can orexin agonists go? Drug Discovery News",
+  "id": "00d1865484692a5e",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5",
+  "published_at": "2026-12-25T08:33:20+00:00",
+  "source": "Drug Discovery News",
+  "source_type": "news_search",
+  "title": "From narcolepsy to ADHD: How far can orexin agonists go?"
+ },
  "00f15df875d10d85": {
   "about_ms": false,
   "category": "other",
@@ -1077,6 +1087,16 @@
   "source_type": "news_search",
   "title": "Understanding Ribitol's Approval and Implications for LGMD Treatment"
  },
+ "11f69ea4d98711ac": {
+  "collected_at": "2026-12-25T12:35:52.847591+00:00",
+  "description": "Docetaxel plus Prednisone or Mitoxantrone plus Prednisone for Advanced Prostate Cancer NEJM",
+  "id": "11f69ea4d98711ac",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QZXFfMlU3bDk1M29HNTlUOTAwVHpDWGF0RE85U2JMZ25uMFZUZG5zVEVkc0hIOHhIVlNaVjN5RW9DbnRsNWhwNHJvTkdsN1hsMTVlZmlZcUUtQ1R1VlYw?oc=5",
+  "published_at": "2017-01-24T14:41:51+00:00",
+  "source": "NEJM",
+  "source_type": "news_search",
+  "title": "Docetaxel plus Prednisone or Mitoxantrone plus Prednisone for Advanced Prostate Cancer"
+ },
  "11fc04fdbb9aa5db": {
   "collected_at": "2026-12-13T20:20:03.518477+00:00",
   "description": "Roche unveils data behind BTK inhibitor's phase 3 multiple sclerosis win in Ocrevus trial Fierce Biotech",
@@ -1346,6 +1366,16 @@
   "source": "NeurologyLive",
   "source_type": "news_search",
   "title": "XS411 Receives RMAT Designation, FUS-ALS Demonstrates Statistically Significant Benefit in ALS, IMU-838 Fails to Meet Primary End Point"
+ },
+ "17ad8f97ea432422": {
+  "collected_at": "2026-12-25T12:35:52.847308+00:00",
+  "description": "Protective effects of N-acetylcysteine on gastric blood flow, nitric oxide bioavailability, oxidative stress, and hematological alterations in indomethacin-induced gastric ulceration in male Wistar rats Nature",
+  "id": "17ad8f97ea432422",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hcXBPUEFpN3BIU0puSHRuU3lDWl80ckNHQXRmV1lUWWY0QVQxUzF4dzhIYnR0UGUxWU1OWnpnTHBTQUFiVzVGbkpSb3dKanduSjdwWXlsSXc0UUV3bDFv?oc=5",
+  "published_at": "2026-09-29T07:00:00+00:00",
+  "source": "Nature",
+  "source_type": "news_search",
+  "title": "Protective effects of N-acetylcysteine on gastric blood flow, nitric oxide bioavailability, oxidative stress, and hematological alterations in indomethacin-induced gastric ulceration in male Wistar rats"
  },
  "17eab7de0e008f32": {
   "about_ms": true,
@@ -1818,6 +1848,16 @@
   "summary": "The source gives only a truncated title, 'The Effect of Prednisone Dose on the Clinical and...', from the Arab Board Medical Journal via Ovid. No condition, study design, or findings are stated, so a link to MS or related diseases cannot be confirmed.",
   "summary_model": "claude-sonnet-5-5",
   "title": "The Effect of Prednisone Dose on the Clinical and... : Arab Board Medical Journal"
+ },
+ "2175920f2bf29c2e": {
+  "collected_at": "2026-12-25T12:35:52.847674+00:00",
+  "description": "CBT Plus Modafinil Effective as Monotherapy in Treating Fatigue in MS Neurology Advisor",
+  "id": "2175920f2bf29c2e",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2EwTlhPektVT0xDY09qY05KVmF1SzZIb2hZMXJ3N2FLYXVRU1NVeW9EU0dydUpVUExDaTdITFV0RkNkOFFnUTIyclBJS2Y2UTZLdnZNb0pCSUgtOGI2ZzE5Z3JIVTFEVWJHZUFkQ1FaTHAtYzM0cWlQR2xHRmgwN0hqMTF1dzFpM0NaOEFMYzhpd0FhblBsQzNJNU9Ja1RaV0RLaW9MbHZwcWE1WkxDaXJNc1Q?oc=5",
+  "published_at": "2025-01-06T08:00:00+00:00",
+  "source": "Neurology Advisor",
+  "source_type": "news_search",
+  "title": "CBT Plus Modafinil Effective as Monotherapy in Treating Fatigue in MS"
  },
  "218f4a24551fd1a3": {
   "about_ms": true,
@@ -3853,6 +3893,16 @@
   "source": "NeurologyLive",
   "source_type": "news_search",
   "title": "FDA Approves First LGMD Treatment, Authorizes First MS NfL Blood Test, and Accepts Ublituximab Single-Infusion Dosing Application"
+ },
+ "43005fd511ce3535": {
+  "collected_at": "2026-12-25T12:35:52.846683+00:00",
+  "description": "MRI Study Finds Varied Long-Term Paths for MS Rim Lesions Bioengineer.org",
+  "id": "43005fd511ce3535",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlVZSFJzWGpheGdvemJpLUZaaURFZ3daRHljcm9oRU5XQjVqTTRaRkVfdWpYU1VxWlN5dDJqeUNYWG5OTUhKY0pyQWhxX1RMcDJiZUFWWU1UN1RWbzdsb3NEU3FrSlpJWElPdzc3cUFJd3ZBc2pjaUh6U291cWw2eTg5M2lKVUZ5d2c?oc=5",
+  "published_at": "2026-12-24T19:29:39+00:00",
+  "source": "Bioengineer.org",
+  "source_type": "news_search",
+  "title": "MRI Study Finds Varied Long-Term Paths for MS Rim Lesions"
  },
  "432c53f09c9bb8f2": {
   "about_ms": true,
@@ -7743,6 +7793,16 @@
   "summary": "A Newswire item titled as a question reports that the DEA marijuana rescheduling hearing has closed, with the government possibly not having met its burden of proof. No details are given, and the text does not mention MS.",
   "summary_model": "claude-sonnet-5-5",
   "title": "DEA Marijuana Rescheduling Hearing Closes With Government Not Meeting Its Burden Of Proof?"
+ },
+ "7e7a50e45081f591": {
+  "collected_at": "2026-12-25T12:35:52.847441+00:00",
+  "description": "Role of Prophylactic N-Acetylcysteine... : Annals of Cardiac Anaesthesia Ovid",
+  "id": "7e7a50e45081f591",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjlMTGR1ZGprcS1seDdMN1RNaHRYRzR1azRQMEJXNTg3YmtVTzZ4WllBdFF0UVhTendGWHJ1SzU0Y0d6VFlFMzN1eGstZGFuMTZGVm5JV0d4a2djZ3FHdUo2QzdBdXNzQWNaS2lmdXNESDBqZjlqbjh1YjFKN1k2emdPY0FaZndmLWpQOEVWYU15cXZPY1Bld2dMMWsyTHRrYm5EcFBIWnhlcEZBTWsyYXZOTDg5d2NjbWc?oc=5",
+  "published_at": "2026-03-02T05:20:20+00:00",
+  "source": "Ovid",
+  "source_type": "news_search",
+  "title": "Role of Prophylactic N-Acetylcysteine... : Annals of Cardiac Anaesthesia"
  },
  "7e98b00c515900d3": {
   "collected_at": "2026-12-13T20:20:03.519516+00:00",
